@@ -14,8 +14,6 @@ Buildings are not empty shells. Homes have kitchens, bathrooms, bedrooms and chi
 
 ![A street in a mega city](release/gallery/03_mega_street.png)
 
-![A town in the desert](release/gallery/05_frontier_town.png)
-
 ![A village](release/gallery/07_desert_village.png)
 
 ## Features
