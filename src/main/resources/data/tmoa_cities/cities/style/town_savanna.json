@@ -1,0 +1,55 @@
+{
+  "tiers": [
+    "town"
+  ],
+  "climates": [
+    "savanna"
+  ],
+  "road": [
+    "tfmg:asphalt",
+    "minecraft:gray_concrete",
+    "minecraft:cobbled_deepslate",
+    "minecraft:gravel"
+  ],
+  "walk": [
+    "minecraft:smooth_stone",
+    "minecraft:andesite",
+    "minecraft:stone",
+    "minecraft:cracked_stone_bricks"
+  ],
+  "curb": [
+    "tfmg:concrete",
+    "minecraft:stone_bricks"
+  ],
+  "yard": [
+    "minecraft:coarse_dirt",
+    "minecraft:grass_block",
+    "minecraft:packed_mud"
+  ],
+  "line": "minecraft:white_concrete",
+  "lamp_post": "minecraft:polished_deepslate_wall",
+  "lamp": "minecraft:white_stained_glass",
+  "quay": [
+    "minecraft:stone_bricks",
+    "minecraft:cracked_stone_bricks",
+    "minecraft:mossy_stone_bricks"
+  ],
+  "street": 7,
+  "avenue": 13,
+  "avenue_every": 3,
+  "sidewalk": 2,
+  "gap": 3,
+  "setback": 2,
+  "blocks": [
+    44,
+    48
+  ],
+  "parks": 0.02,
+  "parking": 0.04,
+  "plazas": 0,
+  "empty": 0.02,
+  "landmarks": 0.12,
+  "cars": 0.22,
+  "trees": 0.25,
+  "lamps": 0.45
+}

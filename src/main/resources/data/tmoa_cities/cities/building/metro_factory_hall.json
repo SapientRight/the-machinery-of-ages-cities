@@ -1,0 +1,50 @@
+{
+  "parts": {
+    "base": "tmoa_cities:metro_factory_hall/base"
+  },
+  "category": "industrial",
+  "zones": [
+    "edge",
+    "mid"
+  ],
+  "weight": 5,
+  "max": 6,
+  "min_floors": 0,
+  "max_floors": 0,
+  "min_development": 0,
+  "variants": [
+    {},
+    {
+      "tfmg:red_concrete": "tfmg:blue_concrete",
+      "tfmg:red_concrete_slab": "tfmg:blue_concrete_slab",
+      "tfmg:red_concrete_stairs": "tfmg:blue_concrete_stairs",
+      "tfmg:red_concrete_wall": "tfmg:blue_concrete_wall"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:green_concrete",
+      "tfmg:red_concrete_slab": "tfmg:green_concrete_slab",
+      "tfmg:red_concrete_stairs": "tfmg:green_concrete_stairs",
+      "tfmg:red_concrete_wall": "tfmg:green_concrete_wall",
+      "minecraft:bricks": "minecraft:stone_bricks"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:yellow_concrete",
+      "tfmg:red_concrete_slab": "tfmg:yellow_concrete_slab",
+      "tfmg:red_concrete_stairs": "tfmg:yellow_concrete_stairs",
+      "tfmg:red_concrete_wall": "tfmg:yellow_concrete_wall"
+    }
+  ],
+  "rubble": [
+    "minecraft:bricks",
+    "tfmg:concrete",
+    "minecraft:gravel",
+    "i_architecture:rusted_iron_sheetmetal"
+  ],
+  "tiers": [
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_motel/base"
+  },
+  "category": "residential",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_frontier",
+    "town_heartland",
+    "town_savanna"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 6,
+  "max": 1,
+  "rubble": [
+    "minecraft:smooth_stone",
+    "tfmg:white_concrete",
+    "tfmg:cyan_concrete",
+    "minecraft:white_terracotta",
+    "minecraft:orange_terracotta",
+    "minecraft:smooth_stone",
+    "tfmg:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {
+      "tfmg:cyan_concrete": "tfmg:cyan_concrete",
+      "tfmg:cyan_concrete_slab": "tfmg:cyan_concrete_slab",
+      "minecraft:cyan_terracotta": "minecraft:cyan_terracotta",
+      "minecraft:orange_concrete": "minecraft:orange_concrete"
+    },
+    {
+      "tfmg:cyan_concrete": "tfmg:red_concrete",
+      "tfmg:cyan_concrete_slab": "tfmg:red_concrete_slab",
+      "minecraft:cyan_terracotta": "minecraft:red_terracotta",
+      "minecraft:orange_concrete": "minecraft:yellow_concrete"
+    },
+    {
+      "tfmg:cyan_concrete": "tfmg:green_concrete",
+      "tfmg:cyan_concrete_slab": "tfmg:green_concrete_slab",
+      "minecraft:cyan_terracotta": "minecraft:green_terracotta",
+      "minecraft:orange_concrete": "minecraft:orange_concrete"
+    }
+  ]
+}

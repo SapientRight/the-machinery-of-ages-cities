@@ -1,0 +1,39 @@
+{
+  "parts": {
+    "base": "tmoa_cities:lone_cabin/base"
+  },
+  "category": "residential",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:spruce_planks",
+    "minecraft:spruce_wood",
+    "minecraft:stripped_spruce_log",
+    "minecraft:cobblestone",
+    "minecraft:oak_log",
+    "minecraft:spruce_planks",
+    "minecraft:spruce_wood",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "minecraft:dark_oak_stairs": "minecraft:mangrove_stairs",
+      "minecraft:dark_oak_slab": "minecraft:mangrove_slab",
+      "minecraft:dark_oak_trapdoor": "minecraft:mangrove_trapdoor"
+    },
+    {
+      "minecraft:spruce_wood": "minecraft:dark_oak_wood",
+      "minecraft:stripped_spruce_log": "minecraft:stripped_dark_oak_log"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_doctor/base",
+    "basement": "tmoa_cities:town_doctor/basement"
+  },
+  "category": "medical",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_frontier"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 8,
+  "role": "clinic",
+  "max": 1,
+  "rubble": [
+    "minecraft:spruce_planks",
+    "minecraft:stripped_birch_wood",
+    "minecraft:white_terracotta",
+    "minecraft:stone_bricks",
+    "minecraft:stripped_spruce_log",
+    "minecraft:spruce_planks",
+    "minecraft:stripped_birch_wood",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

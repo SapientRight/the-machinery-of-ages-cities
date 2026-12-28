@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_stilt_house_bayou/base"
+  },
+  "category": "residential",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_bayou"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 16,
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:jungle_planks",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:dark_oak_planks",
+    "minecraft:spruce_planks",
+    "minecraft:birch_planks",
+    "minecraft:jungle_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

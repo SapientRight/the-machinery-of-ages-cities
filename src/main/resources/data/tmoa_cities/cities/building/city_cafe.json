@@ -1,0 +1,51 @@
+{
+  "parts": {
+    "base": "tmoa_cities:city_cafe/base",
+    "basement": "tmoa_cities:city_cafe/basement"
+  },
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 5,
+  "max": 3,
+  "category": "retail",
+  "loot": "cafe",
+  "since": "1.4.0",
+  "tiers": [
+    "small",
+    "medium",
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ],
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:white_concrete",
+    "minecraft:gray_concrete",
+    "minecraft:brown_concrete",
+    "minecraft:stripped_spruce_log",
+    "minecraft:birch_planks",
+    "minecraft:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "minecraft:brown_concrete": "minecraft:green_concrete",
+      "minecraft:brown_wool": "minecraft:green_wool"
+    },
+    {
+      "minecraft:brown_concrete": "minecraft:red_concrete",
+      "minecraft:brown_wool": "minecraft:red_wool"
+    },
+    {
+      "minecraft:brown_concrete": "minecraft:cyan_concrete",
+      "minecraft:brown_wool": "minecraft:cyan_wool"
+    }
+  ]
+}

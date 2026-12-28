@@ -1,0 +1,31 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_school_bayou/base"
+  },
+  "category": "civic",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_bayou"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 8,
+  "role": "school",
+  "max": 1,
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:jungle_planks",
+    "minecraft:dark_oak_planks",
+    "i_architecture:ceramic_floortiles",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:birch_planks",
+    "minecraft:jungle_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "parts": {
+    "base": "tmoa_cities:city_furniture_shop/base"
+  },
+  "category": "retail",
+  "loot": "furniture",
+  "tiers": [
+    "medium",
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 1,
+  "max": 1,
+  "role": "furniture_shop",
+  "since": "1.4.0",
+  "rubble": [
+    "minecraft:gray_concrete",
+    "minecraft:bricks",
+    "minecraft:oak_planks",
+    "minecraft:white_concrete",
+    "minecraft:polished_andesite",
+    "minecraft:gray_concrete",
+    "minecraft:bricks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "minecraft:orange_concrete": "minecraft:blue_concrete",
+      "minecraft:orange_carpet": "minecraft:blue_carpet"
+    },
+    {
+      "minecraft:orange_concrete": "minecraft:green_concrete",
+      "minecraft:orange_carpet": "minecraft:green_carpet"
+    },
+    {
+      "minecraft:orange_concrete": "minecraft:red_concrete",
+      "minecraft:orange_carpet": "minecraft:red_carpet"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "order": 2,
+  "instead_of": "small_police",
+  "building": "my_house",
+  "cities": [
+    "*"
+  ]
+}

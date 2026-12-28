@@ -1,0 +1,52 @@
+{
+  "parts": {
+    "base": "tmoa_cities:metro_supermarket/base",
+    "roof": "tmoa_cities:metro_supermarket/roof",
+    "basement": "tmoa_cities:metro_supermarket/basement"
+  },
+  "category": "retail",
+  "role": "supermarket",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 9,
+  "max": 3,
+  "min_floors": 0,
+  "max_floors": 0,
+  "variants": [
+    {},
+    {
+      "tfmg:green_concrete": "tfmg:orange_concrete",
+      "tfmg:green_concrete_slab": "tfmg:orange_concrete_slab",
+      "tfmg:green_concrete_stairs": "tfmg:orange_concrete_stairs",
+      "tfmg:green_concrete_wall": "tfmg:orange_concrete_wall"
+    },
+    {
+      "tfmg:green_concrete": "tfmg:blue_concrete",
+      "tfmg:green_concrete_slab": "tfmg:blue_concrete_slab",
+      "tfmg:green_concrete_stairs": "tfmg:blue_concrete_stairs",
+      "tfmg:green_concrete_wall": "tfmg:blue_concrete_wall"
+    },
+    {
+      "tfmg:green_concrete": "tfmg:red_concrete",
+      "tfmg:green_concrete_slab": "tfmg:red_concrete_slab",
+      "tfmg:green_concrete_stairs": "tfmg:red_concrete_stairs",
+      "tfmg:green_concrete_wall": "tfmg:red_concrete_wall"
+    }
+  ],
+  "rubble": [
+    "tfmg:concrete",
+    "minecraft:gravel",
+    "minecraft:light_gray_concrete"
+  ],
+  "tiers": [
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ],
+  "min_development": 0
+}

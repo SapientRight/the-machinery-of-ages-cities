@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_barn_desert/base"
+  },
+  "category": "industrial",
+  "weight": 6,
+  "max": 2,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_desert"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "i_architecture:slightly_rusted_iron_sheetmetal",
+    "tfmg:white_concrete",
+    "minecraft:orange_terracotta",
+    "minecraft:cut_sandstone",
+    "minecraft:stripped_oak_log",
+    "i_architecture:slightly_rusted_iron_sheetmetal",
+    "tfmg:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

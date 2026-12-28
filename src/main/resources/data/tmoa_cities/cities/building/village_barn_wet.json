@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_barn_wet/base"
+  },
+  "category": "industrial",
+  "weight": 6,
+  "max": 2,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_wet"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "i_architecture:rusted_iron_sheetmetal",
+    "minecraft:bamboo_planks",
+    "minecraft:stripped_jungle_wood",
+    "minecraft:jungle_planks",
+    "minecraft:stripped_jungle_log",
+    "i_architecture:rusted_iron_sheetmetal",
+    "minecraft:bamboo_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

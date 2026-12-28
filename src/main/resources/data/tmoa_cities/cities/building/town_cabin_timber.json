@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_cabin_timber/base",
+    "basement": "tmoa_cities:town_cabin_timber/basement"
+  },
+  "category": "residential",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_timber"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 14,
+  "rubble": [
+    "minecraft:deepslate_tiles",
+    "minecraft:spruce_planks",
+    "minecraft:birch_planks",
+    "minecraft:cobblestone",
+    "minecraft:dark_oak_planks",
+    "minecraft:deepslate_tiles",
+    "minecraft:spruce_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

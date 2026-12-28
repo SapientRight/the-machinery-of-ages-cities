@@ -1,0 +1,36 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_motor_factory/base"
+  },
+  "category": "industrial",
+  "zones": [
+    "edge",
+    "mid"
+  ],
+  "weight": 12,
+  "max": 2,
+  "rubble": [
+    "i_architecture:dark_bricks",
+    "i_architecture:iron_sheetmetal",
+    "tfmg:gray_concrete",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {
+      "i_architecture:dark_bricks": "i_architecture:dark_bricks"
+    },
+    {
+      "i_architecture:dark_bricks": "i_architecture:ash_bricks"
+    },
+    {
+      "i_architecture:dark_bricks": "i_architecture:muddy_bricks",
+      "tfmg:yellow_concrete": "tfmg:blue_concrete"
+    }
+  ],
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_motor"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_eixample_block/base",
+    "floors": [
+      "tmoa_cities:medium_eixample_block/floor_1",
+      "tmoa_cities:medium_eixample_block/floor_2"
+    ],
+    "roof": "tmoa_cities:medium_eixample_block/roof",
+    "basement": "tmoa_cities:medium_eixample_block/basement"
+  },
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 16,
+  "max": 3,
+  "min_floors": 4,
+  "max_floors": 6,
+  "min_development": 0.2,
+  "variants": [
+    {
+      "i_architecture:sandy_bricks": "i_architecture:sandy_bricks"
+    },
+    {
+      "i_architecture:sandy_bricks": "minecraft:yellow_terracotta",
+      "i_architecture:sandy_bricks_stairs": "tfmg:white_concrete_stairs"
+    },
+    {
+      "i_architecture:sandy_bricks": "tfmg:pink_concrete",
+      "i_architecture:sandy_bricks_stairs": "tfmg:pink_concrete_stairs"
+    }
+  ],
+  "rubble": [
+    "i_architecture:sandy_bricks",
+    "tfmg:white_concrete",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_eixample"
+  ]
+}

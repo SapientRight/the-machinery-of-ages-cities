@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_greenhouse/base"
+  },
+  "category": "industrial",
+  "tiers": [
+    "village"
+  ],
+  "weight": 4,
+  "max": 1,
+  "styles": [
+    "hamlet_plains",
+    "hamlet_desert",
+    "hamlet_cold",
+    "hamlet_warm",
+    "hamlet_wet"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:smooth_quartz",
+    "minecraft:stone_bricks",
+    "minecraft:smooth_quartz",
+    "minecraft:stone_bricks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

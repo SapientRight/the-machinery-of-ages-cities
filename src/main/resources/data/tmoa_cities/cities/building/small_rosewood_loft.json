@@ -1,0 +1,55 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_rosewood_loft/base",
+    "ground_floors": [
+      "tmoa_cities:small_rosewood_loft/ground_2",
+      "tmoa_cities:small_rosewood_loft/ground_3",
+      "tmoa_cities:small_rosewood_loft/ground_4",
+      "tmoa_cities:small_rosewood_loft/ground_5"
+    ],
+    "floors": [
+      "tmoa_cities:small_rosewood_loft/floor_1",
+      "tmoa_cities:small_rosewood_loft/floor_2",
+      "tmoa_cities:small_rosewood_loft/floor_3"
+    ],
+    "roof": "tmoa_cities:small_rosewood_loft/roof",
+    "basement": "tmoa_cities:small_rosewood_loft/basement"
+  },
+  "ground_floors_since": "1.4.0",
+  "min_floors": 2,
+  "max_floors": 5,
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 12,
+  "rubble": [
+    "i_architecture:dark_bricks",
+    "minecraft:cobblestone",
+    "tfmg:gray_concrete",
+    "minecraft:gravel"
+  ],
+  "variants": [
+    {
+      "i_architecture:dark_bricks": "i_architecture:dark_bricks"
+    },
+    {
+      "i_architecture:dark_bricks": "i_architecture:sandy_bricks",
+      "i_architecture:dark_bricks_stairs": "i_architecture:sandy_bricks_stairs",
+      "i_architecture:horizontal_dark_bricks": "i_architecture:horizontal_sandy_bricks"
+    },
+    {
+      "i_architecture:dark_bricks": "i_architecture:muddy_bricks",
+      "i_architecture:dark_bricks_stairs": "i_architecture:muddy_bricks_stairs",
+      "i_architecture:horizontal_dark_bricks": "i_architecture:horizontal_muddy_bricks"
+    }
+  ],
+  "tiers": [
+    "small"
+  ],
+  "styles": [
+    "small_rosewood"
+  ]
+}

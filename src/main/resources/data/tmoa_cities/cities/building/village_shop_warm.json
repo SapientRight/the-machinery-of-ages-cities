@@ -1,0 +1,32 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_shop_warm/base",
+    "basement": "tmoa_cities:village_shop_warm/basement"
+  },
+  "category": "retail",
+  "weight": 6,
+  "max": 1,
+  "role": "gas_station",
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_warm"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:white_terracotta",
+    "minecraft:mud_bricks",
+    "create:small_ochrum_bricks",
+    "minecraft:packed_mud",
+    "minecraft:acacia_planks",
+    "minecraft:white_terracotta",
+    "minecraft:mud_bricks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

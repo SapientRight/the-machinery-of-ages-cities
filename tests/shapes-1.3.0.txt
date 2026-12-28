@@ -1,0 +1,188 @@
+city_bank 18x16 0 13 [] false
+city_gas_station 36x22 0 14 [] false
+city_hardware_store 24x17 0 15 [] false
+city_restaurant 22x17 0 13 [] false
+large_dune_apartments 18x21 0 4 [4, 4] true
+large_dune_hotel 20x22 0 8 [4, 4, 4] true
+large_dune_sail 24x22 0 8 [4, 4, 4] true
+large_dune_townhouse 10x18 0 4 [4, 4] true
+large_dune_twist 28x28 0 8 [4, 4, 4, 4] true
+large_dune_villa 22x20 0 4 [4] true
+large_lakeshore_apartments 18x21 0 4 [4, 4] true
+large_lakeshore_bundle 28x28 0 8 [4, 4, 4] true
+large_lakeshore_flats 10x18 0 4 [4, 4] true
+large_lakeshore_loft 16x20 0 4 [4, 4] true
+large_lakeshore_round 24x22 0 8 [4, 4, 4] true
+large_lakeshore_slab 20x22 0 8 [4, 4, 4] true
+large_lakeshore_store 30x26 0 5 [5, 5] true
+large_neon_block 12x20 0 4 [4, 4, 4] true
+large_neon_capsule 14x20 0 4 [4, 4, 4] true
+large_neon_flats 12x16 0 4 [4, 4] true
+large_neon_stack 10x18 0 4 [4, 4, 4, 4] true
+large_neon_store 30x26 0 5 [5, 5] true
+medium_eixample_block 44x44 0 5 [4, 4] true
+medium_eixample_flats 16x22 0 5 [4, 4, 4, 4] true
+medium_eixample_narrow 10x22 0 5 [4, 4, 4] true
+medium_harbour_canal 10x20 0 4 [4, 4, 4] true
+medium_harbour_containers 23x18 0 4 [4, 4] true
+medium_harbour_market 40x30 0 28 [] false
+medium_harbour_quay 17x22 0 4 [4, 4, 4] true
+medium_harbour_stack 22x22 0 6 [4, 4, 4, 4] true
+medium_hospital 40x28 0 5 [4, 4, 4] true
+medium_motor_factory 46x34 0 26 [] false
+medium_motor_loft 18x22 0 4 [4, 4, 4] true
+medium_motor_row 11x22 0 4 [4, 4] true
+medium_motor_theatre 22x22 0 20 [] false
+medium_motor_tower 22x22 0 6 [4, 4, 4] true
+medium_office 22x22 0 6 [4, 4, 4] true
+medium_parking 24x22 0 4 [4, 4] true
+medium_police 22x20 0 4 [4, 4, 4] true
+medium_school 40x34 0 4 [4, 4] true
+medium_substation 22x20 0 12 [] false
+mega_avenue_flats 18x20 0 4 [4, 4] true
+mega_bay_flats 10x18 0 4 [4, 4, 4] true
+mega_crown_tower 30x30 0 8 [4, 4, 4] true
+mega_hillside_flats 14x16 0 4 [4, 4] true
+mega_lattice_tower 28x28 0 8 [4, 4, 4, 4] true
+mega_needle 24x22 0 8 [4, 4, 4] true
+mega_office_pair 44x22 0 8 [4, 4, 4] true
+mega_setback_tower 24x22 0 8 [4, 4, 4] true
+mega_stagger_residences 24x22 0 8 [4, 4, 4, 4] true
+mega_walkup 12x20 0 4 [4, 4] true
+metro_building_site 34x34 0 8 [] true
+metro_factory_hall 24x22 0 14 [] false
+metro_fire_station 20x22 0 5 [4] true
+metro_garage 24x22 0 4 [4, 4] true
+metro_hospital 44x30 0 4 [4, 4, 4] true
+metro_mall 44x36 0 5 [5, 5] true
+metro_office_tower 20x22 0 8 [4, 4, 4] true
+metro_pharmacy 10x18 0 4 [4, 4] true
+metro_police 24x22 0 4 [4, 4] true
+metro_school 40x28 0 4 [4, 4] true
+metro_supermarket 24x22 0 6 [] true
+prop_car_burnt 6x3 0 3 [] false
+prop_car_hatchback 5x3 0 3 [] false
+prop_car_pickup 6x3 0 3 [] false
+prop_car_police 6x3 0 4 [] false
+prop_car_sedan 6x3 0 3 [] false
+prop_car_taxi 6x3 0 4 [] false
+prop_car_van 6x3 0 3 [] false
+prop_park_benches 7x5 0 2 [] false
+prop_park_court 12x9 0 6 [] false
+prop_park_fountain 11x11 0 4 [] false
+prop_park_pavilion 9x9 0 6 [] false
+prop_park_playground 12x10 0 6 [] false
+prop_street_barricades 4x2 0 2 [] false
+prop_street_bus_stop 4x2 0 4 [] false
+prop_street_checkpoint 4x4 0 4 [] false
+prop_street_container 4x3 0 3 [] false
+prop_street_dumpsters 4x2 0 2 [] false
+prop_street_food_cart 4x3 0 4 [] false
+prop_street_gantry 4x2 0 7 [] false
+prop_street_kiosk 4x3 0 4 [] false
+prop_street_luggage 3x3 0 2 [] false
+prop_street_news_boxes 3x1 0 1 [] false
+prop_street_phone_booth 2x2 0 4 [] false
+prop_street_signal_down 4x2 0 2 [] false
+prop_street_traffic_light 4x2 0 6 [] false
+prop_truck_bus 12x4 0 4 [] false
+prop_truck_lorry 12x4 0 5 [] false
+prop_truck_tanker 12x4 0 5 [] false
+small_aegean_cafe 14x20 0 4 [4, 4] true
+small_aegean_flats 16x22 0 4 [4, 4, 4] true
+small_aegean_hotel 22x20 0 4 [4, 4] true
+small_aegean_narrow 10x20 0 4 [4, 4, 4] true
+small_clinic 24x22 0 4 [4, 4] true
+small_fire_station 22x20 0 6 [4] true
+small_nordic_flats 18x20 0 4 [4, 4, 4] true
+small_nordic_house 13x18 0 4 [4] true
+small_nordic_shed 22x20 0 18 [] false
+small_nordic_shop 10x20 0 4 [4, 4] true
+small_pharmacy 12x20 0 4 [4, 4] true
+small_police 22x20 0 4 [4, 4] true
+small_rosewood_books 10x20 0 4 [4, 4] true
+small_rosewood_carts 22x18 0 9 [] false
+small_rosewood_craftsman 15x20 0 4 [] true
+small_rosewood_loft 18x22 0 4 [4, 4, 4] true
+small_school 24x22 0 4 [4, 4] true
+small_supermarket 24x22 0 9 [] false
+small_workshop 20x20 0 14 [] false
+town_bank 13x19 0 14 [] false
+town_blacksmith 14x18 0 14 [] false
+town_cabin_timber 13x16 0 15 [] false
+town_clinic_bayou 18x19 0 17 [] false
+town_clinic_heartland 18x17 0 16 [] false
+town_clinic_savanna 18x17 0 16 [] false
+town_clinic_timber 18x17 0 16 [] false
+town_cottage_bayou 15x16 0 15 [] false
+town_diner 20x15 0 14 [] false
+town_doctor 13x19 0 16 [] false
+town_drugstore 12x18 0 13 [] false
+town_garage_bayou 18x15 0 11 [] false
+town_garage_heartland 18x15 0 11 [] false
+town_garage_savanna 18x15 0 11 [] false
+town_gas_station 24x21 0 14 [] false
+town_general_store 15x18 0 16 [] false
+town_grocery 24x20 0 13 [] false
+town_hotel 17x22 0 21 [] false
+town_house_heartland 17x16 0 19 [] false
+town_house_savanna 15x14 0 13 [] false
+town_house_timber 17x16 0 19 [] false
+town_livery 17x22 0 16 [] false
+town_motel 24x20 0 15 [] false
+town_pharmacy_bayou 14x18 0 16 [] false
+town_pharmacy_heartland 14x16 0 15 [] false
+town_pharmacy_savanna 14x16 0 15 [] false
+town_pharmacy_timber 14x16 0 15 [] false
+town_police_bayou 18x19 0 17 [] false
+town_police_heartland 18x17 0 16 [] false
+town_police_savanna 18x17 0 16 [] false
+town_police_timber 18x17 0 16 [] false
+town_ranch_heartland 22x18 0 15 [] false
+town_ranch_savanna 22x18 0 15 [] false
+town_rowhouse 10x16 0 15 [] false
+town_saloon 19x22 0 17 [] false
+town_sawmill_timber 26x20 0 16 [] false
+town_school_bayou 24x24 0 18 [] false
+town_school_frontier 24x23 0 17 [] false
+town_school_heartland 24x23 0 17 [] false
+town_school_savanna 24x23 0 17 [] false
+town_school_timber 24x23 0 17 [] false
+town_sheriff 13x18 0 14 [] false
+town_shop_bayou 12x19 0 17 [] false
+town_shop_heartland 12x17 0 16 [] false
+town_shop_savanna 12x17 0 16 [] false
+town_shop_timber 12x17 0 16 [] false
+town_stilt_house_bayou 17x19 0 16 [] false
+town_water_tower 11x11 0 21 [] false
+village_barn_cold 15x18 0 15 [] false
+village_barn_desert 18x15 0 11 [] false
+village_barn_plains 15x18 0 15 [] false
+village_barn_warm 18x15 0 11 [] false
+village_barn_wet 18x15 0 11 [] false
+village_cottage_cold 15x14 0 13 [] false
+village_cottage_desert 15x14 0 13 [] false
+village_cottage_plains 15x14 0 13 [] false
+village_cottage_warm 15x14 0 13 [] false
+village_cottage_wet 15x14 0 14 [] false
+village_farmhouse_cold 17x16 0 19 [] false
+village_farmhouse_desert 17x16 0 19 [] false
+village_farmhouse_plains 17x16 0 19 [] false
+village_farmhouse_warm 17x16 0 19 [] false
+village_farmhouse_wet 17x16 0 19 [] false
+village_field_cold 17x14 0 7 [] false
+village_field_desert 17x14 0 7 [] false
+village_field_plains 17x14 0 7 [] false
+village_field_warm 17x14 0 7 [] false
+village_field_wet 17x14 0 7 [] false
+village_greenhouse 13x17 0 9 [] false
+village_shelter_cold 11x11 0 10 [] false
+village_shelter_desert 11x11 0 10 [] false
+village_shelter_plains 11x11 0 10 [] false
+village_shelter_warm 11x11 0 10 [] false
+village_shelter_wet 11x11 0 10 [] false
+village_shop_cold 18x18 0 13 [] false
+village_shop_desert 18x18 0 13 [] false
+village_shop_plains 18x18 0 13 [] false
+village_shop_warm 18x18 0 13 [] false
+village_shop_wet 18x18 0 13 [] false

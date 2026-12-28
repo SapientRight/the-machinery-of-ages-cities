@@ -1,0 +1,50 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_rosewood_books/base",
+    "floors": [
+      "tmoa_cities:small_rosewood_books/floor_1",
+      "tmoa_cities:small_rosewood_books/floor_2"
+    ],
+    "roof": "tmoa_cities:small_rosewood_books/roof",
+    "basement": "tmoa_cities:small_rosewood_books/basement"
+  },
+  "category": "retail",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 12,
+  "min_floors": 1,
+  "max_floors": 3,
+  "rubble": [
+    "i_architecture:dark_bricks",
+    "minecraft:cobblestone",
+    "minecraft:dark_oak_planks",
+    "minecraft:gravel"
+  ],
+  "variants": [
+    {
+      "i_architecture:dark_bricks": "i_architecture:dark_bricks"
+    },
+    {
+      "tfmg:green_concrete": "tfmg:blue_concrete",
+      "tfmg:green_concrete_slab": "tfmg:blue_concrete_slab",
+      "i_architecture:dark_bricks": "i_architecture:ash_bricks",
+      "i_architecture:horizontal_dark_bricks": "i_architecture:horizontal_ash_bricks",
+      "i_architecture:dark_bricks_stairs": "i_architecture:ash_bricks_stairs"
+    },
+    {
+      "tfmg:green_concrete": "tfmg:orange_concrete",
+      "tfmg:green_concrete_slab": "tfmg:orange_concrete_slab",
+      "i_architecture:dark_bricks": "i_architecture:soot_bricks",
+      "i_architecture:horizontal_dark_bricks": "i_architecture:horizontal_soot_bricks",
+      "i_architecture:dark_bricks_stairs": "i_architecture:soot_bricks_stairs"
+    }
+  ],
+  "tiers": [
+    "small"
+  ],
+  "styles": [
+    "small_rosewood"
+  ]
+}

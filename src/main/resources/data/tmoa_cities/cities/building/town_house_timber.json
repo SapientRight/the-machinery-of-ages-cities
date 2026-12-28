@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_house_timber/base",
+    "basement": "tmoa_cities:town_house_timber/basement"
+  },
+  "category": "residential",
+  "weight": 14,
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_timber"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:spruce_planks",
+    "minecraft:birch_planks",
+    "minecraft:stripped_spruce_wood",
+    "minecraft:cobblestone",
+    "minecraft:spruce_log",
+    "minecraft:spruce_planks",
+    "minecraft:birch_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

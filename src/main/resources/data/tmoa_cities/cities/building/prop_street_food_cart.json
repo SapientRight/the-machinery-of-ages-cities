@@ -1,0 +1,28 @@
+{
+  "parts": {
+    "base": "tmoa_cities:prop_street_food_cart/base"
+  },
+  "category": "street",
+  "loot": "retail",
+  "tiers": [
+    "prop"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 6,
+  "variants": [
+    {},
+    {
+      "minecraft:red_wool": "minecraft:blue_wool"
+    },
+    {
+      "minecraft:red_wool": "minecraft:green_wool"
+    }
+  ]
+}

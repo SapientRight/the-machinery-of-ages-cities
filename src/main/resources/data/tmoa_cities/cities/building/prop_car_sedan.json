@@ -1,0 +1,63 @@
+{
+  "parts": {
+    "base": "tmoa_cities:prop_car_sedan/base"
+  },
+  "category": "car",
+  "loot": "residential",
+  "tiers": [
+    "prop"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 16,
+  "variants": [
+    {
+      "tfmg:white_concrete": "tfmg:white_concrete",
+      "tfmg:white_concrete_slab": "tfmg:white_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:white_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:white_concrete_wall"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:gray_concrete",
+      "tfmg:white_concrete_slab": "tfmg:gray_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:gray_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:gray_concrete_wall"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:blue_concrete",
+      "tfmg:white_concrete_slab": "tfmg:blue_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:blue_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:blue_concrete_wall"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:red_concrete",
+      "tfmg:white_concrete_slab": "tfmg:red_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:red_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:red_concrete_wall"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:cyan_concrete",
+      "tfmg:white_concrete_slab": "tfmg:cyan_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:cyan_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:cyan_concrete_wall"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:light_gray_concrete",
+      "tfmg:white_concrete_slab": "tfmg:light_gray_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:light_gray_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:light_gray_concrete_wall"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:brown_concrete",
+      "tfmg:white_concrete_slab": "tfmg:brown_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:brown_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:brown_concrete_wall"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_aegean_flats/base",
+    "ground_floors": [
+      "tmoa_cities:small_aegean_flats/ground_2",
+      "tmoa_cities:small_aegean_flats/ground_3",
+      "tmoa_cities:small_aegean_flats/ground_4",
+      "tmoa_cities:small_aegean_flats/ground_5"
+    ],
+    "floors": [
+      "tmoa_cities:small_aegean_flats/floor_1",
+      "tmoa_cities:small_aegean_flats/floor_2",
+      "tmoa_cities:small_aegean_flats/floor_3"
+    ],
+    "roof": "tmoa_cities:small_aegean_flats/roof",
+    "basement": "tmoa_cities:small_aegean_flats/basement"
+  },
+  "ground_floors_since": "1.4.0",
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 14,
+  "min_floors": 2,
+  "max_floors": 6,
+  "tiers": [
+    "small"
+  ],
+  "styles": [
+    "small_aegean"
+  ],
+  "variants": [
+    {
+      "minecraft:white_concrete": "minecraft:white_concrete"
+    },
+    {
+      "minecraft:white_concrete": "minecraft:white_terracotta",
+      "tfmg:orange_concrete": "tfmg:red_concrete",
+      "tfmg:orange_concrete_slab": "tfmg:red_concrete_slab"
+    },
+    {
+      "minecraft:white_concrete": "tfmg:light_blue_concrete",
+      "tfmg:orange_concrete": "tfmg:blue_concrete",
+      "tfmg:orange_concrete_slab": "tfmg:blue_concrete_slab"
+    }
+  ],
+  "rubble": [
+    "minecraft:cobblestone",
+    "minecraft:white_concrete",
+    "tfmg:white_concrete",
+    "minecraft:gravel"
+  ]
+}

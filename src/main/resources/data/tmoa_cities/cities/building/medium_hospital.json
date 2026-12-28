@@ -1,0 +1,37 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_hospital/base",
+    "floors": [
+      "tmoa_cities:medium_hospital/floor_1",
+      "tmoa_cities:medium_hospital/floor_2",
+      "tmoa_cities:medium_hospital/floor_3"
+    ],
+    "roof": "tmoa_cities:medium_hospital/roof",
+    "basement": "tmoa_cities:medium_hospital/basement"
+  },
+  "category": "medical",
+  "role": "hospital",
+  "zones": [
+    "mid",
+    "core"
+  ],
+  "weight": 5,
+  "max": 1,
+  "min_floors": 4,
+  "max_floors": 6,
+  "rubble": [
+    "minecraft:white_concrete",
+    "tfmg:white_concrete",
+    "minecraft:cobblestone",
+    "i_architecture:metal_plate_block"
+  ],
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_eixample",
+    "medium_harbour",
+    "medium_motor"
+  ],
+  "basement_chance": 0.9
+}

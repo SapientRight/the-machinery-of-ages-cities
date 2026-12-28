@@ -1,0 +1,50 @@
+{
+  "parts": {
+    "base": "tmoa_cities:city_bank/base",
+    "basement": "tmoa_cities:city_bank/basement"
+  },
+  "category": "office",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 1,
+  "max": 3,
+  "role": "bank",
+  "tiers": [
+    "small",
+    "medium",
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ],
+  "rubble": [
+    "minecraft:light_gray_concrete",
+    "minecraft:smooth_quartz",
+    "minecraft:polished_deepslate",
+    "minecraft:white_concrete",
+    "minecraft:gray_concrete",
+    "minecraft:light_gray_concrete",
+    "minecraft:smooth_quartz",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "minecraft:blue_concrete": "minecraft:green_concrete",
+      "minecraft:blue_carpet": "minecraft:green_carpet"
+    },
+    {
+      "minecraft:blue_concrete": "minecraft:red_concrete",
+      "minecraft:blue_carpet": "minecraft:red_carpet"
+    },
+    {
+      "minecraft:blue_concrete": "minecraft:black_concrete",
+      "minecraft:blue_carpet": "minecraft:black_carpet"
+    }
+  ],
+  "basement_chance": 0.8
+}

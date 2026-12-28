@@ -1,0 +1,46 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_ranch_heartland/base",
+    "basement": "tmoa_cities:town_ranch_heartland/basement"
+  },
+  "category": "residential",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_heartland"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 16,
+  "rubble": [
+    "tfmg:white_concrete",
+    "minecraft:birch_planks",
+    "minecraft:smooth_quartz",
+    "minecraft:stone_bricks",
+    "minecraft:bricks",
+    "tfmg:white_concrete",
+    "minecraft:birch_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {
+      "minecraft:birch_planks": "minecraft:birch_planks"
+    },
+    {
+      "minecraft:birch_planks": "minecraft:light_blue_terracotta"
+    },
+    {
+      "minecraft:birch_planks": "minecraft:yellow_terracotta"
+    },
+    {
+      "minecraft:birch_planks": "minecraft:light_gray_terracotta"
+    },
+    {
+      "minecraft:birch_planks": "minecraft:white_terracotta"
+    }
+  ]
+}

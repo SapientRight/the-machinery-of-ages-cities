@@ -1,0 +1,49 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_stairway_flats/base",
+    "floors": [
+      "tmoa_cities:small_stairway_flats/floor_1",
+      "tmoa_cities:small_stairway_flats/floor_2",
+      "tmoa_cities:small_stairway_flats/floor_3"
+    ],
+    "roof": "tmoa_cities:small_stairway_flats/roof"
+  },
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "min_floors": 2,
+  "max_floors": 3,
+  "since": "1.4.0",
+  "rubble": [
+    "minecraft:bricks",
+    "tfmg:light_gray_concrete",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "small"
+  ],
+  "styles": [
+    "small_aegean",
+    "small_nordic",
+    "small_rosewood"
+  ],
+  "weight": 9,
+  "max": 4,
+  "variants": [
+    {
+      "minecraft:bricks": "minecraft:bricks"
+    },
+    {
+      "minecraft:bricks": "minecraft:white_terracotta",
+      "tfmg:green_concrete_slab": "tfmg:blue_concrete_slab"
+    },
+    {
+      "minecraft:bricks": "i_architecture:ash_bricks",
+      "tfmg:green_concrete_slab": "tfmg:red_concrete_slab"
+    }
+  ]
+}

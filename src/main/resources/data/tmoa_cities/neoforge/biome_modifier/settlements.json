@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "tmoa_cities:settlements",
+  "step": "fluid_springs"
+}

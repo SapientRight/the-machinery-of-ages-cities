@@ -1,0 +1,74 @@
+problems 0, buildings 188, styles 20
+seed 1 settlements 554 9eb5e399cebca5ca, buildings 4117 cacbdb8a99cd9a66, roads 168 89bf79713b33d87d
+seed 1 village/hamlet_cold at -425 2676: blocks e5313241f2706a37
+seed 1 village/hamlet_desert at -3329 -3689: blocks d1f5540ba55ce940
+seed 1 village/hamlet_plains at 650 1637: blocks 328964aeb0c853d9
+seed 1 village/hamlet_warm at -694 1244: blocks 02492a6981ce40cb
+seed 1 village/hamlet_wet at 789 423: blocks 81a5c1b9f828cca9
+seed 1 large/large_dune at 4672 6696: blocks 8ea0575d39e6c74a
+seed 1 large/large_lakeshore at -467 -3718: blocks 75dbea029182e5ae
+seed 1 large/large_neon at 1655 2519: blocks 5c9cfc6bc772198f
+seed 1 medium/medium_eixample at 1705 -695: blocks 4e92d5c42fe99459
+seed 1 medium/medium_harbour at 4701 1699: blocks a05a28848d40adf3
+seed 1 medium/medium_motor at -6847 -588: blocks a5b80f8ca4ad60e6
+seed 1 mega/mega_strait at -2558 -2557: blocks 2e6750df30b3f409
+seed 1 small/small_aegean at 2305 -477: blocks 7b37878a7588a9cf
+seed 1 small/small_nordic at 779 2567: blocks b78fa7517afdbbd7
+seed 1 small/small_rosewood at 1501 1716: blocks ff91b6215e0558f2
+seed 1 town/town_bayou at -1264 442: blocks f018ab7108a3b460
+seed 1 town/town_frontier at -2451 -4580: blocks ec52a24d5decc18b
+seed 1 town/town_heartland at 2784 1200: blocks 0fc22cc5b93e387c
+seed 1 town/town_savanna at 3497 2868: blocks a210a1bfae8db4b0
+seed 1 town/town_timber at 2577 -1719: blocks 812e5b5b3ee0e33f
+seed 1 road chunks 650: blocks 7a7633442d4b9564
+seed 2 settlements 558 622f486895f23988, buildings 5035 ae3e78d95e18754a, roads 153 2c2ebad02d3ac179
+seed 2 village/hamlet_cold at -235 3852: blocks 08880ed2227b1155
+seed 2 village/hamlet_desert at -525 -2770: blocks 107e499e08aa0c1c
+seed 2 village/hamlet_plains at -323 1367: blocks 8f422e72cc3a712e
+seed 2 village/hamlet_warm at 329 801: blocks dfdd17ed1a7b6c93
+seed 2 village/hamlet_wet at -1179 -2789: blocks 4017d2208640abdf
+seed 2 large/large_dune at 5657 6537: blocks d471dba23ad75765
+seed 2 large/large_lakeshore at 3468 1552: blocks 9ab4ffc648d0e308
+seed 2 large/large_neon at 1649 466: blocks c610344414ae0e85
+seed 2 medium/medium_eixample at -5664 -4700: blocks 0a06fc5e228b0b6b
+seed 2 medium/medium_harbour at 9607 -8489: blocks 429fc8d52d0a850d
+seed 2 medium/medium_motor at 5793 -1351: blocks 02aa080e363e55e2
+seed 2 mega/mega_strait at 514 -2562: blocks e382a72235d41a1a
+seed 2 small/small_aegean at -752 -1613: blocks f6a161120c88306e
+seed 2 small/small_nordic at 2455 -2499: blocks 711caedf9766550c
+seed 2 small/small_rosewood at 330 -1455: blocks 7fd915b3951ff78a
+seed 2 town/town_bayou at -2664 809: blocks 553b9a84105ef0ad
+seed 2 town/town_frontier at 6396 -8768: blocks 5a7b97cbb70e8d4f
+seed 2 town/town_heartland at 487 1820: blocks a4c9e4db2a967492
+seed 2 town/town_savanna at 210 -334: blocks c436a789f369f03f
+seed 2 town/town_timber at 793 2557: blocks 886766edf3dab169
+seed 2 road chunks 960: blocks f9cc69dbc0ba3d30
+seed 3 settlements 566 2415864a556cd206, buildings 4771 9e020f079b5c2166, roads 170 0d4b0d6ec48acb3a
+seed 3 village/hamlet_cold at 437 536: blocks 73612f38018aa625
+seed 3 village/hamlet_desert at -4905 -2467: blocks e3495652377ede3e
+seed 3 village/hamlet_plains at -721 -2643: blocks ffebdd16026e891c
+seed 3 village/hamlet_warm at 3311 5779: blocks 1bf0b12585878dbb
+seed 3 village/hamlet_wet at -2447 -1266: blocks 338e4a321db86b9d
+seed 3 large/large_dune at 4572 9638: blocks c0dccf095c857ec3
+seed 3 large/large_lakeshore at -4548 420: blocks c72e28cceb9a94b2
+seed 3 large/large_neon at -2470 -3474: blocks fcd0c254bd1c53d1
+seed 3 medium/medium_harbour at -7692 3441: blocks 81f188c0cf4eb644
+seed 3 medium/medium_motor at 1753 345: blocks f4ff1df4e1a2d9d3
+seed 3 mega/mega_strait at 3585 510: blocks e094bbf7a991f49a
+seed 3 small/small_aegean at -717 -3441: blocks 70c8c67971c19b6d
+seed 3 small/small_nordic at -1449 758: blocks 9f204c9e1c94a25c
+seed 3 small/small_rosewood at -1680 -1573: blocks 5f3406e34b95f2f5
+seed 3 town/town_bayou at -6644 4303: blocks d04000811473baea
+seed 3 town/town_frontier at 843 6379: blocks c24dfa97d7ebfe54
+seed 3 town/town_heartland at 3267 3767: blocks 09aceba2e46fdb0f
+seed 3 town/town_savanna at -3617 -4335: blocks c7548059a0c11ae6
+seed 3 town/town_timber at -690 -1415: blocks 0b559e854b614a19
+seed 3 road chunks 983: blocks b4a409bd58a1611c
+seed 4 settlements 549 fe3ce9e71e5b6ff4, buildings 4591 691e3d29f93da54a, roads 164 b7aa65b50b1a356f
+seed 4 medium/medium_eixample at 2408 6475: blocks f3e033121433f918
+seed 4 road chunks 942: blocks 1cbde895f8e1e8d0
+seed 5 settlements 564 9c95ced78fdc0cc0, buildings 4330 74d5781a04d36e06, roads 169 e34261dfaa24eb25
+seed 5 road chunks 1004: blocks 78d226842e11d67a
+seed 6 settlements 552 4b15253d63fa8b11, buildings 4046 615fdb6561aa3219, roads 168 df0deb9decec0129
+seed 6 road chunks 1055: blocks 122bef158419c5b5
+styles seen {hamlet_cold=3, hamlet_desert=3, hamlet_plains=3, hamlet_warm=3, hamlet_wet=3, large_dune=3, large_lakeshore=3, large_neon=3, medium_eixample=3, medium_harbour=3, medium_motor=3, mega_strait=3, small_aegean=3, small_nordic=3, small_rosewood=3, town_bayou=3, town_frontier=3, town_heartland=3, town_savanna=3, town_timber=3}, blocks compared 88533650

@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_farmhouse_wet/base"
+  },
+  "category": "residential",
+  "weight": 8,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_wet"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:bamboo_planks",
+    "minecraft:jungle_planks",
+    "minecraft:stripped_jungle_wood",
+    "minecraft:stripped_jungle_log",
+    "i_architecture:ceramic_floortiles",
+    "minecraft:bamboo_planks",
+    "minecraft:jungle_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

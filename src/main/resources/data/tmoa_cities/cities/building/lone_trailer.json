@@ -1,0 +1,45 @@
+{
+  "parts": {
+    "base": "tmoa_cities:lone_trailer/base"
+  },
+  "category": "residential",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:oak_planks",
+    "tfmg:white_concrete",
+    "minecraft:birch_planks",
+    "minecraft:smooth_stone",
+    "tfmg:light_blue_concrete",
+    "minecraft:oak_planks",
+    "tfmg:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "tfmg:light_blue_concrete": "tfmg:red_concrete",
+      "tfmg:red_concrete": "tfmg:blue_concrete",
+      "tfmg:red_concrete_slab": "tfmg:blue_concrete_slab"
+    },
+    {
+      "tfmg:light_blue_concrete": "tfmg:green_concrete",
+      "tfmg:red_concrete": "tfmg:yellow_concrete",
+      "tfmg:red_concrete_slab": "tfmg:yellow_concrete_slab"
+    },
+    {
+      "tfmg:light_blue_concrete": "tfmg:orange_concrete",
+      "tfmg:red_concrete": "tfmg:gray_concrete",
+      "tfmg:red_concrete_slab": "tfmg:gray_concrete_slab"
+    }
+  ]
+}

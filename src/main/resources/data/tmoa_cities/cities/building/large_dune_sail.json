@@ -1,0 +1,42 @@
+{
+  "parts": {
+    "base": "tmoa_cities:large_dune_sail/base",
+    "floors": [
+      "tmoa_cities:large_dune_sail/floor_1",
+      "tmoa_cities:large_dune_sail/floor_2",
+      "tmoa_cities:large_dune_sail/floor_3"
+    ],
+    "roof": "tmoa_cities:large_dune_sail/roof",
+    "basement": "tmoa_cities:large_dune_sail/basement"
+  },
+  "category": "office",
+  "zones": [
+    "core"
+  ],
+  "weight": 12,
+  "max": 1,
+  "min_development": 0.55,
+  "min_floors": 20,
+  "max_floors": 36,
+  "variants": [
+    {},
+    {
+      "minecraft:light_blue_stained_glass": "minecraft:blue_stained_glass"
+    },
+    {
+      "minecraft:light_blue_stained_glass": "minecraft:white_stained_glass"
+    }
+  ],
+  "rubble": [
+    "tfmg:concrete",
+    "minecraft:smooth_sandstone",
+    "minecraft:cobblestone",
+    "minecraft:sandstone"
+  ],
+  "tiers": [
+    "large"
+  ],
+  "styles": [
+    "large_dune"
+  ]
+}

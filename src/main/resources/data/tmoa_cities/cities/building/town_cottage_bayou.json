@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_cottage_bayou/base"
+  },
+  "category": "residential",
+  "weight": 12,
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_bayou"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:dark_oak_planks",
+    "minecraft:jungle_planks",
+    "minecraft:spruce_planks",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:birch_planks",
+    "minecraft:dark_oak_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

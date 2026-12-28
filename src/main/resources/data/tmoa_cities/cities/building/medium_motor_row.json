@@ -1,0 +1,48 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_motor_row/base",
+    "floors": [
+      "tmoa_cities:medium_motor_row/floor_1",
+      "tmoa_cities:medium_motor_row/floor_2"
+    ],
+    "roof": "tmoa_cities:medium_motor_row/roof",
+    "basement": "tmoa_cities:medium_motor_row/basement"
+  },
+  "category": "residential",
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 16,
+  "min_floors": 1,
+  "max_floors": 3,
+  "rubble": [
+    "i_architecture:dark_bricks",
+    "minecraft:cobblestone",
+    "tfmg:white_concrete",
+    "minecraft:oak_planks"
+  ],
+  "variants": [
+    {
+      "i_architecture:dark_bricks": "i_architecture:dark_bricks"
+    },
+    {
+      "i_architecture:dark_bricks": "i_architecture:muddy_bricks",
+      "minecraft:spruce_planks": "tfmg:green_concrete"
+    },
+    {
+      "i_architecture:dark_bricks": "i_architecture:ash_bricks",
+      "minecraft:spruce_planks": "tfmg:blue_concrete"
+    },
+    {
+      "i_architecture:dark_bricks": "i_architecture:sandy_bricks",
+      "minecraft:spruce_planks": "tfmg:red_concrete"
+    }
+  ],
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_motor"
+  ]
+}

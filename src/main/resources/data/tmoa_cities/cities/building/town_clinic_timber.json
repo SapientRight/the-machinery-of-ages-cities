@@ -1,0 +1,31 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_clinic_timber/base",
+    "basement": "tmoa_cities:town_clinic_timber/basement"
+  },
+  "category": "medical",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_timber"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 8,
+  "role": "clinic",
+  "max": 1,
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:spruce_planks",
+    "minecraft:stripped_spruce_wood",
+    "minecraft:cobblestone",
+    "minecraft:spruce_log",
+    "minecraft:birch_planks",
+    "minecraft:spruce_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

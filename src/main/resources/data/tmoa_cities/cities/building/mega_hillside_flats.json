@@ -1,0 +1,58 @@
+{
+  "parts": {
+    "base": "tmoa_cities:mega_hillside_flats/base",
+    "floors": [
+      "tmoa_cities:mega_hillside_flats/floor_1",
+      "tmoa_cities:mega_hillside_flats/floor_2"
+    ],
+    "roof": "tmoa_cities:mega_hillside_flats/roof",
+    "basement": "tmoa_cities:mega_hillside_flats/basement"
+  },
+  "zones": [
+    "edge"
+  ],
+  "weight": 12,
+  "min_floors": 1,
+  "max_floors": 4,
+  "variants": [
+    {},
+    {
+      "tfmg:white_concrete": "tfmg:orange_concrete",
+      "tfmg:white_concrete_slab": "tfmg:orange_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:orange_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:orange_concrete_wall"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:yellow_concrete",
+      "tfmg:white_concrete_slab": "tfmg:yellow_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:yellow_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:yellow_concrete_wall"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:pink_concrete",
+      "tfmg:white_concrete_slab": "tfmg:pink_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:pink_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:pink_concrete_wall"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:light_blue_concrete",
+      "tfmg:white_concrete_slab": "tfmg:light_blue_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:light_blue_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:light_blue_concrete_wall"
+    }
+  ],
+  "rubble": [
+    "minecraft:bricks",
+    "tfmg:concrete",
+    "minecraft:gravel",
+    "minecraft:cobblestone"
+  ],
+  "tiers": [
+    "mega"
+  ],
+  "styles": [
+    "mega_strait"
+  ],
+  "min_development": 0,
+  "category": "residential"
+}

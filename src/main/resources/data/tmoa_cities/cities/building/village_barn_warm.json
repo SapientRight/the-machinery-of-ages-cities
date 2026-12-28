@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_barn_warm/base"
+  },
+  "category": "industrial",
+  "weight": 6,
+  "max": 2,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_warm"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "i_architecture:rusted_iron_sheetmetal",
+    "minecraft:white_terracotta",
+    "minecraft:packed_mud",
+    "minecraft:mud_bricks",
+    "minecraft:stripped_dark_oak_log",
+    "i_architecture:rusted_iron_sheetmetal",
+    "minecraft:white_terracotta",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

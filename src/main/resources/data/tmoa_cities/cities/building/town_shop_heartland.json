@@ -1,0 +1,51 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_shop_heartland/base",
+    "basement": "tmoa_cities:town_shop_heartland/basement"
+  },
+  "category": "retail",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_heartland"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 16,
+  "rubble": [
+    "tfmg:gray_concrete",
+    "tfmg:white_concrete",
+    "minecraft:bricks",
+    "tfmg:concrete",
+    "minecraft:oak_planks",
+    "tfmg:gray_concrete",
+    "tfmg:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {
+      "minecraft:bricks": "minecraft:bricks",
+      "tfmg:blue_concrete_slab": "tfmg:blue_concrete_slab"
+    },
+    {
+      "minecraft:bricks": "i_architecture:sandy_bricks",
+      "tfmg:blue_concrete_slab": "tfmg:red_concrete_slab"
+    },
+    {
+      "minecraft:bricks": "i_architecture:muddy_bricks",
+      "tfmg:blue_concrete_slab": "tfmg:green_concrete_slab"
+    },
+    {
+      "minecraft:bricks": "minecraft:mud_bricks",
+      "tfmg:blue_concrete_slab": "tfmg:orange_concrete_slab"
+    },
+    {
+      "minecraft:bricks": "i_architecture:ash_bricks",
+      "tfmg:blue_concrete_slab": "tfmg:cyan_concrete_slab"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "parts": {
+    "base": "tmoa_cities:prop_street_phone_booth/base"
+  },
+  "category": "street",
+  "loot": "residential",
+  "tiers": [
+    "prop"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 6,
+  "variants": [
+    {
+      "tfmg:blue_concrete": "tfmg:blue_concrete",
+      "tfmg:blue_concrete_slab": "tfmg:blue_concrete_slab",
+      "tfmg:blue_concrete_stairs": "tfmg:blue_concrete_stairs",
+      "tfmg:blue_concrete_wall": "tfmg:blue_concrete_wall"
+    },
+    {
+      "tfmg:blue_concrete": "tfmg:red_concrete",
+      "tfmg:blue_concrete_slab": "tfmg:red_concrete_slab",
+      "tfmg:blue_concrete_stairs": "tfmg:red_concrete_stairs",
+      "tfmg:blue_concrete_wall": "tfmg:red_concrete_wall"
+    },
+    {
+      "tfmg:blue_concrete": "tfmg:gray_concrete",
+      "tfmg:blue_concrete_slab": "tfmg:gray_concrete_slab",
+      "tfmg:blue_concrete_stairs": "tfmg:gray_concrete_stairs",
+      "tfmg:blue_concrete_wall": "tfmg:gray_concrete_wall"
+    }
+  ]
+}

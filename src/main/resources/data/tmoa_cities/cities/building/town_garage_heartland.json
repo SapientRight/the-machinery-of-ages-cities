@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_garage_heartland/base"
+  },
+  "category": "industrial",
+  "weight": 8,
+  "max": 1,
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_heartland"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "i_architecture:iron_sheetmetal",
+    "tfmg:white_concrete",
+    "tfmg:concrete",
+    "minecraft:stone_bricks",
+    "minecraft:light_gray_concrete",
+    "i_architecture:iron_sheetmetal",
+    "tfmg:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

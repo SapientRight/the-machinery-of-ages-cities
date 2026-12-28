@@ -1,0 +1,26 @@
+{
+  "parts": {
+    "base": "tmoa_cities:guard_post/base"
+  },
+  "category": "police",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:light_gray_concrete",
+    "minecraft:white_concrete",
+    "tfmg:concrete",
+    "minecraft:spruce_planks",
+    "minecraft:light_gray_concrete",
+    "minecraft:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

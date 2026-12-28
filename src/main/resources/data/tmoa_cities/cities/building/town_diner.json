@@ -1,0 +1,52 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_diner/base",
+    "basement": "tmoa_cities:town_diner/basement"
+  },
+  "category": "retail",
+  "loot": "cafe",
+  "role": "diner",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_heartland",
+    "town_frontier",
+    "town_savanna"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 6,
+  "max": 1,
+  "rubble": [
+    "minecraft:light_gray_concrete",
+    "tfmg:red_concrete",
+    "minecraft:smooth_quartz",
+    "i_architecture:ceramic_tiles",
+    "minecraft:cyan_concrete",
+    "minecraft:light_gray_concrete",
+    "tfmg:red_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {
+      "tfmg:red_concrete": "tfmg:red_concrete",
+      "create_new_furnitures:train_bench": "create_new_furnitures:train_bench",
+      "minecraft:cyan_concrete": "minecraft:cyan_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:cyan_concrete",
+      "create_new_furnitures:train_bench": "create_new_furnitures:train_bench",
+      "minecraft:cyan_concrete": "minecraft:red_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:yellow_concrete",
+      "create_new_furnitures:train_bench": "create_new_furnitures:train_bench",
+      "minecraft:cyan_concrete": "minecraft:red_concrete"
+    }
+  ]
+}

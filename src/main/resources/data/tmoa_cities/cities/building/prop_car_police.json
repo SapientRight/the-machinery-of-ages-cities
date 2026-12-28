@@ -1,0 +1,27 @@
+{
+  "parts": {
+    "base": "tmoa_cities:prop_car_police/base"
+  },
+  "category": "car",
+  "loot": "residential",
+  "tiers": [
+    "prop"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 5,
+  "variants": [
+    {
+      "tfmg:gray_concrete": "minecraft:black_concrete"
+    },
+    {
+      "tfmg:gray_concrete": "tfmg:blue_concrete"
+    }
+  ]
+}

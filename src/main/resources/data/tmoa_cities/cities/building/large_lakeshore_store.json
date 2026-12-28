@@ -1,0 +1,49 @@
+{
+  "parts": {
+    "base": "tmoa_cities:large_lakeshore_store/base",
+    "floors": [
+      "tmoa_cities:large_lakeshore_store/floor_1",
+      "tmoa_cities:large_lakeshore_store/floor_2"
+    ],
+    "roof": "tmoa_cities:large_lakeshore_store/roof",
+    "basement": "tmoa_cities:large_lakeshore_store/basement"
+  },
+  "category": "retail",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "min_floors": 2,
+  "max_floors": 5,
+  "variants": [
+    {},
+    {
+      "tfmg:green_concrete": "tfmg:red_concrete",
+      "tfmg:green_concrete_slab": "tfmg:red_concrete_slab",
+      "tfmg:green_concrete_stairs": "tfmg:red_concrete_stairs",
+      "tfmg:green_concrete_wall": "tfmg:red_concrete_wall"
+    },
+    {
+      "create:cut_limestone": "tfmg:white_concrete",
+      "create:cut_limestone_slab": "tfmg:white_concrete_slab",
+      "tfmg:green_concrete": "tfmg:blue_concrete",
+      "tfmg:green_concrete_slab": "tfmg:blue_concrete_slab",
+      "tfmg:green_concrete_stairs": "tfmg:blue_concrete_stairs",
+      "tfmg:green_concrete_wall": "tfmg:blue_concrete_wall"
+    }
+  ],
+  "weight": 30,
+  "max": 2,
+  "min_development": 0,
+  "rubble": [
+    "create:cut_limestone",
+    "minecraft:bricks",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "large"
+  ],
+  "styles": [
+    "large_lakeshore"
+  ]
+}

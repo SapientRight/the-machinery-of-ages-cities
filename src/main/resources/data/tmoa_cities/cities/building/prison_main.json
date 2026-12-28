@@ -1,0 +1,28 @@
+{
+  "parts": {
+    "base": "tmoa_cities:prison_main/base"
+  },
+  "category": "police",
+  "loot": "prison",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:light_gray_concrete",
+    "tfmg:concrete",
+    "minecraft:polished_andesite",
+    "minecraft:stone_bricks",
+    "minecraft:spruce_planks",
+    "minecraft:light_gray_concrete",
+    "tfmg:concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

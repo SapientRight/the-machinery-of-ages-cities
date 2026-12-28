@@ -1,0 +1,42 @@
+{
+  "parts": {
+    "base": "tmoa_cities:large_lakeshore_bundle/base",
+    "floors": [
+      "tmoa_cities:large_lakeshore_bundle/floor_1",
+      "tmoa_cities:large_lakeshore_bundle/floor_2",
+      "tmoa_cities:large_lakeshore_bundle/floor_3"
+    ],
+    "roof": "tmoa_cities:large_lakeshore_bundle/roof",
+    "basement": "tmoa_cities:large_lakeshore_bundle/basement"
+  },
+  "category": "office",
+  "zones": [
+    "core"
+  ],
+  "weight": 12,
+  "max": 2,
+  "min_development": 0.5,
+  "min_floors": 20,
+  "max_floors": 34,
+  "variants": [
+    {},
+    {
+      "minecraft:gray_stained_glass": "minecraft:brown_stained_glass"
+    },
+    {
+      "minecraft:gray_stained_glass": "minecraft:blue_stained_glass"
+    }
+  ],
+  "rubble": [
+    "tfmg:rebar_concrete",
+    "tfmg:concrete",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "large"
+  ],
+  "styles": [
+    "large_lakeshore"
+  ]
+}

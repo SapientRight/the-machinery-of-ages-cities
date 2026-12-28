@@ -1,0 +1,58 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_harbour_quay/base",
+    "ground_floors": [
+      "tmoa_cities:medium_harbour_quay/ground_2",
+      "tmoa_cities:medium_harbour_quay/ground_3",
+      "tmoa_cities:medium_harbour_quay/ground_4",
+      "tmoa_cities:medium_harbour_quay/ground_5"
+    ],
+    "floors": [
+      "tmoa_cities:medium_harbour_quay/floor_1",
+      "tmoa_cities:medium_harbour_quay/floor_2",
+      "tmoa_cities:medium_harbour_quay/floor_3"
+    ],
+    "roof": "tmoa_cities:medium_harbour_quay/roof",
+    "basement": "tmoa_cities:medium_harbour_quay/basement"
+  },
+  "ground_floors_since": "1.4.0",
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 16,
+  "min_floors": 3,
+  "max_floors": 6,
+  "rubble": [
+    "minecraft:white_concrete",
+    "tfmg:gray_concrete",
+    "minecraft:cobblestone",
+    "i_architecture:dark_bricks"
+  ],
+  "variants": [
+    {
+      "tfmg:yellow_concrete": "tfmg:yellow_concrete"
+    },
+    {
+      "tfmg:yellow_concrete": "tfmg:red_concrete"
+    },
+    {
+      "tfmg:yellow_concrete": "tfmg:cyan_concrete"
+    },
+    {
+      "tfmg:yellow_concrete": "i_architecture:dark_bricks",
+      "minecraft:white_concrete": "tfmg:light_gray_concrete"
+    },
+    {
+      "tfmg:yellow_concrete": "tfmg:green_concrete"
+    }
+  ],
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_harbour"
+  ]
+}

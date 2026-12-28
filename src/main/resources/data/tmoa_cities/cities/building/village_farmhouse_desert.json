@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_farmhouse_desert/base",
+    "basement": "tmoa_cities:village_farmhouse_desert/basement"
+  },
+  "category": "residential",
+  "weight": 8,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_desert"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:smooth_sandstone",
+    "tfmg:white_concrete",
+    "minecraft:white_terracotta",
+    "minecraft:orange_terracotta",
+    "minecraft:light_gray_terracotta",
+    "minecraft:smooth_sandstone",
+    "tfmg:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

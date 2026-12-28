@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_barn_plains/base"
+  },
+  "category": "industrial",
+  "weight": 6,
+  "max": 2,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_plains"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:mangrove_planks",
+    "minecraft:spruce_planks",
+    "minecraft:deepslate_tiles",
+    "minecraft:stone_bricks",
+    "minecraft:stripped_birch_log",
+    "minecraft:mangrove_planks",
+    "minecraft:spruce_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

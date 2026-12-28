@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_police_bayou/base"
+  },
+  "category": "police",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_bayou"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 8,
+  "role": "police",
+  "max": 1,
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:jungle_planks",
+    "minecraft:dark_oak_planks",
+    "tfmg:concrete",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:birch_planks",
+    "minecraft:jungle_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

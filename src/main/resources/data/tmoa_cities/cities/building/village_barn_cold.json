@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_barn_cold/base"
+  },
+  "category": "industrial",
+  "weight": 6,
+  "max": 2,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_cold"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:red_terracotta",
+    "minecraft:spruce_planks",
+    "tfmg:light_gray_concrete",
+    "minecraft:cobblestone",
+    "minecraft:stripped_birch_log",
+    "minecraft:red_terracotta",
+    "minecraft:spruce_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

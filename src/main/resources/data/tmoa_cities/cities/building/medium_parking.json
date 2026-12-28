@@ -1,0 +1,47 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_parking/base",
+    "floors": [
+      "tmoa_cities:medium_parking/floor_1",
+      "tmoa_cities:medium_parking/floor_2"
+    ],
+    "roof": "tmoa_cities:medium_parking/roof",
+    "basement": [
+      "tmoa_cities:medium_parking/basement",
+      "tmoa_cities:medium_parking/basement_2"
+    ]
+  },
+  "category": "industrial",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 5,
+  "max": 2,
+  "min_floors": 2,
+  "max_floors": 4,
+  "rubble": [
+    "tfmg:concrete",
+    "tfmg:light_gray_concrete",
+    "minecraft:gravel"
+  ],
+  "variants": [
+    {
+      "tfmg:yellow_concrete": "tfmg:yellow_concrete"
+    },
+    {
+      "tfmg:yellow_concrete": "tfmg:orange_concrete"
+    },
+    {
+      "tfmg:yellow_concrete": "tfmg:cyan_concrete"
+    }
+  ],
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_eixample",
+    "medium_harbour",
+    "medium_motor"
+  ]
+}

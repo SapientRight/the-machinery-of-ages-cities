@@ -1,0 +1,33 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_school_heartland/base",
+    "basement": "tmoa_cities:town_school_heartland/basement"
+  },
+  "category": "civic",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_heartland"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 8,
+  "role": "school",
+  "max": 1,
+  "rubble": [
+    "tfmg:gray_concrete",
+    "tfmg:white_concrete",
+    "minecraft:bricks",
+    "tfmg:concrete",
+    "minecraft:stone_bricks",
+    "tfmg:gray_concrete",
+    "tfmg:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "basement_chance": 0.6
+}

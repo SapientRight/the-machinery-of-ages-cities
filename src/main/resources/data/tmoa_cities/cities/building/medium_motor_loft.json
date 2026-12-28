@@ -1,0 +1,51 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_motor_loft/base",
+    "ground_floors": [
+      "tmoa_cities:medium_motor_loft/ground_2",
+      "tmoa_cities:medium_motor_loft/ground_3",
+      "tmoa_cities:medium_motor_loft/ground_4",
+      "tmoa_cities:medium_motor_loft/ground_5"
+    ],
+    "floors": [
+      "tmoa_cities:medium_motor_loft/floor_1",
+      "tmoa_cities:medium_motor_loft/floor_2",
+      "tmoa_cities:medium_motor_loft/floor_3"
+    ],
+    "roof": "tmoa_cities:medium_motor_loft/roof",
+    "basement": "tmoa_cities:medium_motor_loft/basement"
+  },
+  "ground_floors_since": "1.4.0",
+  "min_floors": 3,
+  "max_floors": 7,
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_motor"
+  ],
+  "variants": [
+    {
+      "i_architecture:dark_bricks": "i_architecture:dark_bricks"
+    },
+    {
+      "i_architecture:dark_bricks": "i_architecture:ash_bricks",
+      "i_architecture:dark_bricks_stairs": "i_architecture:ash_bricks_stairs",
+      "i_architecture:horizontal_dark_bricks": "i_architecture:horizontal_ash_bricks",
+      "tfmg:black_concrete": "tfmg:gray_concrete"
+    }
+  ],
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 12,
+  "rubble": [
+    "i_architecture:dark_bricks",
+    "minecraft:cobblestone",
+    "tfmg:gray_concrete",
+    "minecraft:gravel"
+  ]
+}

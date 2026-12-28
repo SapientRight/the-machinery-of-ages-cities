@@ -1,0 +1,61 @@
+{
+  "parts": {
+    "base": "tmoa_cities:mega_hospital/base",
+    "floors": [
+      "tmoa_cities:mega_hospital/floor_1",
+      "tmoa_cities:mega_hospital/floor_2",
+      "tmoa_cities:mega_hospital/floor_3",
+      "tmoa_cities:mega_hospital/floor_4",
+      "tmoa_cities:mega_hospital/floor_5"
+    ],
+    "roof": "tmoa_cities:mega_hospital/roof",
+    "basement": [
+      "tmoa_cities:mega_hospital/basement",
+      "tmoa_cities:mega_hospital/basement_2",
+      "tmoa_cities:mega_hospital/basement_3"
+    ]
+  },
+  "category": "medical",
+  "role": "mega_hospital",
+  "tiers": [
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "since": "1.4.0",
+  "weight": 1,
+  "max": 1,
+  "min_floors": 5,
+  "max_floors": 5,
+  "ruin": 0.4,
+  "min_development": 0,
+  "variants": [
+    {},
+    {
+      "tfmg:cyan_concrete": "tfmg:green_concrete",
+      "tfmg:cyan_concrete_slab": "tfmg:green_concrete_slab",
+      "tfmg:cyan_concrete_stairs": "tfmg:green_concrete_stairs",
+      "tfmg:cyan_concrete_wall": "tfmg:green_concrete_wall",
+      "minecraft:cyan_stained_glass": "minecraft:green_stained_glass"
+    },
+    {
+      "tfmg:cyan_concrete": "tfmg:blue_concrete",
+      "tfmg:cyan_concrete_slab": "tfmg:blue_concrete_slab",
+      "tfmg:cyan_concrete_stairs": "tfmg:blue_concrete_stairs",
+      "tfmg:cyan_concrete_wall": "tfmg:blue_concrete_wall",
+      "minecraft:cyan_stained_glass": "minecraft:blue_stained_glass"
+    }
+  ],
+  "rubble": [
+    "tfmg:concrete",
+    "minecraft:gravel",
+    "minecraft:white_concrete"
+  ],
+  "basement_chance": 1
+}

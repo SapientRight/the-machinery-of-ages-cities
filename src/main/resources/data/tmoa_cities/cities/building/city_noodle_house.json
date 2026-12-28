@@ -1,0 +1,46 @@
+{
+  "parts": {
+    "base": "tmoa_cities:city_noodle_house/base",
+    "basement": "tmoa_cities:city_noodle_house/basement"
+  },
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 1,
+  "max": 4,
+  "role": "restaurant",
+  "category": "retail",
+  "loot": "cafe",
+  "since": "1.4.0",
+  "tiers": [
+    "small",
+    "medium",
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ],
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:dark_oak_planks",
+    "minecraft:stone_bricks",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:stripped_mangrove_log",
+    "minecraft:birch_planks",
+    "minecraft:dark_oak_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "minecraft:red_concrete": "minecraft:orange_concrete"
+    },
+    {
+      "minecraft:dark_oak_planks": "minecraft:spruce_planks"
+    }
+  ]
+}

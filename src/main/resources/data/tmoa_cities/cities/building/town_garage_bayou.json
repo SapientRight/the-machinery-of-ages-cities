@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_garage_bayou/base"
+  },
+  "category": "industrial",
+  "weight": 8,
+  "max": 2,
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_bayou"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:birch_planks",
+    "i_architecture:slightly_rusted_iron_sheetmetal",
+    "minecraft:dark_oak_planks",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:black_concrete",
+    "minecraft:birch_planks",
+    "i_architecture:slightly_rusted_iron_sheetmetal",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

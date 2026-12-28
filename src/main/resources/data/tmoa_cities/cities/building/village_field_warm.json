@@ -1,0 +1,27 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_field_warm/base"
+  },
+  "category": "industrial",
+  "weight": 9,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_warm"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "create:small_ochrum_bricks",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:mud_bricks",
+    "create:small_ochrum_bricks",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

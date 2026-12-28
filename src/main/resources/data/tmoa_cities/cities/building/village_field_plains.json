@@ -1,0 +1,27 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_field_plains/base"
+  },
+  "category": "industrial",
+  "weight": 9,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_plains"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:stone_bricks",
+    "minecraft:birch_planks",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

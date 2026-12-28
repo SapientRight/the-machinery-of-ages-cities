@@ -1,0 +1,28 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_shelter_plains/base"
+  },
+  "category": "civic",
+  "weight": 5,
+  "max": 1,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_plains"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:stone_bricks",
+    "minecraft:birch_planks",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:stone_bricks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

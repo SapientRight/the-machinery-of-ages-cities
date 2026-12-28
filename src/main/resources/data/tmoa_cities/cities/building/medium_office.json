@@ -1,0 +1,53 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_office/base",
+    "floors": [
+      "tmoa_cities:medium_office/floor_1",
+      "tmoa_cities:medium_office/floor_2",
+      "tmoa_cities:medium_office/floor_3"
+    ],
+    "roof": "tmoa_cities:medium_office/roof",
+    "basement": "tmoa_cities:medium_office/basement"
+  },
+  "category": "office",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 9,
+  "max": 6,
+  "min_floors": 6,
+  "max_floors": 12,
+  "min_development": 0.3,
+  "rubble": [
+    "tfmg:gray_concrete",
+    "tfmg:white_concrete",
+    "minecraft:gravel",
+    "i_architecture:metal_plate_block"
+  ],
+  "variants": [
+    {
+      "tfmg:gray_concrete": "tfmg:gray_concrete"
+    },
+    {
+      "tfmg:gray_concrete": "i_architecture:dark_bricks",
+      "tfmg:blue_concrete": "tfmg:orange_concrete"
+    },
+    {
+      "tfmg:gray_concrete": "tfmg:light_gray_concrete",
+      "tfmg:blue_concrete": "tfmg:green_concrete"
+    },
+    {
+      "tfmg:gray_concrete": "i_architecture:sandy_bricks",
+      "tfmg:blue_concrete": "tfmg:brown_concrete"
+    }
+  ],
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_eixample",
+    "medium_harbour",
+    "medium_motor"
+  ]
+}

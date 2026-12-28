@@ -1,0 +1,37 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_police/base",
+    "floors": [
+      "tmoa_cities:medium_police/floor_1",
+      "tmoa_cities:medium_police/floor_2",
+      "tmoa_cities:medium_police/floor_3"
+    ],
+    "roof": "tmoa_cities:medium_police/roof",
+    "basement": "tmoa_cities:medium_police/basement"
+  },
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 5,
+  "max": 2,
+  "min_floors": 3,
+  "max_floors": 6,
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_eixample",
+    "medium_harbour",
+    "medium_motor"
+  ],
+  "category": "police",
+  "role": "police",
+  "rubble": [
+    "i_architecture:ash_bricks",
+    "tfmg:light_gray_concrete",
+    "minecraft:cobblestone",
+    "tfmg:blue_concrete"
+  ],
+  "basement_chance": 0.8
+}

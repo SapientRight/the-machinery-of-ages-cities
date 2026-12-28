@@ -1,0 +1,35 @@
+{
+  "parts": {
+    "base": "tmoa_cities:beach_lifeguard/base"
+  },
+  "category": "civic",
+  "loot": "medical",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:red_concrete",
+    "minecraft:white_concrete",
+    "minecraft:stripped_birch_log",
+    "minecraft:light_blue_concrete",
+    "minecraft:birch_planks",
+    "minecraft:red_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "minecraft:red_concrete": "minecraft:orange_concrete",
+      "minecraft:red_wool": "minecraft:yellow_wool"
+    }
+  ]
+}

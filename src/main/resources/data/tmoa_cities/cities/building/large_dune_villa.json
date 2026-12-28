@@ -1,0 +1,41 @@
+{
+  "parts": {
+    "base": "tmoa_cities:large_dune_villa/base",
+    "floors": [
+      "tmoa_cities:large_dune_villa/floor_1"
+    ],
+    "roof": "tmoa_cities:large_dune_villa/roof",
+    "basement": "tmoa_cities:large_dune_villa/basement"
+  },
+  "category": "residential",
+  "zones": [
+    "edge",
+    "mid"
+  ],
+  "weight": 18,
+  "min_development": 0,
+  "min_floors": 1,
+  "max_floors": 1,
+  "variants": [
+    {},
+    {
+      "minecraft:smooth_sandstone": "minecraft:smooth_red_sandstone"
+    },
+    {
+      "minecraft:smooth_sandstone": "tfmg:light_gray_concrete",
+      "minecraft:jungle_planks": "minecraft:dark_oak_planks"
+    }
+  ],
+  "rubble": [
+    "minecraft:sandstone",
+    "tfmg:concrete",
+    "minecraft:cut_sandstone",
+    "minecraft:white_concrete"
+  ],
+  "tiers": [
+    "large"
+  ],
+  "styles": [
+    "large_dune"
+  ]
+}

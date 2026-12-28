@@ -1,0 +1,60 @@
+{
+  "parts": {
+    "base": "tmoa_cities:city_gas_station/base"
+  },
+  "category": "retail",
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 1,
+  "max": 5,
+  "role": "gas_station",
+  "tiers": [
+    "small",
+    "medium",
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ],
+  "rubble": [
+    "minecraft:light_gray_concrete",
+    "minecraft:white_concrete",
+    "tfmg:red_concrete",
+    "tfmg:white_concrete",
+    "minecraft:polished_andesite",
+    "minecraft:light_gray_concrete",
+    "minecraft:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {
+      "tfmg:red_concrete": "tfmg:red_concrete",
+      "tfmg:red_concrete_slab": "tfmg:red_concrete_slab",
+      "minecraft:red_concrete": "minecraft:red_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:green_concrete",
+      "tfmg:red_concrete_slab": "tfmg:green_concrete_slab",
+      "minecraft:red_concrete": "minecraft:green_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:blue_concrete",
+      "tfmg:red_concrete_slab": "tfmg:blue_concrete_slab",
+      "minecraft:red_concrete": "minecraft:blue_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:orange_concrete",
+      "tfmg:red_concrete_slab": "tfmg:orange_concrete_slab",
+      "minecraft:red_concrete": "minecraft:orange_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:cyan_concrete",
+      "tfmg:red_concrete_slab": "tfmg:cyan_concrete_slab",
+      "minecraft:red_concrete": "minecraft:cyan_concrete"
+    }
+  ]
+}

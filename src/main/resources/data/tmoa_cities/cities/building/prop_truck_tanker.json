@@ -1,0 +1,39 @@
+{
+  "parts": {
+    "base": "tmoa_cities:prop_truck_tanker/base"
+  },
+  "category": "truck",
+  "loot": "industrial",
+  "tiers": [
+    "prop"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 6,
+  "variants": [
+    {
+      "tfmg:orange_concrete": "tfmg:orange_concrete",
+      "tfmg:orange_concrete_slab": "tfmg:orange_concrete_slab",
+      "tfmg:orange_concrete_stairs": "tfmg:orange_concrete_stairs",
+      "tfmg:orange_concrete_wall": "tfmg:orange_concrete_wall"
+    },
+    {
+      "tfmg:orange_concrete": "tfmg:red_concrete",
+      "tfmg:orange_concrete_slab": "tfmg:red_concrete_slab",
+      "tfmg:orange_concrete_stairs": "tfmg:red_concrete_stairs",
+      "tfmg:orange_concrete_wall": "tfmg:red_concrete_wall"
+    },
+    {
+      "tfmg:orange_concrete": "tfmg:blue_concrete",
+      "tfmg:orange_concrete_slab": "tfmg:blue_concrete_slab",
+      "tfmg:orange_concrete_stairs": "tfmg:blue_concrete_stairs",
+      "tfmg:orange_concrete_wall": "tfmg:blue_concrete_wall"
+    }
+  ]
+}

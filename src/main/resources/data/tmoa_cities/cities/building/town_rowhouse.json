@@ -1,0 +1,72 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_rowhouse/base",
+    "basement": "tmoa_cities:town_rowhouse/basement"
+  },
+  "category": "residential",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_frontier"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 22,
+  "rubble": [
+    "minecraft:spruce_planks",
+    "minecraft:birch_planks",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:oak_planks",
+    "minecraft:stripped_spruce_wood",
+    "minecraft:spruce_planks",
+    "minecraft:birch_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {
+      "minecraft:spruce_planks": "minecraft:spruce_planks",
+      "minecraft:dark_oak_fence": "minecraft:dark_oak_fence",
+      "minecraft:stripped_dark_oak_log": "minecraft:stripped_dark_oak_log"
+    },
+    {
+      "minecraft:spruce_planks": "minecraft:birch_planks",
+      "minecraft:dark_oak_fence": "minecraft:spruce_fence",
+      "minecraft:stripped_dark_oak_log": "minecraft:stripped_spruce_log"
+    },
+    {
+      "minecraft:spruce_planks": "minecraft:acacia_planks",
+      "minecraft:dark_oak_fence": "minecraft:dark_oak_fence",
+      "minecraft:stripped_dark_oak_log": "minecraft:stripped_dark_oak_log"
+    },
+    {
+      "minecraft:spruce_planks": "minecraft:oak_planks",
+      "minecraft:dark_oak_fence": "minecraft:dark_oak_fence",
+      "minecraft:stripped_dark_oak_log": "minecraft:stripped_dark_oak_log"
+    },
+    {
+      "minecraft:spruce_planks": "minecraft:yellow_terracotta",
+      "minecraft:dark_oak_fence": "minecraft:spruce_fence",
+      "minecraft:stripped_dark_oak_log": "minecraft:stripped_spruce_log"
+    },
+    {
+      "minecraft:spruce_planks": "minecraft:light_blue_terracotta",
+      "minecraft:dark_oak_fence": "minecraft:dark_oak_fence",
+      "minecraft:stripped_dark_oak_log": "minecraft:stripped_dark_oak_log"
+    },
+    {
+      "minecraft:spruce_planks": "minecraft:mangrove_planks",
+      "minecraft:dark_oak_fence": "minecraft:oak_fence",
+      "minecraft:stripped_dark_oak_log": "minecraft:stripped_oak_log"
+    },
+    {
+      "minecraft:spruce_planks": "minecraft:mud_bricks",
+      "minecraft:dark_oak_fence": "minecraft:spruce_fence",
+      "minecraft:stripped_dark_oak_log": "minecraft:stripped_spruce_log"
+    }
+  ]
+}

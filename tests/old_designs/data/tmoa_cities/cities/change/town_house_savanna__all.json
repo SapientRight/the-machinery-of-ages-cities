@@ -1,0 +1,8 @@
+{
+  "order": 1,
+  "instead_of": "town_house_savanna",
+  "building": "my_house",
+  "cities": [
+    "*"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_shelter_desert/base"
+  },
+  "category": "civic",
+  "weight": 5,
+  "max": 1,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_desert"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:stripped_oak_log",
+    "minecraft:white_terracotta",
+    "minecraft:cut_sandstone",
+    "minecraft:smooth_sandstone",
+    "minecraft:stripped_oak_log",
+    "minecraft:white_terracotta",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

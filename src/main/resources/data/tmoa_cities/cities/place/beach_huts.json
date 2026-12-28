@@ -1,0 +1,9 @@
+{
+  "building": "beach_huts",
+  "ruin": 0.55,
+  "slope": 3,
+  "weight": 12,
+  "climates": [
+    "shore"
+  ]
+}

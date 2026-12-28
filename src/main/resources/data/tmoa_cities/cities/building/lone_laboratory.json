@@ -1,0 +1,39 @@
+{
+  "parts": {
+    "base": "tmoa_cities:lone_laboratory/base",
+    "basement": "tmoa_cities:lone_laboratory/basement"
+  },
+  "category": "industrial",
+  "loot": "laboratory",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:light_gray_concrete",
+    "minecraft:white_concrete",
+    "minecraft:cyan_concrete",
+    "i_architecture:iron_sheetmetal",
+    "tfmg:concrete",
+    "minecraft:light_gray_concrete",
+    "minecraft:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "minecraft:cyan_concrete": "minecraft:orange_concrete"
+    },
+    {
+      "minecraft:cyan_concrete": "minecraft:lime_concrete"
+    }
+  ],
+  "basement_chance": 1
+}

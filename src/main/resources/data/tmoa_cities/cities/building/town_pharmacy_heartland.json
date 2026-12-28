@@ -1,0 +1,31 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_pharmacy_heartland/base",
+    "basement": "tmoa_cities:town_pharmacy_heartland/basement"
+  },
+  "category": "medical",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_heartland"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 8,
+  "role": "pharmacy",
+  "max": 1,
+  "rubble": [
+    "tfmg:gray_concrete",
+    "minecraft:bricks",
+    "tfmg:white_concrete",
+    "tfmg:concrete",
+    "minecraft:smooth_quartz",
+    "tfmg:gray_concrete",
+    "minecraft:bricks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

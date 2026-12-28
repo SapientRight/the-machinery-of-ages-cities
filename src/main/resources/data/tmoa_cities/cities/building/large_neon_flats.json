@@ -1,0 +1,47 @@
+{
+  "parts": {
+    "base": "tmoa_cities:large_neon_flats/base",
+    "floors": [
+      "tmoa_cities:large_neon_flats/floor_1",
+      "tmoa_cities:large_neon_flats/floor_2"
+    ],
+    "roof": "tmoa_cities:large_neon_flats/roof",
+    "basement": "tmoa_cities:large_neon_flats/basement"
+  },
+  "category": "residential",
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 22,
+  "min_floors": 1,
+  "max_floors": 4,
+  "variants": [
+    {},
+    {
+      "minecraft:white_terracotta": "tfmg:light_gray_concrete"
+    },
+    {
+      "minecraft:white_terracotta": "minecraft:light_gray_terracotta",
+      "tfmg:brown_concrete": "tfmg:white_concrete",
+      "tfmg:brown_concrete_slab": "tfmg:white_concrete_slab",
+      "tfmg:brown_concrete_stairs": "tfmg:white_concrete_stairs",
+      "tfmg:brown_concrete_wall": "tfmg:white_concrete_wall"
+    },
+    {
+      "minecraft:white_terracotta": "minecraft:yellow_terracotta"
+    }
+  ],
+  "rubble": [
+    "minecraft:white_terracotta",
+    "tfmg:concrete",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "large"
+  ],
+  "styles": [
+    "large_neon"
+  ],
+  "min_development": 0
+}

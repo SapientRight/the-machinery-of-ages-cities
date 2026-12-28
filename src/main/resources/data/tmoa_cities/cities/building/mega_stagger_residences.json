@@ -1,0 +1,51 @@
+{
+  "parts": {
+    "base": "tmoa_cities:mega_stagger_residences/base",
+    "floors": [
+      "tmoa_cities:mega_stagger_residences/floor_1",
+      "tmoa_cities:mega_stagger_residences/floor_2",
+      "tmoa_cities:mega_stagger_residences/floor_3",
+      "tmoa_cities:mega_stagger_residences/floor_4"
+    ],
+    "roof": "tmoa_cities:mega_stagger_residences/roof",
+    "basement": "tmoa_cities:mega_stagger_residences/basement"
+  },
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 14,
+  "max": 11,
+  "min_development": 0.2,
+  "min_floors": 12,
+  "max_floors": 36,
+  "variants": [
+    {},
+    {
+      "minecraft:dark_oak_planks": "tfmg:orange_concrete"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:light_gray_concrete",
+      "tfmg:white_concrete_slab": "tfmg:light_gray_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:light_gray_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:light_gray_concrete_wall",
+      "minecraft:dark_oak_planks": "tfmg:cyan_concrete"
+    },
+    {
+      "minecraft:dark_oak_planks": "tfmg:black_concrete"
+    }
+  ],
+  "rubble": [
+    "tfmg:rebar_concrete",
+    "tfmg:concrete",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "mega"
+  ],
+  "styles": [
+    "mega_strait"
+  ]
+}

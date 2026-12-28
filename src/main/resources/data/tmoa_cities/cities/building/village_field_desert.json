@@ -1,0 +1,27 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_field_desert/base"
+  },
+  "category": "industrial",
+  "weight": 9,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_desert"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:white_terracotta",
+    "minecraft:stripped_oak_log",
+    "minecraft:smooth_sandstone",
+    "minecraft:white_terracotta",
+    "minecraft:stripped_oak_log",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

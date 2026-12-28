@@ -1,0 +1,27 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_harbour_market/base",
+    "basement": "tmoa_cities:medium_harbour_market/basement"
+  },
+  "category": "retail",
+  "role": "mall",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 10,
+  "max": 1,
+  "rubble": [
+    "tfmg:white_concrete",
+    "tfmg:gray_concrete",
+    "minecraft:orange_terracotta",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_harbour"
+  ]
+}

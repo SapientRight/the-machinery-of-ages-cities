@@ -1,0 +1,45 @@
+{
+  "parts": {
+    "base": "tmoa_cities:metro_police/base",
+    "floors": [
+      "tmoa_cities:metro_police/floor_1",
+      "tmoa_cities:metro_police/floor_2"
+    ],
+    "roof": "tmoa_cities:metro_police/roof",
+    "basement": "tmoa_cities:metro_police/basement"
+  },
+  "category": "police",
+  "role": "police",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 8,
+  "max": 3,
+  "min_floors": 1,
+  "max_floors": 4,
+  "variants": [
+    {},
+    {
+      "minecraft:polished_deepslate": "tfmg:white_concrete"
+    },
+    {
+      "minecraft:polished_deepslate": "minecraft:bricks"
+    }
+  ],
+  "rubble": [
+    "minecraft:polished_deepslate",
+    "tfmg:concrete",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ],
+  "min_development": 0,
+  "basement_chance": 0.8
+}

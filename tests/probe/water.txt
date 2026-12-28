@@ -1,0 +1,46 @@
+# Mega cities with and without the strait. Look at the pictures: 01 has the bridge, 02 has streets and houses throughout,
+# 04 to 06 follow the river out of the first city, which must narrow and end without walls of water.
+ingame
+wait 100
+cmd gamemode spectator
+cmd time set noon
+cmd gamerule doDaylightCycle false
+cmd gamerule doMobSpawning false
+cmd cities tp mega waterside
+expect (mega_strait)
+wait 600
+cmd tp @s ~170 ~45 ~-130 0 25
+wait 600
+hud off
+shot 01_strait
+hud on
+cmd cities tp mega waterside
+expect (mega_strait)
+wait 200
+cmd tp @s ~174 ~50 ~400 0 35
+wait 600
+hud off
+shot 04_mouth
+cmd tp @s ~ ~ ~150 0 40
+wait 600
+shot 05_river
+cmd tp @s ~ ~70 ~150 180 70
+wait 600
+shot 06_end_from_above
+hud on
+cmd cities tp mega dry
+expect (mega_strait)
+wait 600
+cmd tp @s ~170 ~45 ~-130 0 25
+wait 600
+hud off
+shot 02_dry
+hud on
+cmd tp @s ~ ~60 ~ 0 90
+wait 200
+hud off
+shot 03_dry_from_above
+hud on
+cmd cities problems
+wait 20
+quit

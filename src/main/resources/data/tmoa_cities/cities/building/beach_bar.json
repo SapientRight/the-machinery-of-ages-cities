@@ -1,0 +1,39 @@
+{
+  "parts": {
+    "base": "tmoa_cities:beach_bar/base"
+  },
+  "category": "retail",
+  "loot": "cafe",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:spruce_planks",
+    "minecraft:birch_planks",
+    "minecraft:stripped_jungle_log",
+    "minecraft:white_wool",
+    "minecraft:cyan_wool",
+    "minecraft:spruce_planks",
+    "minecraft:birch_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "minecraft:cyan_wool": "minecraft:red_wool",
+      "minecraft:cyan_carpet": "minecraft:red_carpet"
+    },
+    {
+      "minecraft:cyan_wool": "minecraft:green_wool",
+      "minecraft:cyan_carpet": "minecraft:green_carpet"
+    }
+  ]
+}

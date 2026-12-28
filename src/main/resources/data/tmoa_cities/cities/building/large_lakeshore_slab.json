@@ -1,0 +1,51 @@
+{
+  "parts": {
+    "base": "tmoa_cities:large_lakeshore_slab/base",
+    "floors": [
+      "tmoa_cities:large_lakeshore_slab/floor_1",
+      "tmoa_cities:large_lakeshore_slab/floor_2",
+      "tmoa_cities:large_lakeshore_slab/floor_3"
+    ],
+    "roof": "tmoa_cities:large_lakeshore_slab/roof",
+    "basement": "tmoa_cities:large_lakeshore_slab/basement"
+  },
+  "category": "office",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 12,
+  "max": 5,
+  "min_development": 0.3,
+  "min_floors": 10,
+  "max_floors": 26,
+  "variants": [
+    {},
+    {
+      "tfmg:brown_concrete": "tfmg:gray_concrete",
+      "tfmg:brown_concrete_slab": "tfmg:gray_concrete_slab",
+      "tfmg:brown_concrete_stairs": "tfmg:gray_concrete_stairs",
+      "tfmg:brown_concrete_wall": "tfmg:gray_concrete_wall",
+      "minecraft:brown_stained_glass": "minecraft:gray_stained_glass"
+    },
+    {
+      "tfmg:brown_concrete": "tfmg:cyan_concrete",
+      "tfmg:brown_concrete_slab": "tfmg:cyan_concrete_slab",
+      "tfmg:brown_concrete_stairs": "tfmg:cyan_concrete_stairs",
+      "tfmg:brown_concrete_wall": "tfmg:cyan_concrete_wall",
+      "minecraft:brown_stained_glass": "minecraft:green_stained_glass"
+    }
+  ],
+  "rubble": [
+    "tfmg:rebar_concrete",
+    "tfmg:concrete",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "large"
+  ],
+  "styles": [
+    "large_lakeshore"
+  ]
+}

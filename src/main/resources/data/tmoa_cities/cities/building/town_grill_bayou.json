@@ -1,0 +1,42 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_grill_bayou/base"
+  },
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_bayou"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 6,
+  "max": 1,
+  "role": "diner",
+  "category": "retail",
+  "loot": "cafe",
+  "since": "1.4.0",
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:jungle_planks",
+    "minecraft:dark_oak_planks",
+    "minecraft:red_concrete",
+    "minecraft:birch_planks",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "minecraft:red_concrete": "minecraft:orange_concrete"
+    },
+    {
+      "minecraft:red_concrete": "minecraft:green_concrete"
+    }
+  ]
+}

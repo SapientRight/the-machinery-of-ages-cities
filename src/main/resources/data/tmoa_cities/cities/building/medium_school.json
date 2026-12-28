@@ -1,0 +1,48 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_school/base",
+    "floors": [
+      "tmoa_cities:medium_school/floor_1",
+      "tmoa_cities:medium_school/floor_2"
+    ],
+    "roof": "tmoa_cities:medium_school/roof",
+    "basement": "tmoa_cities:medium_school/basement"
+  },
+  "category": "civic",
+  "role": "school",
+  "zones": [
+    "mid",
+    "edge",
+    "core"
+  ],
+  "weight": 5,
+  "max": 2,
+  "min_floors": 2,
+  "max_floors": 3,
+  "rubble": [
+    "i_architecture:dark_bricks",
+    "tfmg:white_concrete",
+    "minecraft:cobblestone",
+    "minecraft:oak_planks"
+  ],
+  "variants": [
+    {
+      "i_architecture:dark_bricks": "i_architecture:dark_bricks"
+    },
+    {
+      "i_architecture:dark_bricks": "i_architecture:ash_bricks"
+    },
+    {
+      "i_architecture:dark_bricks": "i_architecture:sandy_bricks"
+    }
+  ],
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_eixample",
+    "medium_harbour",
+    "medium_motor"
+  ],
+  "basement_chance": 0.6
+}

@@ -1,0 +1,28 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_shelter_wet/base"
+  },
+  "category": "civic",
+  "weight": 5,
+  "max": 1,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_wet"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:stripped_jungle_log",
+    "minecraft:jungle_planks",
+    "minecraft:bamboo_planks",
+    "minecraft:stripped_jungle_log",
+    "minecraft:jungle_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

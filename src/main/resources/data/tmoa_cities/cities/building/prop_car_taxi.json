@@ -1,0 +1,19 @@
+{
+  "parts": {
+    "base": "tmoa_cities:prop_car_taxi/base"
+  },
+  "category": "car",
+  "loot": "residential",
+  "tiers": [
+    "prop"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 9
+}

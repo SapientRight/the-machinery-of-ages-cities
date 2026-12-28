@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Şehir Maketi</title>
+<style>
+:root { color-scheme: light dark;
+  --bg: light-dark(#eceef0, #17191c); --panel: light-dark(#fff, #202327); --line: light-dark(#d3d7dc, #343940);
+  --text: light-dark(#1d2125, #e6e8ea); --soft: light-dark(#5c656f, #a0a8b1); --mark: light-dark(#b4500f, #f0a060);
+  --markbg: light-dark(#fbeade, #3a2a1c); --ok: light-dark(#23703a, #7fd096); --fix: light-dark(#a8321f, #ff9a85); }
+* { box-sizing: border-box; }
+body { margin: 0; height: 100vh; display: grid; grid-template: minmax(0, 1fr) / 290px minmax(0, 1fr) 270px; font: 14px/1.45 "Segoe UI", system-ui, sans-serif;
+  background: var(--bg); color: var(--text); overflow: hidden; }
+aside { background: var(--panel); border-inline: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; }
+.pad { padding: 12px; } .scroll { overflow-y: auto; flex: 1; min-height: 0; }
+h1 { font-size: 16px; margin: 0 0 8px; } h2 { font-size: 13px; margin: 18px 0 6px; color: var(--soft); font-weight: 600; }
+h2:first-child { margin-top: 0; }
+input[type=search], select, textarea { width: 100%; font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 5px; padding: 6px 8px; }
+textarea { min-height: 76px; resize: vertical; }
+button { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 5px; padding: 5px 9px; cursor: pointer; }
+button:hover { border-color: var(--mark); } button[aria-pressed=true] { background: var(--markbg); border-color: var(--mark); color: var(--mark); }
+:focus-visible { outline: 2px solid var(--mark); outline-offset: 1px; }
+.row { display: flex; flex-wrap: wrap; gap: 6px; } .row > button { flex: 1 0 auto; }
+#list { padding: 4px 8px 12px; } #list h2 { margin: 12px 4px 4px; position: sticky; top: 0; background: var(--panel); padding: 4px 0; }
+#list button { display: flex; width: 100%; text-align: left; background: none; border-color: transparent; padding: 4px 8px; gap: 8px; align-items: baseline; }
+#list button[aria-current=true] { background: var(--markbg); border-color: var(--mark); }
+#list small { margin-left: auto; color: var(--soft); white-space: nowrap; }
+.ok::before { content: "✓"; color: var(--ok); } .fix::before { content: "✎"; color: var(--fix); }
+main { position: relative; min-width: 0; } canvas { width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+canvas:active { cursor: grabbing; }
+.tag { position: absolute; left: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 5px; padding: 6px 10px; max-width: calc(100% - 24px); }
+#hint { bottom: 12px; color: var(--soft); font-size: 13px; } #pick { top: 12px; } #busy { top: 50%; left: 50%; translate: -50% -50%; }
+[hidden] { display: none !important; }
+#facts { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; } #facts dt { color: var(--soft); } #facts dd { margin: 0; overflow-wrap: anywhere; }
+label { display: block; margin: 8px 0 2px; } input[type=range] { width: 100%; accent-color: var(--mark); } label.check { display: flex; gap: 6px; }
+@media (max-width: 900px) { body { grid-template: 45vh auto auto / 1fr; overflow: auto; height: auto; } main { grid-row: 1; height: 45vh; } .scroll { max-height: 50vh; } }
+</style>
+</head>
+<body>
+<aside>
+  <div class="pad">
+    <h1>Şehir Maketi</h1>
+    <div class="row" id="tabs"><button data-tab="b" aria-pressed="true">Binalar</button><button data-tab="c" aria-pressed="false">Şehirler</button></div>
+    <label for="find">Ara</label><input type="search" id="find" placeholder="banka, okul, mega…">
+    <label for="tier">Şehir boyu</label><select id="tier"></select>
+  </div>
+  <div class="scroll" id="list"></div>
+</aside>
+<main>
+  <canvas id="view" tabindex="0" aria-label="Üç boyutlu maket"></canvas>
+  <div class="tag" id="pick" hidden></div><div class="tag" id="busy" role="status">Hazırlanıyor…</div><div class="tag" id="hint"></div>
+</main>
+<aside class="right">
+  <div class="scroll pad">
+    <h2 id="title"></h2><dl id="facts"></dl>
+    <div id="building">
+      <h2>Hangi kata kadar</h2><div class="row" id="storeys"></div>
+      <div id="floorbox"><label for="floors">Ara kat sayısı: <b id="floorcount"></b></label><input type="range" id="floors"></div>
+      <div id="shopbox"><h2>Zemin kattaki dükkân</h2><div class="row" id="shops"></div></div>
+      <div id="variantbox"><h2>Renk</h2><div class="row" id="variants"></div></div>
+    </div>
+    <label for="cut">Üstünü kes</label><input type="range" id="cut" min="1">
+    <h2>Bakış</h2>
+    <div class="row" id="looks"><button data-look="front">Ön</button><button data-look="back">Arka</button><button data-look="left">Sol</button><button data-look="right">Sağ</button><button data-look="top">Üst</button></div>
+    <div class="row" style="margin-top:6px"><button id="walk" aria-pressed="false">İçinde gez</button></div>
+    <h2>Notun</h2>
+    <div class="row"><button data-vote="ok" aria-pressed="false">Beğendim</button><button data-vote="fix" aria-pressed="false">Değişsin</button></div>
+    <label for="note">Ne değişsin?</label><textarea id="note"></textarea>
+    <div class="row" style="margin-top:6px"><button id="copy">Bütün notları kopyala</button></div>
+    <p id="copied" role="status" style="color:var(--soft)"></p>
+  </div>
+</aside>
+<script>
+'use strict'
+// Written by tools/maket/maket.py. Holds textures of the game and of other mods: for looking at home, not to be published.
+const DATA = /*DATA*/null
+const $ = id => document.getElementById(id), AIR = 65535
+const TIERS = {village: 'Köy', town: 'Kasaba', small: 'Küçük şehir', medium: 'Orta şehir', large: 'Büyük şehir', mega: 'Mega şehir', alone: 'Issız yerler'}
+const KINDS = {residential: 'Evler', retail: 'Dükkânlar', office: 'Ofis ve banka', civic: 'Kamu', medical: 'Sağlık', pharmacy: 'Eczane', police: 'Polis',
+  fire: 'İtfaiye', industrial: 'Sanayi', factory: 'Fabrika', park: 'Park', street: 'Sokak eşyası', car: 'Arabalar', truck: 'Büyük araçlar', farm: 'Çiftlik'}
+const WORDS = {bank: 'banka', mall: 'AVM', police: 'karakol', hospital: 'hastane', clinic: 'klinik', school: 'okul', pharmacy: 'eczane', parking: 'otopark', garage: 'garaj',
+  office: 'ofis', tower: 'kule', house: 'ev', cottage: 'küçük ev', barn: 'ahır', farmhouse: 'çiftlik evi', field: 'tarla', shop: 'dükkân', shelter: 'barınak', greenhouse: 'sera',
+  restaurant: 'restoran', diner: 'lokanta', supermarket: 'süpermarket', grocery: 'bakkal', cafe: 'kafe', hotel: 'otel', motel: 'motel', apartments: 'apartman', flats: 'daireler',
+  factory: 'fabrika', theatre: 'tiyatro', market: 'pazar', books: 'kitapçı', workshop: 'atölye', substation: 'trafo', villa: 'villa', townhouse: 'sıra ev', rowhouse: 'sıra ev',
+  store: 'mağaza', doctor: 'doktor', drugstore: 'ecza dükkânı', saloon: 'bar', sheriff: 'şerif', ranch: 'çiftlik', sawmill: 'bıçkıhane', blacksmith: 'demirci', loft: 'loft',
+  narrow: 'dar', block: 'blok', car: 'araba', truck: 'kamyon', park: 'park', street: 'sokak', city: 'şehir', town: 'kasaba', village: 'köy', small: 'küçük', medium: 'orta',
+  large: 'büyük', mega: 'mega', metro: 'metro', prop: '', cold: 'soğuk', desert: 'çöl', plains: 'ova', warm: 'sıcak', wet: 'yağmurlu', shed: 'kulübe', livery: 'at ahırı',
+  cabin: 'kulübe', bus: 'otobüs', stop: 'durağı', fountain: 'çeşme', benches: 'banklar', playground: 'oyun parkı', court: 'saha', container: 'konteyner', containers: 'konteynerler',
+  canal: 'kanal', quay: 'rıhtım', harbour: 'liman', building: 'inşaat', site: 'alanı', needle: 'iğne kule', residences: 'konutlar', general: 'genel', water: 'su', stilt: 'kazıklı'}
+const PAIRS = {gas_station: 'benzin istasyonu', fire_station: 'itfaiye', hardware_store: 'nalbur', water_tower: 'su kulesi', building_site: 'inşaat alanı'}
+Object.assign(WORDS, {sail: 'yelken', twist: 'burgu', bundle: 'demet', slab: 'dikme', stack: 'yığma', capsule: 'kapsül', round: 'yuvarlak', pair: 'ikizi', lattice: 'kafes',
+  setback: 'basamaklı', crown: 'taçlı', avenue: 'cadde', bay: 'koy', hillside: 'yamaç', stagger: 'kademeli', walkup: 'asansörsüz apartman', carts: 'el arabaları', craftsman: 'usta evi',
+  row: 'sırası', hall: 'salonu', burnt: 'yanmış', pickup: 'kamyonet', taxi: 'taksi', van: 'minibüs', lorry: 'kamyon', tanker: 'tanker', barricades: 'barikat', checkpoint: 'kontrol noktası',
+  dumpsters: 'çöp konteyneri', food: 'yiyecek', cart: 'arabası', gantry: 'tabela köprüsü', kiosk: 'büfe', luggage: 'bavullar', news: 'gazete', boxes: 'kutuları', phone: 'telefon', booth: 'kulübesi',
+  signal: 'sinyal', down: 'direği devrilmiş', traffic: 'trafik', light: 'ışığı', pavilion: 'kameriye', strait: 'boğaz', hamlet: 'köy'})
+Object.assign(WORDS, {pizzeria: 'pizzacı', grill: 'ızgara lokantası', stairway: 'dış merdivenli'})
+Object.assign(PAIRS, {noodle_house: 'noodle lokantası', city_cafe: 'iki katlı kafe', mega_hospital: 'merkez hastane', lone_cabin: 'orman kulübesi', lone_farmhouse: 'ıssız çiftlik evi', lone_field: 'kulübeli tarla',
+  lone_trailer: 'karavan ev', lone_watchtower: 'gözetleme kulesi', lone_prepper: 'hazırlıkçının evi', highway_service_area: 'yol kenarı dinlenme tesisi',
+  beach_bar: 'plaj barı', beach_lifeguard: 'cankurtaran kulesi ve voleybol sahası', beach_huts: 'plaj kabinleri ve tekne kiralama',
+  city_furniture_shop: 'mobilya mağazası', mega_courthouse: 'adliye',
+  lone_laboratory: 'gizli laboratuvar', guard_post: 'nöbetçi kulübesi', prison_main: 'hapishane ana binası', prison_block: 'hapishane koğuşları',
+  prison_tower: 'hapishane gözetleme kulesi', private_hospital: 'özel hastane', university_hall: 'üniversite ana binası ve saat kulesi',
+  university_faculty: 'üniversite fakültesi', university_library: 'üniversite kütüphanesi',
+  airport_terminal_west: 'havalimanı terminali, gidiş', airport_terminal_east: 'havalimanı terminali, geliş', airport_tower: 'havalimanı kulesi',
+  airport_hangar: 'hangar', airport_fuel: 'havalimanı yakıt deposu', airliner: 'yolcu uçağı', airliner_wreck: 'düşmüş yolcu uçağı', small_plane: 'küçük uçak'})
+/** Storeys inside the lowest part: the layers of their floors, the roof last. */
+const LEVELS = {lone_laboratory: [0, 5, 10], prison_block: [0, 5, 10], private_hospital: [0, 5, 10, 15], university_hall: [0, 5, 10], university_faculty: [0, 5, 10],
+  university_library: [0, 5, 10], airport_terminal_west: [0, 5, 10], airport_terminal_east: [0, 5, 10], airport_tower: [0, 8, 16, 26, 32], prison_tower: [0, 11, 16], prison_main: [0, 6],
+  guard_post: [0, 5]}
+/** What a building stands on, where it is no grass. */
+const groundOf = b => /^(airliner|small_plane)/.test(b.id) ? DATA.road : /^beach_/.test(b.id) ? DATA.sand : b.tiers.includes('prop') && b.cat != 'park' ? DATA.road : DATA.grass
+/** What the containers of a ground floor hold, which names the shop. */
+const SHOPS = {'': 'Asıl', cafe: 'Kafe', retail: 'Berber', gym: 'Spor salonu', clothing: 'Giyim'}
+/** The part of a name that says where a building belongs. */
+const PLACES = {dune: 'kumul', lakeshore: 'göl kıyısı', neon: 'neon', aegean: 'Ege', nordic: 'kuzey', rosewood: 'gül ağacı', eixample: 'Eixample', harbour: 'liman', motor: 'motor şehri',
+  bayou: 'bataklık', heartland: 'iç bölge', savanna: 'savan', timber: 'orman', frontier: 'batı', cold: 'soğuk', desert: 'çöl', plains: 'ova', warm: 'sıcak', wet: 'yağmurlu'}
+const SIZES = {small: 'küçük', medium: 'orta', large: 'büyük', mega: 'mega', town: 'kasaba', village: 'köy', city: '', metro: 'büyük ve mega', prop: '', hamlet: 'köy'}
+const OWN = {prop_car_police: 'Polis arabası', prop_car_burnt: 'Yanmış araba', prop_car_hatchback: 'Küçük araba', prop_car_sedan: 'Sedan', prop_truck_bus: 'Otobüs', prop_truck_lorry: 'Kamyon',
+  prop_truck_tanker: 'Tanker', prop_park_court: 'Spor sahası', medium_motor_row: 'Sıra evler (orta, motor şehri)', medium_eixample_narrow: 'Dar ev (orta, Eixample)', small_aegean_narrow: 'Dar ev (küçük, Ege)',
+  mega_strait: 'Mega şehir', prop_street_signal_down: 'Devrilmiş trafik ışığı'}
+const title = id => {
+  if (id in OWN) return OWN[id]
+  if (id in PAIRS) return PAIRS[id].charAt(0).toLocaleUpperCase('tr') + PAIRS[id].slice(1)
+  let words = id.replace(/^prop_(car|truck|park|street)_/, '').split('_'), where = []
+  if (words.length > 1 && words[0] in SIZES) where.push(SIZES[words.shift()])
+  words = words.filter(w => words.length > 1 && w in PLACES ? (where.push(PLACES[w]), false) : true)
+  let t = words.join('_')
+  for (const k in PAIRS) t = t.replace(k, PAIRS[k].replaceAll(' ', '\u0002'))
+  t = t.split('_').map(w => w in WORDS ? WORDS[w] : w in PLACES ? PLACES[w] : w).join(' ').replaceAll('\u0002', ' ').trim() || id
+  where = where.filter(Boolean)
+  return t.charAt(0).toLocaleUpperCase('tr') + t.slice(1) + (where.length ? ' (' + where.join(', ') + ')' : '')
+}
+// ---- data
+
+const bytes = s => Uint8Array.from(atob(s), c => c.charCodeAt(0))
+const inflate = async s => new Response(new Blob([bytes(s)]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer()
+let cells, quads, full, clear, cullOf, solidLayer
+const arrived = {}
+window.maketCity = (key, data) => arrived[key](data)
+
+async function load() {
+  cells = new Uint16Array(await inflate(DATA.cells)); quads = new Int16Array(await inflate(DATA.quads))
+  const im = new Image(); im.src = 'data:image/png;base64,' + DATA.image; await im.decode()
+  const c = document.createElement('canvas'); c.width = im.width; c.height = im.height
+  const g = c.getContext('2d', {willReadFrequently: true}); g.drawImage(im, 0, 0)
+  const n = DATA.textures, tex = new Uint8Array(n * 1024)
+  solidLayer = new Uint8Array(n)
+  for (let i = 0; i < n; i++) {
+    const p = g.getImageData(i % 32 * 16, (i >> 5) * 16, 16, 16).data
+    let r = 0, gr = 0, b = 0, k = 0, solid = 1
+    for (let j = 0; j < 1024; j += 4) if (p[j + 3] > 24) { r += p[j]; gr += p[j + 1]; b += p[j + 2]; k++ ; if (p[j + 3] < 250) solid = 0 } else solid = 0
+    // Clear pixels take the mean colour, so that the smaller pictures for the distance get no dark rims.
+    for (let j = 0; j < 1024; j += 4) if (p[j + 3] <= 24 && k) { p[j] = r / k; p[j + 1] = gr / k; p[j + 2] = b / k }
+    tex.set(p, i * 1024); solidLayer[i] = solid
+  }
+  cullOf = new Int8Array(quads.length / 22).fill(-1)
+  full = new Uint8Array(DATA.states.length + 1); clear = new Uint8Array(DATA.states.length + 1)
+  DATA.states.forEach(([, from, count, see], i) => {
+    clear[i + 1] = see
+    for (let q = from; q < from + count; q++) {
+      const o = q * 22, dir = quads[o + 21], axis = dir >> 1, at = dir & 1 ? 256 : 0
+      let edge = true, lo = [999, 999, 999], hi = [-999, -999, -999]
+      for (let v = 0; v < 4; v++) { if (quads[o + v * 3 + axis] != at) edge = false
+        for (let k = 0; k < 3; k++) { lo[k] = Math.min(lo[k], quads[o + v * 3 + k]); hi[k] = Math.max(hi[k], quads[o + v * 3 + k]) } }
+      if (!edge) continue
+      cullOf[q] = dir
+      if (!see && solidLayer[quads[o + 20]] && [0, 1, 2].every(k => k == axis || lo[k] == 0 && hi[k] == 256)) full[i + 1] |= 1 << dir
+    }
+  })
+  return tex
+}
+
+/** Puts the parts of a building on top of each other. */
+function compose(b, count, variant, shop) {
+  // Vehicles, park and street things stand on the ground; the lowest layer of a building replaces it.
+  const prop = b.tiers.includes('prop'), M = 3, deep = prop ? 1 : b.basement ? b.basement[2] - 1 : 0, ground = prop ? 0 : deep + b.sink, w = b.base[1] + 2 * M, d = b.base[3] + 2 * M, parts = [['Zemin', b.grounds ? b.grounds[shop] : b.base]]
+  for (let i = 0; i < count; i++) parts.push([(i + 1) + '. kat', b.floors[i % b.floors.length]])
+  if (b.roof) parts.push(['Çatı', b.roof])
+  const h = deep + parts.reduce((s, p) => s + p[1][2], 0) + 1, grid = new Uint16Array(w * h * d), swap = new Map(), marks = []
+  const v = b.variants[variant] || []
+  for (let i = 0; i < v.length; i += 2) swap.set(v[i], v[i + 1])
+  for (let z = 0; z < d; z++) for (let x = 0; x < w; x++) grid[(ground * d + z) * w + x] = groundOf(b)
+  const put = (part, y0) => { let [i, pw, ph, pd] = part
+    for (let y = 0; y < ph; y++) for (let z = 0; z < pd; z++) for (let x = 0; x < pw; x++, i++) if (cells[i])
+      grid[((y0 + y) * d + z + M) * w + x + M] = cells[i] == AIR ? 0 : swap.get(cells[i]) || cells[i] }
+  let y = deep
+  for (const [name, part] of parts) {
+    const inside = part == parts[0][1] && LEVELS[b.id]
+    put(part, y)
+    if (inside) for (let i = 1; i < inside.length; i++) marks.push({name: i == 1 ? 'Zemin' : (i - 1) + '. kat', y: y + inside[i - 1], h: inside[i] - inside[i - 1] + 1})
+    else marks.push({name, y, h: part[2]})
+    y += part[2]
+  }
+  if (b.basement) { put(b.basement, 0); let y = deep; b.cellars.forEach((h, i) => marks.unshift({name: b.cellars.length > 1 ? `${i + 1}. bodrum` : 'Bodrum', y: y -= h, h})) }
+  return {w, h, d, grid, marks, ground}
+}
+
+// ---- mesh
+
+class Mesh {
+  constructor() { this.size = 1 << 16; this.n = 0; this.make() }
+  make() { const old = this.u8; this.buffer = new ArrayBuffer(this.size * 48); this.i16 = new Int16Array(this.buffer); this.u8 = new Uint8Array(this.buffer); if (old) this.u8.set(old) }
+  room() { if (this.n == this.size) { this.size *= 2; this.make() } }
+}
+const LIGHT = [.66, .66, .5, 1, .82, .82], DARK = [.5, .68, .84, 1]
+
+function build(m, cut) {
+  const {w, h, d, grid} = m, top = Math.min(h, cut), scale = Math.max(w, d, h) > 480 ? 32 : 64, solid = new Mesh(), glass = new Mesh()
+  const step = [-1, 1, -w * d, w * d, -w, w], states = DATA.states
+  const at = (x, y, z) => x < 0 || z < 0 || x >= w || z >= d || y >= top ? 0 : y < 0 ? 0 : grid[(y * d + z) * w + x]
+  const blocks = (x, y, z) => full[at(x, y, z)] == 63 ? 1 : 0
+  const near = [0, 0, 0], P = [0, 0, 0]
+  for (let y = 0, i = 0; y < top; y++) for (let z = 0; z < d; z++) for (let x = 0; x < w; x++, i++) {
+    const s = grid[i]
+    if (!s) continue
+    let hidden = 0
+    for (let k = 0; k < 6; k++) {
+      const out = k == 0 ? x == 0 : k == 1 ? x == w - 1 : k == 2 ? y == 0 : k == 3 ? y == top - 1 : k == 4 ? z == 0 : z == d - 1
+      const o = out ? 0 : grid[i + step[k]]
+      if (o && (full[o] >> (k ^ 1) & 1 || clear[s] && clear[o] && states[s - 1][0].split('[')[0] == states[o - 1][0].split('[')[0])) hidden |= 1 << k
+    }
+    if (m.city && y == 0) hidden |= 4
+    if (hidden == 63 && full[s] == 63) continue
+    const st = states[s - 1], mesh = clear[s] ? glass : solid
+    P[0] = x; P[1] = y; P[2] = z
+    for (let q = st[1], e = q + st[2]; q < e; q++) {
+      const cull = cullOf[q]
+      if (cull >= 0 && hidden >> cull & 1) continue
+      const o = q * 22, dir = quads[o + 21], a = dir >> 1, b = (a + 1) % 3, c = (a + 2) % 3
+      mesh.room()
+      let v16 = mesh.n * 24, v8 = mesh.n * 48
+      mesh.n++
+      for (let v = 0; v < 4; v++, v16 += 6, v8 += 12) {
+        for (let k = 0; k < 3; k++) mesh.i16[v16 + k] = Math.round((P[k] + quads[o + v * 3 + k] / 256) * scale)
+        mesh.i16[v16 + 3] = quads[o + 20]
+        mesh.u8[v8 + 8] = quads[o + 12 + v * 2]; mesh.u8[v8 + 9] = quads[o + 13 + v * 2]
+        let light = 1
+        if (cull >= 0) {
+          const sb = quads[o + v * 3 + b] > 128 ? 1 : -1, sc = quads[o + v * 3 + c] > 128 ? 1 : -1
+          near[0] = x; near[1] = y; near[2] = z; near[a] += dir & 1 ? 1 : -1
+          near[b] += sb; const s1 = blocks(...near); near[c] += sc; const s3 = blocks(...near); near[b] -= sb; const s2 = blocks(...near)
+          light = DARK[s1 && s2 ? 0 : 3 - s1 - s2 - s3]
+        }
+        mesh.u8[v8 + 10] = 255 * LIGHT[dir] * light
+      }
+    }
+  }
+  return {solid, glass, scale}
+}
+
+// ---- drawing
+
+const canvas = $('view'), gl = canvas.getContext('webgl2', {antialias: true})
+let program, where = {}, index, now = {solid: {n: 0}, glass: {n: 0}, scale: 64}
+const cam = {yaw: Math.PI - .6, pitch: .45, dist: 40, target: [0, 0, 0], eye: [0, 0, 0], walk: false}
+const keys = new Set()
+
+function start(tex) {
+  const shader = (type, text) => { const s = gl.createShader(type); gl.shaderSource(s, '#version 300 es\nprecision highp float; precision highp sampler2DArray;' + text); gl.compileShader(s)
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(s)); return s }
+  program = gl.createProgram()
+  gl.attachShader(program, shader(gl.VERTEX_SHADER, `layout(location=0) in vec3 pos; layout(location=1) in float layer; layout(location=2) in vec3 look;
+    uniform mat4 view; uniform float scale; out vec3 at; out float light;
+    void main() { gl_Position = view * vec4(pos / scale, 1.); at = vec3(look.xy / 128., layer); light = look.z / 255.; }`))
+  gl.attachShader(program, shader(gl.FRAGMENT_SHADER, `in vec3 at; in float light; uniform sampler2DArray tex; uniform float glass; out vec4 color;
+    void main() { vec4 c = texture(tex, at); if (glass < .5 && c.a < .4) discard; color = vec4(c.rgb * light, glass < .5 ? 1. : max(c.a, .22)); }`))
+  gl.linkProgram(program); gl.useProgram(program)
+  for (const n of ['view', 'scale', 'glass']) where[n] = gl.getUniformLocation(program, n)
+  gl.bindTexture(gl.TEXTURE_2D_ARRAY, gl.createTexture())
+  gl.texImage3D(gl.TEXTURE_2D_ARRAY, 0, gl.RGBA8, 16, 16, DATA.textures, 0, gl.RGBA, gl.UNSIGNED_BYTE, tex)
+  gl.generateMipmap(gl.TEXTURE_2D_ARRAY)
+  gl.texParameteri(gl.TEXTURE_2D_ARRAY, gl.TEXTURE_MAG_FILTER, gl.NEAREST); gl.texParameteri(gl.TEXTURE_2D_ARRAY, gl.TEXTURE_MIN_FILTER, gl.NEAREST_MIPMAP_LINEAR)
+  gl.texParameteri(gl.TEXTURE_2D_ARRAY, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D_ARRAY, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE)
+  const list = new Uint16Array(16384 * 6)
+  for (let i = 0; i < 16384; i++) list.set([i * 4, i * 4 + 1, i * 4 + 2, i * 4, i * 4 + 2, i * 4 + 3], i * 6)
+  index = gl.createBuffer(); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, index); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, list, gl.STATIC_DRAW)
+  for (let i = 0; i < 3; i++) gl.enableVertexAttribArray(i)
+  gl.enable(gl.DEPTH_TEST); gl.enable(gl.CULL_FACE); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA)
+}
+
+function show(mesh) {
+  for (const m of [now.solid, now.glass]) if (m.gl) gl.deleteBuffer(m.gl)
+  for (const m of [mesh.solid, mesh.glass]) { m.gl = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, m.gl); gl.bufferData(gl.ARRAY_BUFFER, new Uint8Array(m.buffer, 0, m.n * 48), gl.STATIC_DRAW); m.buffer = m.i16 = m.u8 = null }
+  now = mesh; redraw()
+}
+
+function axes() {
+  const back = [Math.sin(cam.yaw) * Math.cos(cam.pitch), Math.sin(cam.pitch), Math.cos(cam.yaw) * Math.cos(cam.pitch)]
+  const right = [Math.cos(cam.yaw), 0, -Math.sin(cam.yaw)]
+  const up = [back[1] * right[2] - back[2] * right[1], back[2] * right[0] - back[0] * right[2], back[0] * right[1] - back[1] * right[0]]
+  if (!cam.walk) cam.eye = cam.target.map((t, i) => t + back[i] * cam.dist)
+  return {back, right, up}
+}
+const LENS = 1 / Math.tan(.5)
+
+let asked = false
+function redraw() { if (!asked) { asked = true; requestAnimationFrame(draw) } }
+let last = 0
+function draw(time) {
+  asked = false
+  if (cam.walk && keys.size) {
+    const s = Math.min(.05, (time - last) / 1000) * (keys.has('ShiftLeft') ? 24 : 7), {right} = axes(), ahead = [-Math.sin(cam.yaw), 0, -Math.cos(cam.yaw)]
+    const go = (v, k) => v.forEach((n, i) => cam.eye[i] += n * s * k)
+    if (keys.has('KeyW') || keys.has('ArrowUp')) go(ahead, 1); if (keys.has('KeyS') || keys.has('ArrowDown')) go(ahead, -1)
+    if (keys.has('KeyD') || keys.has('ArrowRight')) go(right, 1); if (keys.has('KeyA') || keys.has('ArrowLeft')) go(right, -1)
+    if (keys.has('Space')) cam.eye[1] += s; if (keys.has('KeyC') || keys.has('ControlLeft')) cam.eye[1] -= s
+    redraw()
+  }
+  last = time
+  const ratio = Math.min(2, devicePixelRatio), W = Math.round(canvas.clientWidth * ratio), H = Math.round(canvas.clientHeight * ratio)
+  if (canvas.width != W || canvas.height != H) { canvas.width = W; canvas.height = H }
+  const {back, right, up} = axes(), e = cam.eye, near = cam.walk ? .06 : Math.max(.1, cam.dist / 400), far = 3000, dot = v => -(v[0] * e[0] + v[1] * e[1] + v[2] * e[2])
+  const sx = LENS * H / W, a = (far + near) / (near - far), b = 2 * far * near / (near - far)
+  const view = new Float32Array([right[0] * sx, up[0] * LENS, back[0] * a, -back[0], right[1] * sx, up[1] * LENS, back[1] * a, -back[1], right[2] * sx, up[2] * LENS, back[2] * a, -back[2],
+    dot(right) * sx, dot(up) * LENS, dot(back) * a + b, -dot(back)])
+  const dark = matchMedia('(prefers-color-scheme: dark)').matches
+  gl.viewport(0, 0, W, H); gl.clearColor(...(dark ? [.13, .16, .2] : [.72, .81, .89]), 1); gl.depthMask(true); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT)
+  gl.uniformMatrix4fv(where.view, false, view); gl.uniform1f(where.scale, now.scale)
+  for (const [m, glass] of [[now.solid, 0], [now.glass, 1]]) {
+    if (!m.n) continue
+    gl.uniform1f(where.glass, glass); if (glass) gl.enable(gl.BLEND); else gl.disable(gl.BLEND)
+    gl.depthMask(!glass); gl.bindBuffer(gl.ARRAY_BUFFER, m.gl)
+    for (let i = 0; i < m.n; i += 16384) {
+      gl.vertexAttribPointer(0, 3, gl.SHORT, false, 12, i * 48); gl.vertexAttribPointer(1, 1, gl.UNSIGNED_SHORT, false, 12, i * 48 + 6); gl.vertexAttribPointer(2, 3, gl.UNSIGNED_BYTE, false, 12, i * 48 + 8)
+      gl.drawElements(gl.TRIANGLES, Math.min(16384, m.n - i) * 6, gl.UNSIGNED_SHORT, 0)
+    }
+  }
+}
+
+// ---- choosing
+
+let tab = 'b', chosen = null, model = null, variant = 0, shop = 0, cut = 1
+const notes = (() => { try { return JSON.parse(localStorage.getItem('maket-notlar')) || {} } catch { return {} } })()
+const keep = () => { try { localStorage.setItem('maket-notlar', JSON.stringify(notes)) } catch { } }
+const mark = t => t.water == null ? '' : t.water ? ', boğazlı' : ', boğazsız', keyOf = t => tab == 'c' ? 'şehir ' + t.id + ' ' + t.tier + mark(t) : t.id
+
+function fill() {
+  const want = $('find').value.toLocaleLowerCase('tr').trim(), tier = $('tier').value, list = $('list'), groups = new Map()
+  list.textContent = ''
+  for (const t of tab == 'b' ? DATA.buildings : DATA.cities) {
+    const tiers = tab == 'b' ? t.tiers : [t.tier], name = title(t.id) + mark(t), all = tiers.includes('*')
+    if (tier && !all && !tiers.includes(tier)) continue
+    if (want && !(name + ' ' + t.id + ' ' + (t.role || '') + ' ' + (KINDS[t.cat] || '') + ' ' + tiers.map(x => TIERS[x]).join(' ')).toLocaleLowerCase('tr').includes(want)) continue
+    const group = tab == 'b' ? KINDS[t.cat] || t.cat : TIERS[t.tier]
+    if (!groups.has(group)) groups.set(group, [])
+    groups.get(group).push([name, t])
+  }
+  for (const [group, rows] of groups) {
+    const head = document.createElement('h2'); head.textContent = group + ' (' + rows.length + ')'; list.append(head)
+    for (const [name, t] of rows) {
+      const b = document.createElement('button'), span = document.createElement('span'), small = document.createElement('small'), n = notes[keyOf(t)]
+      span.textContent = name; if (n && n.v) span.className = n.v; b.title = t.id
+      small.textContent = tab == 'b' ? t.base[1] + '×' + t.base[3] : t.buildings + ' bina'
+      b.append(span, small); b.setAttribute('aria-current', t == chosen); b.onclick = () => choose(t); b.thing = t; list.append(b)
+    }
+  }
+  if (!groups.size) { const p = document.createElement('p'); p.className = 'pad'; p.textContent = tab == 'c' && !DATA.cities.length ? 'Bu maket şehirsiz hazırlanmış.' : 'Buna uyan bir şey yok. Aramayı ya da şehir boyunu değiştir.'; list.append(p) }
+}
+
+const wait = () => new Promise(r => setTimeout(r, 30))
+async function choose(t) {
+  chosen = t; variant = 0; shop = 0; $('pick').hidden = true
+  for (const b of $('list').querySelectorAll('button')) b.setAttribute('aria-current', b.thing == t)
+  $('title').textContent = title(t.id) + mark(t); $('building').hidden = tab == 'c'
+  const n = notes[keyOf(t)] || {}; $('note').value = n.t || ''; votes(n.v)
+  if (tab == 'c') {
+    facts([['Boy', TIERS[t.tier]], ['Bina', t.buildings], ['Görünen', t.part ? t.water ? 'Suyun iki yanı ve güneydeki nehir' : 'Yalnızca şehrin ortası' : 'Tamamı'], ['Odalar', t.rooms ? 'Var' : 'Yok, yalnızca dış görünüş'], ['Dosya', t.id]])
+    $('busy').hidden = false; $('busy').textContent = 'Şehir kuruluyor, birkaç saniye sürebilir…'; await wait()
+    if (!t.grid) {
+      const key = t.key
+      const data = await new Promise((ok, no) => { arrived[key] = ok; const s = document.createElement('script'); s.src = 'veri/' + t.file; s.onerror = no; document.head.append(s) }).catch(() => null)
+      if (!data) { $('busy').textContent = 'Şehir dosyası bulunamadı. "veri" klasörü Maket.html ile yan yana durmalı.'; return }
+      // Only one large city stays in memory.
+      for (const c of DATA.cities) c.grid = null
+      t.grid = new Uint16Array(await inflate(data))
+    }
+    if (chosen != t) return
+    model = {w: t.w, h: t.h, d: t.d, grid: t.grid, marks: [], ground: t.ground, city: true}
+    cut = t.h; frame(); await remake()
+    return
+  }
+  $('floors').min = t.min; $('floors').max = t.max; $('floors').value = Math.min(t.max, Math.max(t.min, 3)); $('floorbox').hidden = t.min == t.max
+  $('variantbox').hidden = t.variants.length < 2; $('variants').textContent = ''
+  t.variants.forEach((v, i) => { const b = document.createElement('button'); b.textContent = i + 1; b.setAttribute('aria-pressed', i == 0); b.onclick = () => { variant = i
+    for (const o of $('variants').children) o.setAttribute('aria-pressed', o == b); stack(false) }; $('variants').append(b) })
+  $('shopbox').hidden = !t.grounds; $('shops').textContent = ''
+  ;(t.shops || []).forEach((k, i) => { const b = document.createElement('button'); b.textContent = SHOPS[k] || k; b.setAttribute('aria-pressed', i == 0); b.onclick = () => { shop = i
+    for (const o of $('shops').children) o.setAttribute('aria-pressed', o == b); stack(false) }; $('shops').append(b) })
+  stack(true)
+}
+
+function stack(fresh) {
+  const t = chosen, before = model, floors = +$('floors').value, all = !model || cut >= model.h
+  $('floorcount').textContent = floors
+  model = compose(t, floors, variant, shop)
+  if (fresh || all) cut = model.h; else cut = Math.min(cut, model.h)
+  facts([['Tür', KINDS[t.cat] || t.cat], ['Taban', t.base[1] + ' × ' + t.base[3] + ' blok'], ['Ara kat', t.max == 0 ? 'Yok' : t.min == t.max ? t.min : t.min + '–' + t.max],
+    ['Bodrum', t.basement ? `${t.cellars.length} kat` : 'Yok'], ['Nerede', t.tiers.map(x => TIERS[x] || (x == 'prop' ? 'Sokak, park ve yollar' : 'Hepsi')).join(', ')], ['Şehir tipi', t.styles.includes('*') ? 'Hepsi' : t.styles.join(', ')], ['Dosya', t.id]])
+  const box = $('storeys'); box.textContent = ''
+  const add = (name, value) => { const b = document.createElement('button'); b.textContent = name; b.value = value; b.onclick = () => { cut = value; cam.target[1] = value == model.h ? model.h / 2 : Math.max(1, value - 3); remake() }; box.append(b) }
+  add('Hepsi', model.h)
+  // One layer below the next storey: the ceiling is off and the rooms can be seen.
+  for (const m of [...model.marks].reverse()) if (m.name != 'Çatı') add(m.name, m.y + m.h - 1)
+  if (fresh) frame()
+  remake()
+}
+
+async function remake() {
+  $('pick').hidden = true
+  $('cut').max = model.h; $('cut').value = cut
+  for (const b of $('storeys').children) b.setAttribute('aria-pressed', +b.value == cut)
+  if (model.city) { $('busy').hidden = false; $('busy').textContent = 'Şehir kuruluyor, birkaç saniye sürebilir…'; await wait() }
+  show(build(model, cut)); $('busy').hidden = true
+}
+
+function facts(rows) { const f = $('facts'); f.textContent = ''; for (const [a, b] of rows) { const t = document.createElement('dt'), d = document.createElement('dd'); t.textContent = a; d.textContent = b; f.append(t, d) } }
+
+function frame() {
+  cam.target = [model.w / 2, model.city ? model.ground + 8 : model.h / 2, model.d / 2]
+  // A city with a river is much longer than wide.
+  const long = model.city && model.d > model.w * 1.2
+  cam.dist = long ? model.d * .75 : model.city ? Math.min(330, model.w * .75) : Math.hypot(model.w, model.h, model.d) * .95 + 4
+  cam.yaw = Math.PI - (long ? 1.1 : .6); cam.pitch = long ? .75 : .45; walk(false)
+}
+
+function walk(on) {
+  if (on && !cam.walk) {
+    const front = model.city ? model.d / 2 : -2
+    cam.eye = [model.w / 2, model.ground + 2.6, front]; cam.yaw = Math.PI; cam.pitch = 0
+  }
+  cam.walk = on; keys.clear(); $('walk').setAttribute('aria-pressed', on)
+  $('hint').textContent = on ? 'W A S D: yürü · Boşluk / C: yüksel, alçal · Shift: hızlı · Sürükle: etrafa bak · Duvarlardan geçersin'
+    : 'Sürükle: çevir · Sağ tuşla sürükle: kaydır · Tekerlek: yakınlaş · Tıkla: bloğun adı'
+  if (on) canvas.focus(); redraw()
+}
+
+// ---- mouse, touch and keys
+
+const points = new Map(); let moved = 0
+canvas.oncontextmenu = e => e.preventDefault()
+canvas.onpointerdown = e => { canvas.setPointerCapture(e.pointerId); points.set(e.pointerId, [e.clientX, e.clientY]); moved = 0; canvas.focus() }
+canvas.onpointermove = e => {
+  const p = points.get(e.pointerId); if (!p) return
+  const dx = e.clientX - p[0], dy = e.clientY - p[1]; moved += Math.abs(dx) + Math.abs(dy)
+  if (points.size == 2) { const o = [...points].find(([id]) => id != e.pointerId)[1], a = Math.hypot(p[0] - o[0], p[1] - o[1]), b = Math.hypot(e.clientX - o[0], e.clientY - o[1]); if (!cam.walk) cam.dist *= a / b }
+  else if (e.buttons & 6 && !cam.walk) { const {right, up} = axes(), k = cam.dist * 1.1 / canvas.clientHeight; cam.target = cam.target.map((t, i) => t - right[i] * dx * k + up[i] * dy * k) }
+  else { const k = cam.walk ? .004 : .007; cam.yaw -= dx * k; cam.pitch = Math.max(-1.55, Math.min(1.55, cam.pitch + dy * k)) }
+  p[0] = e.clientX; p[1] = e.clientY; redraw()
+}
+canvas.onpointerup = canvas.onpointercancel = e => { const one = points.size == 1; points.delete(e.pointerId); if (one && moved < 5 && e.type == 'pointerup' && e.button == 0) pick(e) }
+canvas.addEventListener('wheel', e => { e.preventDefault(); if (cam.walk) return; cam.dist = Math.max(1.5, Math.min(1200, cam.dist * Math.exp(e.deltaY * .001))); redraw() }, {passive: false})
+canvas.onkeydown = e => { if (!cam.walk) return; if (e.code == 'Escape') return walk(false); keys.add(e.code); e.preventDefault(); last = performance.now(); redraw() }
+canvas.onkeyup = e => keys.delete(e.code); canvas.onblur = () => keys.clear()
+
+/** Name of the first block under the mouse. */
+function pick(e) {
+  if (!model) return
+  const r = canvas.getBoundingClientRect(), {back, right, up} = axes(), u = ((e.clientX - r.left) / r.width * 2 - 1) / LENS * r.width / r.height, v = (1 - (e.clientY - r.top) / r.height * 2) / LENS
+  const dir = back.map((b, i) => right[i] * u + up[i] * v - b), size = [model.w, Math.min(model.h, cut), model.d]
+  let t0 = 0, t1 = 1e9
+  for (let i = 0; i < 3; i++) { const a = -cam.eye[i] / dir[i], b = (size[i] - cam.eye[i]) / dir[i]; t0 = Math.max(t0, Math.min(a, b)); t1 = Math.min(t1, Math.max(a, b)) }
+  $('pick').hidden = true
+  for (let t = t0 + 1e-4, n = 0; t < t1 && n < 3000; n++) {
+    const p = dir.map((k, i) => Math.floor(cam.eye[i] + k * t)), s = model.grid[(p[1] * model.d + p[2]) * model.w + p[0]]
+    if (s) { $('pick').textContent = DATA.states[s - 1][0] + '  ·  yükseklik ' + (p[1] - model.ground) + ', yer ' + p[0] + ' / ' + p[2]; $('pick').hidden = false; return }
+    t = Math.min(...dir.map((k, i) => k ? (p[i] + (k > 0 ? 1 : 0) - cam.eye[i]) / k : 1e9)) + 1e-4
+  }
+}
+
+const votes = v => { for (const b of document.querySelectorAll('[data-vote]')) b.setAttribute('aria-pressed', b.dataset.vote == v) }
+function note(change) { const k = keyOf(chosen), n = Object.assign(notes[k] || {}, change); if (n.v || n.t) notes[k] = n; else delete notes[k]; keep(); votes(n.v) }
+for (const b of document.querySelectorAll('[data-vote]')) b.onclick = () => { note({v: b.getAttribute('aria-pressed') == 'true' ? '' : b.dataset.vote}); fill() }
+$('note').oninput = () => note({t: $('note').value.trim()})
+$('copy').onclick = async () => {
+  const rows = Object.entries(notes).map(([k, n]) => k + ': ' + (n.v == 'ok' ? 'beğendim' : n.v == 'fix' ? 'değişsin' : 'not') + (n.t ? ' – ' + n.t : ''))
+  if (!rows.length) { $('copied').textContent = 'Henüz not yok.'; return }
+  try { await navigator.clipboard.writeText(rows.join('\n')) } catch { const a = document.createElement('textarea'); a.value = rows.join('\n'); document.body.append(a); a.select(); document.execCommand('copy'); a.remove() }
+  $('copied').textContent = rows.length + ' not kopyalandı. Sohbete yapıştırabilirsin.'
+}
+for (const b of $('looks').children) b.onclick = () => { walk(false); const l = b.dataset.look
+  cam.yaw = {front: Math.PI, back: 0, left: Math.PI / 2, right: -Math.PI / 2, top: Math.PI}[l]; cam.pitch = l == 'top' ? 1.55 : .12; redraw() }
+$('walk').onclick = () => model && walk(!cam.walk)
+$('floors').oninput = () => stack(false)
+$('cut').oninput = () => { if (!model.city) { cut = +$('cut').value; remake() } }
+$('cut').onchange = () => { if (model.city) { cut = +$('cut').value; remake() } }
+$('find').oninput = $('tier').onchange = fill
+for (const b of $('tabs').children) b.onclick = () => { if (tab == b.dataset.tab) return; tab = b.dataset.tab; for (const o of $('tabs').children) o.setAttribute('aria-pressed', o == b); fill()
+  const first = $('list').querySelector('button'); if (first) choose(first.thing) }
+addEventListener('resize', redraw); matchMedia('(prefers-color-scheme: dark)').addEventListener('change', redraw)
+
+;(async () => {
+  $('tier').append(new Option('Hepsi', '')); for (const k in TIERS) $('tier').append(new Option(TIERS[k], k))
+  if (!gl) { $('busy').textContent = 'Bu tarayıcı üç boyutlu çizimi (WebGL 2) açamıyor. Chrome ya da Edge ile dene.'; return }
+  try { start(await load()) } catch (e) { $('busy').textContent = 'Maket açılamadı: ' + e.message; throw e }
+  fill(); walk(false); await choose(DATA.buildings.find(b => b.id == 'metro_mall') || DATA.buildings[0])
+})()
+</script>
+</body>
+</html>

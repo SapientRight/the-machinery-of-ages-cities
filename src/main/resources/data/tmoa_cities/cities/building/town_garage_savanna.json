@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_garage_savanna/base"
+  },
+  "category": "industrial",
+  "weight": 8,
+  "max": 2,
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_savanna"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:white_terracotta",
+    "i_architecture:slightly_rusted_iron_sheetmetal",
+    "minecraft:mud_bricks",
+    "minecraft:stripped_acacia_log",
+    "minecraft:black_concrete",
+    "minecraft:white_terracotta",
+    "i_architecture:slightly_rusted_iron_sheetmetal",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

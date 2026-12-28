@@ -1,0 +1,31 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_grocery/base",
+    "basement": "tmoa_cities:town_grocery/basement"
+  },
+  "category": "retail",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_heartland"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 8,
+  "role": "supermarket",
+  "max": 1,
+  "rubble": [
+    "tfmg:gray_concrete",
+    "minecraft:bricks",
+    "tfmg:white_concrete",
+    "tfmg:concrete",
+    "minecraft:stone_bricks",
+    "tfmg:gray_concrete",
+    "minecraft:bricks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

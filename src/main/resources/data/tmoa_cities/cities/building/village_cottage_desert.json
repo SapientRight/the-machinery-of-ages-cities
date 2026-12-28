@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_cottage_desert/base",
+    "basement": "tmoa_cities:village_cottage_desert/basement"
+  },
+  "category": "residential",
+  "weight": 12,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_desert"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:smooth_sandstone",
+    "tfmg:white_concrete",
+    "minecraft:white_terracotta",
+    "minecraft:stripped_oak_log",
+    "minecraft:orange_terracotta",
+    "minecraft:smooth_sandstone",
+    "tfmg:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

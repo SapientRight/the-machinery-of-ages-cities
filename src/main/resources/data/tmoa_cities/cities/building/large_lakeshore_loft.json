@@ -1,0 +1,52 @@
+{
+  "parts": {
+    "base": "tmoa_cities:large_lakeshore_loft/base",
+    "floors": [
+      "tmoa_cities:large_lakeshore_loft/floor_1",
+      "tmoa_cities:large_lakeshore_loft/floor_2"
+    ],
+    "roof": "tmoa_cities:large_lakeshore_loft/roof",
+    "basement": "tmoa_cities:large_lakeshore_loft/basement"
+  },
+  "category": "office",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 20,
+  "min_development": 0,
+  "min_floors": 3,
+  "max_floors": 9,
+  "variants": [
+    {},
+    {
+      "minecraft:bricks": "i_architecture:ash_bricks"
+    },
+    {
+      "minecraft:bricks": "i_architecture:muddy_bricks",
+      "tfmg:green_concrete": "tfmg:red_concrete",
+      "tfmg:green_concrete_slab": "tfmg:red_concrete_slab",
+      "tfmg:green_concrete_stairs": "tfmg:red_concrete_stairs",
+      "tfmg:green_concrete_wall": "tfmg:red_concrete_wall"
+    },
+    {
+      "minecraft:bricks": "tfmg:brown_concrete",
+      "tfmg:green_concrete": "tfmg:blue_concrete",
+      "tfmg:green_concrete_slab": "tfmg:blue_concrete_slab",
+      "tfmg:green_concrete_stairs": "tfmg:blue_concrete_stairs",
+      "tfmg:green_concrete_wall": "tfmg:blue_concrete_wall"
+    }
+  ],
+  "rubble": [
+    "minecraft:bricks",
+    "create:cut_limestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "large"
+  ],
+  "styles": [
+    "large_lakeshore"
+  ]
+}

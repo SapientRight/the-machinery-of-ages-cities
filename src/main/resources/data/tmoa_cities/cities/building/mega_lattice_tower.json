@@ -1,0 +1,44 @@
+{
+  "parts": {
+    "base": "tmoa_cities:mega_lattice_tower/base",
+    "floors": [
+      "tmoa_cities:mega_lattice_tower/floor_1",
+      "tmoa_cities:mega_lattice_tower/floor_2",
+      "tmoa_cities:mega_lattice_tower/floor_3",
+      "tmoa_cities:mega_lattice_tower/floor_4"
+    ],
+    "roof": "tmoa_cities:mega_lattice_tower/roof",
+    "basement": "tmoa_cities:mega_lattice_tower/basement"
+  },
+  "category": "office",
+  "zones": [
+    "core"
+  ],
+  "weight": 12,
+  "max": 5,
+  "min_development": 0.35,
+  "min_floors": 26,
+  "max_floors": 41,
+  "variants": [
+    {},
+    {
+      "minecraft:cyan_stained_glass": "minecraft:blue_stained_glass"
+    },
+    {
+      "minecraft:cyan_stained_glass": "minecraft:gray_stained_glass",
+      "tfmg:light_gray_concrete": "tfmg:white_concrete"
+    }
+  ],
+  "rubble": [
+    "tfmg:rebar_concrete",
+    "tfmg:concrete",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "mega"
+  ],
+  "styles": [
+    "mega_strait"
+  ]
+}

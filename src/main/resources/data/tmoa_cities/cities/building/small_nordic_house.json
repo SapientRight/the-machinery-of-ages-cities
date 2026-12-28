@@ -1,0 +1,55 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_nordic_house/base",
+    "floors": [
+      "tmoa_cities:small_nordic_house/floor_1"
+    ],
+    "roof": "tmoa_cities:small_nordic_house/roof",
+    "basement": "tmoa_cities:small_nordic_house/basement"
+  },
+  "category": "residential",
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 14,
+  "min_floors": 1,
+  "max_floors": 1,
+  "variants": [
+    {
+      "tfmg:red_concrete": "tfmg:red_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:light_blue_concrete",
+      "minecraft:red_terracotta": "tfmg:cyan_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:yellow_concrete",
+      "minecraft:red_terracotta": "minecraft:yellow_terracotta"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:green_concrete",
+      "minecraft:red_terracotta": "minecraft:green_terracotta"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:light_gray_concrete",
+      "minecraft:red_terracotta": "tfmg:gray_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:blue_concrete",
+      "minecraft:red_terracotta": "minecraft:blue_terracotta"
+    }
+  ],
+  "rubble": [
+    "minecraft:cobblestone",
+    "tfmg:red_concrete",
+    "i_architecture:roof_shingles",
+    "minecraft:spruce_planks"
+  ],
+  "tiers": [
+    "small"
+  ],
+  "styles": [
+    "small_nordic"
+  ]
+}

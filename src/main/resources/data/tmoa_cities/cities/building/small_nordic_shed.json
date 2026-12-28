@@ -1,0 +1,49 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_nordic_shed/base"
+  },
+  "category": "industrial",
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 8,
+  "max": 4,
+  "variants": [
+    {
+      "tfmg:red_concrete": "tfmg:red_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:light_blue_concrete",
+      "minecraft:red_terracotta": "tfmg:cyan_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:yellow_concrete",
+      "minecraft:red_terracotta": "minecraft:yellow_terracotta"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:green_concrete",
+      "minecraft:red_terracotta": "minecraft:green_terracotta"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:light_gray_concrete",
+      "minecraft:red_terracotta": "tfmg:gray_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:blue_concrete",
+      "minecraft:red_terracotta": "minecraft:blue_terracotta"
+    }
+  ],
+  "rubble": [
+    "minecraft:cobblestone",
+    "tfmg:red_concrete",
+    "i_architecture:roof_shingles",
+    "minecraft:spruce_planks"
+  ],
+  "tiers": [
+    "small"
+  ],
+  "styles": [
+    "small_nordic"
+  ]
+}

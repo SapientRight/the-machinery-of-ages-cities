@@ -1,0 +1,49 @@
+{
+  "parts": {
+    "base": "tmoa_cities:large_dune_townhouse/base",
+    "floors": [
+      "tmoa_cities:large_dune_townhouse/floor_1",
+      "tmoa_cities:large_dune_townhouse/floor_2"
+    ],
+    "roof": "tmoa_cities:large_dune_townhouse/roof",
+    "basement": "tmoa_cities:large_dune_townhouse/basement"
+  },
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 20,
+  "min_development": 0,
+  "min_floors": 1,
+  "max_floors": 5,
+  "variants": [
+    {},
+    {
+      "minecraft:smooth_sandstone": "tfmg:white_concrete"
+    },
+    {
+      "minecraft:white_terracotta": "minecraft:orange_terracotta"
+    },
+    {
+      "minecraft:white_terracotta": "minecraft:yellow_terracotta",
+      "tfmg:cyan_concrete": "tfmg:brown_concrete",
+      "tfmg:cyan_concrete_slab": "tfmg:brown_concrete_slab",
+      "tfmg:cyan_concrete_stairs": "tfmg:brown_concrete_stairs",
+      "tfmg:cyan_concrete_wall": "tfmg:brown_concrete_wall"
+    }
+  ],
+  "rubble": [
+    "minecraft:sandstone",
+    "tfmg:concrete",
+    "minecraft:cut_sandstone",
+    "minecraft:white_concrete"
+  ],
+  "tiers": [
+    "large"
+  ],
+  "styles": [
+    "large_dune"
+  ]
+}

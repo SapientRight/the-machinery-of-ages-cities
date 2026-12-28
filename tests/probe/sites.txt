@@ -1,0 +1,14 @@
+# How often real terrain has a site for the large places. Ends by itself after about four minutes; the answers are in the log.
+# Targets: large 50 % and more; airport 50 % and more; beach 3 % and more. If the airport finds fewer, change slope, grade, belt or water in cities/place/airport.json.
+ingame
+wait 100
+cmd gamemode spectator
+cmd cities stats airport
+expect airport squares of
+cmd cities stats beach
+expect beach squares of
+cmd cities stats large
+expect large squares of
+cmd cities stats
+expect height samples
+quit

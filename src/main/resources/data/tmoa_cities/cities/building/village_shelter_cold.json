@@ -1,0 +1,28 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_shelter_cold/base"
+  },
+  "category": "civic",
+  "weight": 5,
+  "max": 1,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_cold"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:stripped_spruce_log",
+    "minecraft:cobblestone",
+    "minecraft:spruce_planks",
+    "minecraft:stripped_spruce_log",
+    "minecraft:cobblestone",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

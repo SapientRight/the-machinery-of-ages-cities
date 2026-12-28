@@ -1,0 +1,16 @@
+{
+  "parts": {
+    "base": "tmoa_cities:my_gift/base"
+  },
+  "category": "residential",
+  "tiers": [
+    "*"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0
+}

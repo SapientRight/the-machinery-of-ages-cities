@@ -1,0 +1,36 @@
+{
+  "basements": 0.45,
+  "rank": 3,
+  "radius": 212,
+  "weight": 11,
+  "road_width": 11,
+  "threat": 36,
+  "abandoned": 1,
+  "ruin": 0.85,
+  "spawners": 0.4,
+  "loot": 0.28,
+  "empty_containers": 0.35,
+  "max_unevenness": 24,
+  "poorest": 0.2,
+  "richest": 0.8,
+  "services": [
+    "school",
+    "school",
+    "police",
+    "pharmacy",
+    "pharmacy",
+    "hospital",
+    "fire_station",
+    "supermarket",
+    "gas_station",
+    "gas_station",
+    "restaurant",
+    "restaurant",
+    "hardware_store",
+    "bank",
+    {
+      "role": "furniture_shop",
+      "since": "1.4.0"
+    }
+  ]
+}

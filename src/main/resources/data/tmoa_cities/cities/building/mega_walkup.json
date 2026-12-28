@@ -1,0 +1,61 @@
+{
+  "parts": {
+    "base": "tmoa_cities:mega_walkup/base",
+    "ground_floors": [
+      "tmoa_cities:mega_walkup/ground_2",
+      "tmoa_cities:mega_walkup/ground_3",
+      "tmoa_cities:mega_walkup/ground_4"
+    ],
+    "floors": [
+      "tmoa_cities:mega_walkup/floor_1",
+      "tmoa_cities:mega_walkup/floor_2"
+    ],
+    "roof": "tmoa_cities:mega_walkup/roof",
+    "basement": "tmoa_cities:mega_walkup/basement"
+  },
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 18,
+  "min_floors": 4,
+  "max_floors": 8,
+  "variants": [
+    {},
+    {
+      "minecraft:bricks": "i_architecture:ash_bricks",
+      "tfmg:green_concrete": "tfmg:red_concrete",
+      "tfmg:green_concrete_slab": "tfmg:red_concrete_slab",
+      "tfmg:green_concrete_stairs": "tfmg:red_concrete_stairs",
+      "tfmg:green_concrete_wall": "tfmg:red_concrete_wall"
+    },
+    {
+      "minecraft:bricks": "i_architecture:sandy_bricks",
+      "tfmg:green_concrete": "tfmg:blue_concrete",
+      "tfmg:green_concrete_slab": "tfmg:blue_concrete_slab",
+      "tfmg:green_concrete_stairs": "tfmg:blue_concrete_stairs",
+      "tfmg:green_concrete_wall": "tfmg:blue_concrete_wall"
+    },
+    {
+      "minecraft:bricks": "i_architecture:muddy_bricks",
+      "tfmg:green_concrete": "tfmg:orange_concrete",
+      "tfmg:green_concrete_slab": "tfmg:orange_concrete_slab",
+      "tfmg:green_concrete_stairs": "tfmg:orange_concrete_stairs",
+      "tfmg:green_concrete_wall": "tfmg:orange_concrete_wall"
+    }
+  ],
+  "rubble": [
+    "minecraft:bricks",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "ground_floors_since": "1.4.0",
+  "tiers": [
+    "mega"
+  ],
+  "styles": [
+    "mega_strait"
+  ],
+  "min_development": 0,
+  "category": "residential"
+}

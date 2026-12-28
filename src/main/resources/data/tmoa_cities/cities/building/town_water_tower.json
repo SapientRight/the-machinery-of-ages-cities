@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_water_tower/base"
+  },
+  "category": "industrial",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_frontier",
+    "town_savanna"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 6,
+  "max": 2,
+  "rubble": [
+    "minecraft:spruce_planks",
+    "minecraft:stripped_spruce_log",
+    "i_architecture:rusted_metal_plate_block",
+    "minecraft:cobblestone",
+    "minecraft:spruce_planks",
+    "minecraft:stripped_spruce_log",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

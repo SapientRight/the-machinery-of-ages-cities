@@ -1,0 +1,28 @@
+{
+  "parts": {
+    "base": "tmoa_cities:university_library/base"
+  },
+  "category": "civic",
+  "loot": "university",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:oak_planks",
+    "minecraft:bricks",
+    "minecraft:smooth_stone",
+    "minecraft:smooth_sandstone",
+    "minecraft:birch_planks",
+    "minecraft:oak_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

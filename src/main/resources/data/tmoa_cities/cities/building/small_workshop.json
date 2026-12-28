@@ -1,0 +1,44 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_workshop/base"
+  },
+  "category": "industrial",
+  "zones": [
+    "edge",
+    "mid"
+  ],
+  "weight": 8,
+  "max": 4,
+  "rubble": [
+    "i_architecture:muddy_bricks",
+    "minecraft:cobblestone",
+    "i_architecture:iron_sheetmetal",
+    "tfmg:gray_concrete"
+  ],
+  "variants": [
+    {
+      "i_architecture:muddy_bricks": "i_architecture:muddy_bricks",
+      "tfmg:gray_concrete": "tfmg:gray_concrete"
+    },
+    {
+      "i_architecture:muddy_bricks": "i_architecture:ash_bricks",
+      "tfmg:yellow_concrete": "tfmg:blue_concrete"
+    },
+    {
+      "i_architecture:muddy_bricks": "i_architecture:dark_bricks",
+      "tfmg:yellow_concrete": "tfmg:white_concrete"
+    }
+  ],
+  "tiers": [
+    "small",
+    "medium"
+  ],
+  "styles": [
+    "small_aegean",
+    "small_nordic",
+    "small_rosewood",
+    "medium_eixample",
+    "medium_harbour",
+    "medium_motor"
+  ]
+}

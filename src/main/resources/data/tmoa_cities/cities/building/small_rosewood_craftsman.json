@@ -1,0 +1,39 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_rosewood_craftsman/base",
+    "roof": "tmoa_cities:small_rosewood_craftsman/roof",
+    "basement": "tmoa_cities:small_rosewood_craftsman/basement"
+  },
+  "category": "residential",
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 12,
+  "rubble": [
+    "minecraft:cobblestone",
+    "i_architecture:ash_bricks",
+    "minecraft:spruce_planks",
+    "i_architecture:roof_shingles"
+  ],
+  "variants": [
+    {
+      "tfmg:green_concrete": "tfmg:green_concrete"
+    },
+    {
+      "tfmg:green_concrete": "tfmg:blue_concrete"
+    },
+    {
+      "tfmg:green_concrete": "tfmg:brown_concrete"
+    },
+    {
+      "tfmg:green_concrete": "tfmg:yellow_concrete"
+    }
+  ],
+  "tiers": [
+    "small"
+  ],
+  "styles": [
+    "small_rosewood"
+  ]
+}

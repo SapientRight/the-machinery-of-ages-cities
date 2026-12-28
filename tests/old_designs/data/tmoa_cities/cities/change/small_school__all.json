@@ -1,0 +1,7 @@
+{
+  "order": 2,
+  "remove": "small_school",
+  "cities": [
+    "*"
+  ]
+}

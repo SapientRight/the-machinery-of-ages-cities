@@ -1,0 +1,32 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_shop_plains/base",
+    "basement": "tmoa_cities:village_shop_plains/basement"
+  },
+  "category": "retail",
+  "weight": 6,
+  "max": 1,
+  "role": "gas_station",
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_plains"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "tfmg:white_concrete",
+    "minecraft:birch_planks",
+    "minecraft:stone_bricks",
+    "minecraft:stripped_spruce_wood",
+    "tfmg:green_concrete",
+    "tfmg:white_concrete",
+    "minecraft:birch_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

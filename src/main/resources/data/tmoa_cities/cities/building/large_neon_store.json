@@ -1,0 +1,48 @@
+{
+  "parts": {
+    "base": "tmoa_cities:large_neon_store/base",
+    "floors": [
+      "tmoa_cities:large_neon_store/floor_1",
+      "tmoa_cities:large_neon_store/floor_2"
+    ],
+    "roof": "tmoa_cities:large_neon_store/roof",
+    "basement": "tmoa_cities:large_neon_store/basement"
+  },
+  "category": "retail",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "min_floors": 2,
+  "max_floors": 5,
+  "variants": [
+    {},
+    {
+      "tfmg:pink_concrete": "tfmg:cyan_concrete",
+      "tfmg:pink_concrete_slab": "tfmg:cyan_concrete_slab",
+      "tfmg:pink_concrete_stairs": "tfmg:cyan_concrete_stairs",
+      "tfmg:pink_concrete_wall": "tfmg:cyan_concrete_wall"
+    },
+    {
+      "tfmg:pink_concrete": "tfmg:orange_concrete",
+      "tfmg:pink_concrete_slab": "tfmg:orange_concrete_slab",
+      "tfmg:pink_concrete_stairs": "tfmg:orange_concrete_stairs",
+      "tfmg:pink_concrete_wall": "tfmg:orange_concrete_wall"
+    }
+  ],
+  "weight": 30,
+  "max": 3,
+  "rubble": [
+    "tfmg:concrete",
+    "minecraft:gravel",
+    "tfmg:rebar_concrete",
+    "minecraft:light_gray_concrete"
+  ],
+  "tiers": [
+    "large"
+  ],
+  "styles": [
+    "large_neon"
+  ],
+  "min_development": 0
+}

@@ -1,0 +1,31 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_pharmacy_timber/base",
+    "basement": "tmoa_cities:town_pharmacy_timber/basement"
+  },
+  "category": "medical",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_timber"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 8,
+  "role": "pharmacy",
+  "max": 1,
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:spruce_planks",
+    "minecraft:stripped_spruce_wood",
+    "minecraft:spruce_log",
+    "minecraft:cobblestone",
+    "minecraft:birch_planks",
+    "minecraft:spruce_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

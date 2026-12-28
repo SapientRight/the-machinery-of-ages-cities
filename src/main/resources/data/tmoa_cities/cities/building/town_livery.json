@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_livery/base"
+  },
+  "category": "industrial",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_frontier"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 8,
+  "max": 1,
+  "rubble": [
+    "minecraft:spruce_planks",
+    "minecraft:oak_planks",
+    "minecraft:stripped_oak_log",
+    "minecraft:cobblestone",
+    "minecraft:orange_terracotta",
+    "minecraft:spruce_planks",
+    "minecraft:oak_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

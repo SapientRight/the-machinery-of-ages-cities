@@ -1,0 +1,43 @@
+{
+  "parts": {
+    "base": "tmoa_cities:mega_crown_tower/base",
+    "floors": [
+      "tmoa_cities:mega_crown_tower/floor_1",
+      "tmoa_cities:mega_crown_tower/floor_2",
+      "tmoa_cities:mega_crown_tower/floor_3"
+    ],
+    "roof": "tmoa_cities:mega_crown_tower/roof",
+    "basement": "tmoa_cities:mega_crown_tower/basement"
+  },
+  "category": "office",
+  "zones": [
+    "core"
+  ],
+  "weight": 12,
+  "max": 5,
+  "min_development": 0.4,
+  "min_floors": 28,
+  "max_floors": 38,
+  "variants": [
+    {},
+    {
+      "minecraft:light_blue_stained_glass": "minecraft:blue_stained_glass"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:light_gray_concrete",
+      "tfmg:white_concrete_slab": "tfmg:light_gray_concrete_slab"
+    }
+  ],
+  "rubble": [
+    "tfmg:rebar_concrete",
+    "tfmg:concrete",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "mega"
+  ],
+  "styles": [
+    "mega_strait"
+  ]
+}

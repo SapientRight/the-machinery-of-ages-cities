@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_hotel/base",
+    "basement": "tmoa_cities:town_hotel/basement"
+  },
+  "category": "residential",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_frontier"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 8,
+  "max": 2,
+  "rubble": [
+    "minecraft:dark_oak_planks",
+    "minecraft:birch_planks",
+    "create:small_ochrum_bricks",
+    "minecraft:stripped_spruce_wood",
+    "minecraft:stripped_spruce_log",
+    "minecraft:dark_oak_planks",
+    "minecraft:birch_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

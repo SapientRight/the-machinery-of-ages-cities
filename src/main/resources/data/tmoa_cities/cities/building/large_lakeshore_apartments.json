@@ -1,0 +1,43 @@
+{
+  "parts": {
+    "base": "tmoa_cities:large_lakeshore_apartments/base",
+    "floors": [
+      "tmoa_cities:large_lakeshore_apartments/floor_1",
+      "tmoa_cities:large_lakeshore_apartments/floor_2"
+    ],
+    "roof": "tmoa_cities:large_lakeshore_apartments/roof",
+    "basement": "tmoa_cities:large_lakeshore_apartments/basement"
+  },
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 26,
+  "min_development": 0,
+  "min_floors": 6,
+  "max_floors": 14,
+  "variants": [
+    {},
+    {
+      "minecraft:bricks": "i_architecture:ash_bricks"
+    },
+    {
+      "minecraft:bricks": "tfmg:light_gray_concrete"
+    },
+    {
+      "minecraft:bricks": "i_architecture:sandy_bricks"
+    }
+  ],
+  "rubble": [
+    "minecraft:bricks",
+    "tfmg:concrete",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "large"
+  ],
+  "styles": [
+    "large_lakeshore"
+  ]
+}

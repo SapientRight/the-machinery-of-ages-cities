@@ -1,0 +1,33 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_school_savanna/base",
+    "basement": "tmoa_cities:town_school_savanna/basement"
+  },
+  "category": "civic",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_savanna"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 8,
+  "role": "school",
+  "max": 1,
+  "rubble": [
+    "minecraft:white_terracotta",
+    "minecraft:packed_mud",
+    "minecraft:mud_bricks",
+    "minecraft:stripped_acacia_log",
+    "i_architecture:slightly_rusted_iron_sheetmetal",
+    "minecraft:white_terracotta",
+    "minecraft:packed_mud",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "basement_chance": 0.6
+}

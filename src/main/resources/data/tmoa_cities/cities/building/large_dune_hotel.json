@@ -1,0 +1,45 @@
+{
+  "parts": {
+    "base": "tmoa_cities:large_dune_hotel/base",
+    "floors": [
+      "tmoa_cities:large_dune_hotel/floor_1",
+      "tmoa_cities:large_dune_hotel/floor_2",
+      "tmoa_cities:large_dune_hotel/floor_3"
+    ],
+    "roof": "tmoa_cities:large_dune_hotel/roof",
+    "basement": "tmoa_cities:large_dune_hotel/basement"
+  },
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 12,
+  "max": 4,
+  "min_development": 0.3,
+  "min_floors": 9,
+  "max_floors": 26,
+  "variants": [
+    {},
+    {
+      "minecraft:smooth_sandstone": "tfmg:white_concrete",
+      "minecraft:cut_sandstone": "tfmg:light_gray_concrete"
+    },
+    {
+      "minecraft:smooth_sandstone": "minecraft:white_terracotta",
+      "minecraft:cut_sandstone": "minecraft:smooth_quartz"
+    }
+  ],
+  "rubble": [
+    "tfmg:concrete",
+    "minecraft:smooth_sandstone",
+    "minecraft:cobblestone",
+    "minecraft:sandstone"
+  ],
+  "tiers": [
+    "large"
+  ],
+  "styles": [
+    "large_dune"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:my_shop/base",
+    "basement": "tmoa_cities:my_shop/basement"
+  },
+  "category": "retail",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_savanna"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:white_terracotta",
+    "minecraft:packed_mud",
+    "minecraft:smooth_sandstone",
+    "minecraft:stripped_acacia_log",
+    "minecraft:mud_bricks",
+    "minecraft:white_terracotta",
+    "minecraft:packed_mud",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

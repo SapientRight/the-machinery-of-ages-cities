@@ -1,0 +1,316 @@
+# The first evening of a player: every step of the guide, once by command and once by the screen.
+ingame
+wait 100
+cmd gamemode creative
+cmd time set noon
+cmd gamerule doDaylightCycle false
+cmd gamerule doMobSpawning false
+cmd spreadplayers 300 300 0 40 false @s
+wait 60
+cmd setblock ~ ~-1 ~ minecraft:stone
+
+# 1. a new building with a ground floor, one floor and a roof, each 14 x 12
+cmd cities new My-House 14 12 1 5
+expect my_house is laid out
+wait 20
+cmd gamemode spectator
+cmd tp @s ~ ~14 ~-9 0 32
+wait 30
+hud off
+shot 01_new_site
+hud on
+cmd tp @s ~ ~-14 ~9 0 10
+cmd gamemode creative
+wait 20
+# the walls, from left to right: ground floor, floor 1, roof
+cmd fill ~13 ~ ~7 ~26 ~3 ~18 minecraft:bricks hollow
+cmd fill ~-7 ~ ~7 ~6 ~3 ~18 minecraft:bricks hollow
+cmd fill ~-27 ~ ~7 ~-14 ~ ~18 minecraft:dark_oak_slab
+cmd fill ~19 ~ ~7 ~20 ~1 ~7 minecraft:air
+cmd fill ~14 ~1 ~7 ~17 ~2 ~7 minecraft:glass
+cmd fill ~-6 ~1 ~7 ~-3 ~2 ~7 minecraft:glass
+cmd setblock ~15 ~ ~16 minecraft:chest{Items:[{Slot:0b,id:"minecraft:diamond",count:64}]}
+cmd setblock ~22 ~2 ~8 minecraft:oak_wall_sign[facing=south]{front_text:{messages:['"MY SHOP"','""','""','""']}}
+wait 10
+cmd gamemode spectator
+cmd tp @s ~ ~14 ~-9 0 32
+wait 30
+hud off
+shot 02_built
+hud on
+cmd tp @s ~ ~-14 ~9 0 10
+cmd gamemode creative
+wait 20
+cmd cities save
+expect Saved my_house: 3 part(s)
+expect has no place in a city yet
+cmd cities save
+expect Nothing was changed
+cmd cities new my_house 10 10 1
+expect is taken
+cmd cities new "x/y" 10 10 1
+expect cannot be a name
+
+# 2. swap, addition, and what is refused
+cmd cities swap my_house for town_house_savanna
+expect now stands where town_house_savanna stood
+cmd cities changes
+expect my_house instead of town_house_savanna
+cmd cities swap my_house for small_police
+expect now stands where small_police stood
+cmd cities restore small_police
+expect small_police is back
+cmd cities remove small_school
+wait 60
+cmd cities swap nothing for town_house_savanna
+expect There is no building called nothing
+cmd cities problems
+wait 20
+
+# 3. try it, twice, then clear away
+cmd cities try my_house
+expect the way it looks in
+wait 60
+hud off
+shot 03_try
+hud on
+cmd cities try my_house town_savanna
+expect the way it looks in town_savanna
+wait 20
+cmd cities site list
+expect my_house: building site
+cmd cities site remove my_house
+expect Cleared away
+cmd cities site list
+expect my_house: building site
+never trial building
+cmd cities site remove my_house
+expect Cleared away
+wait 20
+shot 04_cleared
+
+# 4. an own city
+cmd cities city new test_town from town_savanna
+expect test_town is ready
+cmd cities city set test_town climate any
+expect climate is now any
+cmd cities city set test_town frequency 400
+expect frequency is now 400
+cmd cities city set test_town road minecraft:mud_bricks,minecraft:packed_mud
+expect road is now
+cmd cities city set test_town road minecraft:torch
+expect is no full block
+cmd cities city set test_town street_width 99
+expect must be a number from
+cmd cities city set town_savanna parks 10
+expect is not one of your own cities
+cmd cities city show test_town
+expect my_house
+cmd cities find my_house
+expect It stands at
+cmd cities city go test_town
+expect (test_town)
+wait 300
+shot 05_test_town
+cmd cities here
+expect test_town
+cmd cities go my_house
+expect development
+wait 300
+hud off
+shot 06_my_house_in_town
+hud on
+wait 5
+cmd cities problems
+wait 20
+
+# 5. the screen, in three languages
+cmd cities
+screen CitiesScreen
+wait 10
+texts
+shot 10_screen_en
+select 0 test_town
+select 1 town_shop_savanna
+wait 5
+shot 11_screen_city
+click screen.tmoa_cities.button.swap
+screen PickScreen
+wait 5
+shot 12_pick
+select 0 my_house
+click gui.ok
+expect now stands where town_shop_savanna stood, only in test_town
+wait 10
+shot 13_swapped
+click screen.tmoa_cities.button.city_settings
+screen AskScreen
+wait 5
+texts
+shot 14_city_settings
+fill 4 25%
+click gui.ok
+expect parks is now 25%
+click screen.tmoa_cities.button.new_building
+screen AskScreen
+wait 5
+texts
+shot 15_new_building
+click gui.cancel
+click screen.tmoa_cities.button.new_city
+wait 5
+fill 0 screen_city
+click gui.ok
+expect screen_city is ready
+wait 10
+select 0 screen_city
+click screen.tmoa_cities.button.delete_city
+wait 5
+shot 16_sure
+click gui.ok
+expect screen_city is gone
+click screen.tmoa_cities.button.problems
+wait 5
+shot 17_problems
+close
+lang tr_tr
+ingame
+wait 20
+cmd cities
+screen CitiesScreen
+select 0 test_town
+select 1 my_house
+wait 5
+texts
+shot 20_screen_tr
+click screen.tmoa_cities.button.new_building
+wait 5
+texts
+shot 21_new_building_tr
+close
+config tmoa_cities
+wait 10
+texts
+shot 60_config_tr
+section 1
+wait 10
+texts
+shot 61_config_settlements_tr
+section 0
+wait 10
+texts
+shot 65_config_share_tr
+click gui.done
+wait 5
+click gui.done
+wait 5
+section 2
+wait 10
+texts
+shot 62_config_look_tr
+click gui.done
+wait 5
+section 3
+wait 10
+texts
+shot 63_config_danger_tr
+click gui.done
+wait 5
+section 4
+wait 10
+texts
+shot 64_config_loot_tr
+click gui.done
+wait 5
+close
+lang ru_ru
+ingame
+wait 20
+cmd cities
+screen CitiesScreen
+select 0 test_town
+select 1 my_house
+wait 5
+texts
+shot 30_screen_ru
+click screen.tmoa_cities.button.city_settings
+wait 5
+texts
+shot 31_city_settings_ru
+close
+config tmoa_cities
+wait 10
+texts
+shot 70_config_ru
+section 1
+wait 10
+texts
+shot 71_config_settlements_ru
+section 0
+wait 10
+texts
+shot 75_config_share_ru
+click gui.done
+wait 5
+click gui.done
+wait 5
+section 2
+wait 10
+texts
+shot 72_config_look_ru
+click gui.done
+wait 5
+section 3
+wait 10
+texts
+shot 73_config_danger_ru
+click gui.done
+wait 5
+section 4
+wait 10
+texts
+shot 74_config_loot_ru
+click gui.done
+wait 5
+close
+lang en_us
+ingame
+wait 20
+config tmoa_cities
+wait 10
+texts
+shot 80_config_en
+section 1
+wait 10
+texts
+shot 81_config_settlements_en
+section 0
+wait 10
+texts
+shot 85_config_share_en
+click gui.done
+wait 5
+click gui.done
+wait 5
+section 2
+wait 10
+texts
+shot 82_config_look_en
+click gui.done
+wait 5
+section 3
+wait 10
+texts
+shot 83_config_danger_en
+click gui.done
+wait 5
+section 4
+wait 10
+texts
+shot 84_config_loot_en
+click gui.done
+wait 5
+close
+cmd cities stats
+wait 20
+quit

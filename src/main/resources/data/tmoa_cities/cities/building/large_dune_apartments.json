@@ -1,0 +1,53 @@
+{
+  "parts": {
+    "base": "tmoa_cities:large_dune_apartments/base",
+    "floors": [
+      "tmoa_cities:large_dune_apartments/floor_1",
+      "tmoa_cities:large_dune_apartments/floor_2"
+    ],
+    "roof": "tmoa_cities:large_dune_apartments/roof",
+    "basement": "tmoa_cities:large_dune_apartments/basement"
+  },
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 20,
+  "min_development": 0,
+  "min_floors": 4,
+  "max_floors": 12,
+  "variants": [
+    {},
+    {
+      "minecraft:white_terracotta": "minecraft:yellow_terracotta",
+      "tfmg:orange_concrete": "tfmg:brown_concrete",
+      "tfmg:orange_concrete_slab": "tfmg:brown_concrete_slab",
+      "tfmg:orange_concrete_stairs": "tfmg:brown_concrete_stairs",
+      "tfmg:orange_concrete_wall": "tfmg:brown_concrete_wall"
+    },
+    {
+      "minecraft:smooth_sandstone": "minecraft:terracotta",
+      "tfmg:orange_concrete": "tfmg:cyan_concrete",
+      "tfmg:orange_concrete_slab": "tfmg:cyan_concrete_slab",
+      "tfmg:orange_concrete_stairs": "tfmg:cyan_concrete_stairs",
+      "tfmg:orange_concrete_wall": "tfmg:cyan_concrete_wall"
+    },
+    {
+      "minecraft:smooth_sandstone": "tfmg:white_concrete",
+      "minecraft:white_terracotta": "minecraft:light_gray_terracotta"
+    }
+  ],
+  "rubble": [
+    "minecraft:sandstone",
+    "tfmg:concrete",
+    "minecraft:cut_sandstone",
+    "minecraft:white_concrete"
+  ],
+  "tiers": [
+    "large"
+  ],
+  "styles": [
+    "large_dune"
+  ]
+}

@@ -1,0 +1,110 @@
+# Stoves: idle ones leave the world alone, all others cook, take and give as Refurbished made them.
+# 1 of 40 is noise: it also shows before the first stove stands there. A stove that reports as before gives 40.
+# "writes" counts in how many of 40 ticks something in that chunk reported a change.
+# The game hangs when one world is opened while another one still loads.
+ingame
+world Second
+ingame
+wait 100
+cmd gamemode creative
+cmd time set noon
+cmd gamerule doDaylightCycle false
+cmd gamerule doMobSpawning false
+cmd gamerule randomTickSpeed 0
+# The land loads first; the player falls meanwhile and comes back when there is a floor.
+cmd tp @s 408 250 404 0 20
+wait 200
+cmd fill 400 249 400 447 249 415 minecraft:stone
+expect Successfully filled
+cmd fill 400 250 400 447 252 415 minecraft:air
+cmd tp @s 408 250 405 0 30
+wait 40
+
+# 1. as in a city: empty ones and one whose loot nobody has rolled yet
+writes 408 250 408 0 1
+cmd setblock 406 250 408 refurbished_furniture:light_stove
+cmd setblock 408 250 408 refurbished_furniture:dark_stove
+cmd setblock 410 250 408 refurbished_furniture:light_stove{LootTable:"minecraft:chests/simple_dungeon"}
+wait 40
+writes 408 250 408 0 1
+cmd execute if data block 410 250 408 LootTable
+expect Test passed
+
+# 2. looked into: as before, and quiet again afterwards
+use 408 250 408
+screen StoveScreen
+wait 20
+shot 01_stove_screen
+writes 408 250 408 38 40
+leave
+wait 20
+writes 408 250 408 0 1
+
+# 3. food without power stays raw and reports as before; taken out it is quiet again
+cmd item replace block 408 250 408 container.0 with minecraft:potato 3
+wait 10
+writes 408 250 408 38 40
+cmd execute if data block 408 250 408 Items[{id:"minecraft:potato",count:3}]
+expect Test passed
+cmd item replace block 408 250 408 container.0 with minecraft:air
+wait 10
+writes 408 250 408 0 1
+
+# 4. a kitchen with a generator, a hopper above, one below and a comparator beside it
+cmd setblock 424 249 408 minecraft:hopper
+cmd setblock 424 250 408 refurbished_furniture:light_stove{Enabled:1b}
+cmd setblock 424 250 411 refurbished_furniture:light_electricity_generator{Enabled:1b,Items:[{Slot:0b,id:"minecraft:coal",count:16}]}
+cmd setblock 425 250 408 minecraft:comparator[facing=west]
+wait 20
+cmd execute if data block 425 250 408 {OutputSignal:0}
+expect Test passed
+wire 424 250 411 424 250 408
+wait 40
+cmd execute if block 424 250 408 refurbished_furniture:light_stove[powered=true]
+expect Test passed
+cmd setblock 424 251 408 minecraft:hopper{Items:[{Slot:0b,id:"minecraft:potato",count:2}]}
+wait 60
+cmd execute unless data block 425 250 408 {OutputSignal:0}
+expect Test passed
+wait 700
+cmd execute if data block 424 249 408 Items[{id:"minecraft:baked_potato",count:2}]
+expect Test passed
+cmd execute if data block 425 250 408 {OutputSignal:0}
+expect Test passed
+
+# 5. half done when the world is closed, finished after it is opened again
+cmd item replace block 424 250 408 container.1 with minecraft:water_bucket
+wait 200
+cmd execute if data block 424 250 408 CookingSpaces[{TotalCookingTime:1200}]
+expect Test passed
+cmd execute unless data block 424 250 408 CookingSpaces[{TotalCookingTime:1200,CookingTime:0}]
+expect Test passed
+cmd data get block 424 250 408
+wait 10
+world Second
+ingame
+wait 200
+cmd data get block 424 250 408
+writes 408 250 408 0 1
+cmd execute unless data block 408 250 408 Items[0]
+expect Test passed
+cmd execute if data block 410 250 408 LootTable
+expect Test passed
+# too short for a whole one: it must have gone on where it was
+wait 900
+cmd execute if data block 424 249 408 Items[{id:"refurbished_furniture:sea_salt",count:4}]
+expect Test passed
+
+# 6. without power and food the kitchen falls asleep too
+cmd setblock 424 250 411 minecraft:air
+cmd setblock 424 251 408 minecraft:air
+cmd item replace block 424 250 408 container.1 with minecraft:air
+wait 60
+cmd execute if block 424 250 408 refurbished_furniture:light_stove[powered=false]
+expect Test passed
+cmd data get block 424 250 408
+wait 10
+writes 424 250 408 0 1
+cmd fill 400 249 400 447 252 415 minecraft:air
+wait 10
+quit

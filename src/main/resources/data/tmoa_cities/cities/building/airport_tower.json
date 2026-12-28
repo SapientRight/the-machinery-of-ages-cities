@@ -1,0 +1,28 @@
+{
+  "parts": {
+    "base": "tmoa_cities:airport_tower/base"
+  },
+  "category": "civic",
+  "loot": "airport",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "tfmg:concrete",
+    "minecraft:light_gray_concrete",
+    "minecraft:smooth_stone",
+    "minecraft:birch_planks",
+    "factory_blocks:metalbox",
+    "tfmg:concrete",
+    "minecraft:light_gray_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

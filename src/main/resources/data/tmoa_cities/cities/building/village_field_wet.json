@@ -1,0 +1,27 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_field_wet/base"
+  },
+  "category": "industrial",
+  "weight": 9,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_wet"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:jungle_planks",
+    "minecraft:stripped_jungle_log",
+    "minecraft:bamboo_planks",
+    "minecraft:jungle_planks",
+    "minecraft:stripped_jungle_log",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

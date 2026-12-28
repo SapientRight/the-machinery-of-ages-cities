@@ -1,0 +1,27 @@
+{
+  "basements": 0.25,
+  "rank": 1,
+  "radius": 88,
+  "weight": 27,
+  "road_width": 7,
+  "threat": 16,
+  "abandoned": 1,
+  "ruin": 0.85,
+  "spawners": 0.15,
+  "loot": 0.32,
+  "empty_containers": 0.35,
+  "max_unevenness": 15,
+  "poorest": 0.1,
+  "richest": 0.5,
+  "services": [
+    "school",
+    "police",
+    "pharmacy",
+    "clinic",
+    "gas_station",
+    {
+      "role": "diner",
+      "since": "1.4.0"
+    }
+  ]
+}

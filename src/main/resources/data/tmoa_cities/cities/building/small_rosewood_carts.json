@@ -1,0 +1,25 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_rosewood_carts/base"
+  },
+  "category": "retail",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 6,
+  "max": 2,
+  "rubble": [
+    "minecraft:spruce_planks",
+    "tfmg:gray_concrete",
+    "minecraft:cobblestone"
+  ],
+  "ruin": 0.5,
+  "tiers": [
+    "small"
+  ],
+  "styles": [
+    "small_rosewood"
+  ]
+}

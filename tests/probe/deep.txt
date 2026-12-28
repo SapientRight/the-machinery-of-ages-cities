@@ -1,0 +1,116 @@
+# Several storeys below, by command and by the screen, and the deep basements of the mod.
+ingame
+wait 100
+cmd gamemode creative
+cmd time set noon
+cmd gamerule doDaylightCycle false
+cmd gamerule doMobSpawning false
+cmd spreadplayers 1500 1500 0 40 false @s
+wait 60
+cmd setblock ~ ~-1 ~ minecraft:stone
+
+# 1. an own building: one storey below, then a second one; ground floor, roof, basement, basement_2 from left to right
+cmd cities new deep_house 14 12 0 5 basement
+expect deep_house is laid out south of you in 3 part(s)
+cmd cities save
+expect Saved deep_house: 3 part(s)
+cmd cities site remove deep_house
+expect Cleared away
+cmd cities edit deep_house basement
+expect in 4 part(s)
+wait 20
+cmd gamemode spectator
+cmd tp @s ~ ~14 ~-9 0 32
+wait 30
+hud off
+shot 01_two_storeys
+hud on
+cmd tp @s ~ ~-14 ~9 0 10
+cmd gamemode creative
+wait 20
+cmd cities save
+expect Saved deep_house: 4 part(s)
+wait 20
+never has no way up yet
+cmd cities building deep_house
+expect 2 basement storeys
+cmd cities try deep_house
+expect the way it looks in
+wait 40
+hud off
+shot 02_try
+hud on
+cmd cities site remove deep_house
+expect Cleared away
+
+# 2. fewer again, and what is refused
+cmd cities building deep_house basements 5
+expect Give a number from 0 to 2
+cmd cities building deep_house basements 1
+expect now has 1 basement storey(s)
+cmd cities problems
+expect are in order
+
+# 3. a change of a deep basement of the mod, and back
+cmd cities edit metro_garage
+expect metro_garage is laid out
+wait 60
+cmd cities save
+expect Saved metro_garage
+wait 20
+never has no way up yet
+never stands on the way
+cmd cities building metro_garage
+expect 3 basement storeys
+cmd cities site remove metro_garage
+expect Cleared away
+cmd cities restore metro_garage
+expect is back to what it was
+
+# 4. the buildings with something new below: look at them by hand, the buttons of the iron doors too
+cmd cities try town_school_timber
+expect the way it looks in
+wait 60
+shot 03_school
+cmd cities site remove town_school_timber
+cmd cities try city_bank
+expect the way it looks in
+wait 60
+shot 04_bank
+cmd cities site remove city_bank
+cmd cities try metro_mall
+expect the way it looks in
+wait 100
+shot 05_mall
+cmd cities site remove metro_mall
+cmd cities try mega_hospital
+expect the way it looks in
+wait 160
+shot 05_mega_hospital
+cmd cities site remove mega_hospital
+expect Cleared away
+
+# 5. the same by the screen
+cmd cities
+screen CitiesScreen
+wait 10
+select 1 deep_house
+wait 5
+click screen.tmoa_cities.button.building_settings
+screen AskScreen
+wait 5
+texts
+shot 06_settings
+close
+cmd cities
+screen CitiesScreen
+wait 10
+select 1 deep_house
+wait 5
+click screen.tmoa_cities.button.extend
+screen AskScreen
+wait 5
+texts
+shot 07_extend
+close
+quit

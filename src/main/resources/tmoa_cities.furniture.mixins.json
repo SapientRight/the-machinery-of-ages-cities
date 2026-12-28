@@ -1,0 +1,18 @@
+{
+  "required": false,
+  "package": "dev.tmoa.cities.mixin.furniture",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ContentsAccess",
+    "CookingSpaceMixin",
+    "ElectricityTickerMixin",
+    "PoweredBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "client": [
+    "BlockEntityMixin",
+    "BlockEntityRenderDispatcherMixin"
+  ]
+}

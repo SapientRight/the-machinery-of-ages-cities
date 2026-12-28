@@ -1,0 +1,10 @@
+{
+  "building": "lone_field",
+  "weight": 4,
+  "climates": [
+    "open",
+    "temperate",
+    "savanna",
+    "taiga"
+  ]
+}

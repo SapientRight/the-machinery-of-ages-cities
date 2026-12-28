@@ -1,0 +1,24 @@
+{
+  "parts": {
+    "base": "tmoa_cities:lone_field/base"
+  },
+  "category": "industrial",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:spruce_planks",
+    "minecraft:stripped_spruce_log",
+    "minecraft:spruce_planks",
+    "minecraft:stripped_spruce_log",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "parts": {
+    "base": "tmoa_cities:airliner/base"
+  },
+  "category": "industrial",
+  "loot": "airport",
+  "rubble": [
+    "i_architecture:iron_sheetmetal",
+    "tfmg:white_concrete",
+    "minecraft:light_gray_concrete"
+  ],
+  "ruin": 0,
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "variants": [
+    {},
+    {
+      "tfmg:blue_concrete": "tfmg:red_concrete"
+    },
+    {
+      "tfmg:blue_concrete": "tfmg:green_concrete"
+    },
+    {
+      "tfmg:blue_concrete": "tfmg:orange_concrete"
+    }
+  ]
+}

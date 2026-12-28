@@ -1,0 +1,50 @@
+{
+  "parts": {
+    "base": "tmoa_cities:mega_needle/base",
+    "floors": [
+      "tmoa_cities:mega_needle/floor_1",
+      "tmoa_cities:mega_needle/floor_2",
+      "tmoa_cities:mega_needle/floor_3"
+    ],
+    "roof": "tmoa_cities:mega_needle/roof",
+    "basement": "tmoa_cities:mega_needle/basement"
+  },
+  "category": "office",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 12,
+  "max": 8,
+  "min_development": 0.3,
+  "min_floors": 20,
+  "max_floors": 38,
+  "variants": [
+    {},
+    {
+      "minecraft:gray_stained_glass": "minecraft:blue_stained_glass"
+    },
+    {
+      "minecraft:gray_stained_glass": "minecraft:cyan_stained_glass"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:brown_concrete",
+      "tfmg:white_concrete_slab": "tfmg:brown_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:brown_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:brown_concrete_wall",
+      "minecraft:gray_stained_glass": "minecraft:black_stained_glass"
+    }
+  ],
+  "rubble": [
+    "tfmg:rebar_concrete",
+    "tfmg:concrete",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "mega"
+  ],
+  "styles": [
+    "mega_strait"
+  ]
+}

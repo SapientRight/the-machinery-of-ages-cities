@@ -1,0 +1,12 @@
+{
+  "building": "lone_trailer",
+  "weight": 6,
+  "climates": [
+    "open",
+    "temperate",
+    "savanna",
+    "desert",
+    "badlands",
+    "swamp"
+  ]
+}

@@ -1,0 +1,102 @@
+# After a restart: everything is still there, in this world and in another one; then edit, copy, restore and delete.
+ingame
+wait 100
+cmd cities changes
+expect my_house instead of town_house_savanna
+cmd cities city list
+expect test_town (town) copy of town_savanna
+world Second
+ingame
+wait 100
+cmd gamemode creative
+cmd time set noon
+cmd gamerule doMobSpawning false
+cmd cities changes
+expect my_house instead of town_house_savanna
+cmd cities go my_house
+expect development
+wait 300
+shot 50_my_house_second_world
+cmd spreadplayers 300 300 0 40 false @s
+wait 60
+
+# edit a building of the mod, save, see that only the changed part is written, take it back
+cmd cities edit town_shop_savanna
+expect town_shop_savanna is laid out
+wait 20
+shot 51_edit_shop
+cmd cities save
+expect Nothing was changed
+cmd fill ~4 ~ ~7 ~7 ~ ~9 minecraft:gold_block
+cmd cities site remove
+expect not saved
+cmd cities save
+expect Saved town_shop_savanna: 1 part(s)
+cmd cities restore town_shop_savanna
+expect is back
+cmd cities site remove
+expect Cleared away
+cmd cities edit town_shop_savanna as my_shop
+expect my_shop is laid out
+cmd cities save
+expect Saved my_shop
+cmd cities add my_shop like town_shop_savanna in test_town
+expect only in test_town
+cmd cities site remove
+expect Cleared away
+
+# a site over something that is built
+cmd fill ~-3 ~ ~8 ~3 ~2 ~14 minecraft:stone_bricks
+cmd cities new blocked 14 12 0
+expect Something seems to be built there
+cmd cities new blocked 14 12 0 confirm
+expect blocked is laid out
+wait 10
+cmd cities site remove confirm
+expect Cleared away
+cmd execute if block ~ ~1 ~10 minecraft:stone_bricks run tellraw @s "bricks are back"
+expect bricks are back
+
+# a design that needs a mod nobody has, and one from another player
+cmd cities reload
+expect Read again
+expect Is the mod "nomod" installed?
+expect holds no folder "data"
+cmd cities city show gift_town
+expect my_house
+cmd cities import
+expect gift
+# The wall from above is still there, so the mod asks first.
+cmd cities import gift my_gift
+expect Something seems to be built there
+cmd cities import gift my_gift confirm
+expect my_gift is laid out
+expect Cut into: ground floor 1-1
+wait 10
+cmd cities save my_gift
+expect Saved my_gift: 1 part(s)
+wait 20
+cmd cities site remove my_gift
+expect Cleared away
+cmd cities building my_gift
+expect 5 x 5 blocks
+cmd cities delete my_shop
+expect If you are sure
+cmd cities delete my_shop confirm
+expect my_shop is gone
+cmd cities restore town_house_savanna
+expect is back
+cmd cities city delete test_town confirm
+expect test_town is gone
+cmd cities tp large
+expect large city (
+wait 400
+shot 52_large
+cmd cities here
+expect large
+cmd cities show small_police
+expect small_police stands at
+wait 40
+cmd cities stats
+wait 20
+quit

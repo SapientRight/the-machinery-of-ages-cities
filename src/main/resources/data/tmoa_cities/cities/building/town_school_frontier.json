@@ -1,0 +1,33 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_school_frontier/base",
+    "basement": "tmoa_cities:town_school_frontier/basement"
+  },
+  "category": "civic",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_frontier"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 8,
+  "role": "school",
+  "max": 1,
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:spruce_planks",
+    "minecraft:cobblestone",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:green_terracotta",
+    "minecraft:birch_planks",
+    "minecraft:spruce_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "basement_chance": 0.6
+}

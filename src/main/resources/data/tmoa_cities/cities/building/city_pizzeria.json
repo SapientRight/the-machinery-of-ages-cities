@@ -1,0 +1,46 @@
+{
+  "parts": {
+    "base": "tmoa_cities:city_pizzeria/base",
+    "basement": "tmoa_cities:city_pizzeria/basement"
+  },
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 1,
+  "max": 4,
+  "role": "restaurant",
+  "category": "retail",
+  "loot": "cafe",
+  "since": "1.4.0",
+  "tiers": [
+    "small",
+    "medium",
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ],
+  "rubble": [
+    "minecraft:white_concrete",
+    "minecraft:white_terracotta",
+    "minecraft:stripped_oak_log",
+    "minecraft:bricks",
+    "minecraft:green_concrete",
+    "minecraft:white_concrete",
+    "minecraft:white_terracotta",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "minecraft:white_terracotta": "minecraft:yellow_terracotta"
+    },
+    {
+      "minecraft:white_terracotta": "minecraft:orange_terracotta"
+    }
+  ]
+}

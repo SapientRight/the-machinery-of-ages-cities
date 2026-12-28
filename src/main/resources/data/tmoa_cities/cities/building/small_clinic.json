@@ -1,0 +1,36 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_clinic/base",
+    "floors": [
+      "tmoa_cities:small_clinic/floor_1",
+      "tmoa_cities:small_clinic/floor_2"
+    ],
+    "roof": "tmoa_cities:small_clinic/roof",
+    "basement": "tmoa_cities:small_clinic/basement"
+  },
+  "category": "medical",
+  "role": "hospital",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 5,
+  "max": 1,
+  "min_floors": 1,
+  "max_floors": 3,
+  "rubble": [
+    "minecraft:white_concrete",
+    "tfmg:light_gray_concrete",
+    "minecraft:cobblestone",
+    "i_architecture:metal_plate_block"
+  ],
+  "tiers": [
+    "small"
+  ],
+  "styles": [
+    "small_aegean",
+    "small_nordic",
+    "small_rosewood"
+  ],
+  "basement_chance": 0.9
+}

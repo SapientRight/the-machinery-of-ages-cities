@@ -1,0 +1,45 @@
+{
+  "parts": {
+    "base": "tmoa_cities:highway_service_area/base"
+  },
+  "category": "retail",
+  "loot": "highway_shop",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:white_concrete",
+    "minecraft:light_gray_concrete",
+    "tfmg:white_concrete",
+    "tfmg:red_concrete",
+    "i_architecture:iron_sheetmetal",
+    "minecraft:white_concrete",
+    "minecraft:light_gray_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {
+      "tfmg:red_concrete": "tfmg:red_concrete",
+      "tfmg:red_concrete_slab": "tfmg:red_concrete_slab",
+      "minecraft:red_concrete": "minecraft:red_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:green_concrete",
+      "tfmg:red_concrete_slab": "tfmg:green_concrete_slab",
+      "minecraft:red_concrete": "minecraft:green_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:blue_concrete",
+      "tfmg:red_concrete_slab": "tfmg:blue_concrete_slab",
+      "minecraft:red_concrete": "minecraft:blue_concrete"
+    }
+  ]
+}

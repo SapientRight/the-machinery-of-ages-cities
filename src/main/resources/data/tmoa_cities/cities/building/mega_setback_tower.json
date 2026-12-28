@@ -1,0 +1,45 @@
+{
+  "parts": {
+    "base": "tmoa_cities:mega_setback_tower/base",
+    "floors": [
+      "tmoa_cities:mega_setback_tower/floor_1",
+      "tmoa_cities:mega_setback_tower/floor_2",
+      "tmoa_cities:mega_setback_tower/floor_3"
+    ],
+    "roof": "tmoa_cities:mega_setback_tower/roof",
+    "basement": "tmoa_cities:mega_setback_tower/basement"
+  },
+  "category": "office",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 14,
+  "max": 11,
+  "min_development": 0.2,
+  "min_floors": 8,
+  "max_floors": 26,
+  "variants": [
+    {},
+    {
+      "create:cut_limestone": "minecraft:bricks",
+      "create:cut_limestone_slab": "minecraft:brick_slab"
+    },
+    {
+      "create:cut_limestone": "tfmg:light_gray_concrete",
+      "create:cut_limestone_slab": "tfmg:light_gray_concrete_slab"
+    }
+  ],
+  "rubble": [
+    "create:cut_limestone",
+    "tfmg:concrete",
+    "minecraft:gravel",
+    "minecraft:cobblestone"
+  ],
+  "tiers": [
+    "mega"
+  ],
+  "styles": [
+    "mega_strait"
+  ]
+}

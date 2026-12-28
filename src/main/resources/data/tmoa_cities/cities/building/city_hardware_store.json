@@ -1,0 +1,49 @@
+{
+  "parts": {
+    "base": "tmoa_cities:city_hardware_store/base",
+    "basement": "tmoa_cities:city_hardware_store/basement"
+  },
+  "category": "industrial",
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 1,
+  "max": 3,
+  "role": "hardware_store",
+  "tiers": [
+    "small",
+    "medium",
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ],
+  "rubble": [
+    "minecraft:light_gray_concrete",
+    "minecraft:gray_concrete",
+    "tfmg:white_concrete",
+    "minecraft:orange_concrete",
+    "minecraft:stone_bricks",
+    "minecraft:light_gray_concrete",
+    "minecraft:gray_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "minecraft:orange_concrete": "minecraft:blue_concrete",
+      "minecraft:orange_carpet": "minecraft:blue_carpet"
+    },
+    {
+      "minecraft:orange_concrete": "minecraft:green_concrete",
+      "minecraft:orange_carpet": "minecraft:green_carpet"
+    },
+    {
+      "minecraft:orange_concrete": "minecraft:red_concrete",
+      "minecraft:orange_carpet": "minecraft:red_carpet"
+    }
+  ]
+}

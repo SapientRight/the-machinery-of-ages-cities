@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_cottage_warm/base",
+    "basement": "tmoa_cities:village_cottage_warm/basement"
+  },
+  "category": "residential",
+  "weight": 12,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_warm"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:white_terracotta",
+    "minecraft:mud_bricks",
+    "create:small_ochrum_bricks",
+    "minecraft:packed_mud",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:white_terracotta",
+    "minecraft:mud_bricks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

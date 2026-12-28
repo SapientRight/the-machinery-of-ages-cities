@@ -1,0 +1,40 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_fire_station/base",
+    "floors": [
+      "tmoa_cities:small_fire_station/floor_1"
+    ],
+    "roof": "tmoa_cities:small_fire_station/roof",
+    "basement": "tmoa_cities:small_fire_station/basement"
+  },
+  "category": "civic",
+  "role": "fire_station",
+  "zones": [
+    "mid",
+    "edge",
+    "core"
+  ],
+  "weight": 5,
+  "max": 1,
+  "min_floors": 1,
+  "max_floors": 1,
+  "rubble": [
+    "i_architecture:dark_bricks",
+    "minecraft:cobblestone",
+    "tfmg:light_gray_concrete",
+    "minecraft:red_concrete"
+  ],
+  "tiers": [
+    "small",
+    "medium"
+  ],
+  "styles": [
+    "small_aegean",
+    "small_nordic",
+    "small_rosewood",
+    "medium_eixample",
+    "medium_harbour",
+    "medium_motor"
+  ],
+  "basement_chance": 0.5
+}

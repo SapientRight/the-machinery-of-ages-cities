@@ -1,0 +1,31 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_general_store/base",
+    "basement": "tmoa_cities:town_general_store/basement"
+  },
+  "category": "retail",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_frontier"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 8,
+  "max": 2,
+  "role": "supermarket",
+  "rubble": [
+    "minecraft:oak_planks",
+    "minecraft:spruce_planks",
+    "minecraft:birch_planks",
+    "minecraft:dark_oak_planks",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:oak_planks",
+    "minecraft:spruce_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

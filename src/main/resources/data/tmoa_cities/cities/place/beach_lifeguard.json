@@ -1,0 +1,9 @@
+{
+  "building": "beach_lifeguard",
+  "ruin": 0.5,
+  "slope": 3,
+  "weight": 12,
+  "climates": [
+    "shore"
+  ]
+}

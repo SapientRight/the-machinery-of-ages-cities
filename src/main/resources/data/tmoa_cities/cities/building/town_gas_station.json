@@ -1,0 +1,52 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_gas_station/base"
+  },
+  "category": "retail",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_heartland",
+    "town_timber",
+    "town_savanna",
+    "town_bayou",
+    "town_frontier"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 6,
+  "max": 1,
+  "role": "gas_station",
+  "rubble": [
+    "minecraft:smooth_quartz",
+    "minecraft:light_gray_concrete",
+    "tfmg:red_concrete",
+    "tfmg:white_concrete",
+    "minecraft:stone_bricks",
+    "minecraft:smooth_quartz",
+    "minecraft:light_gray_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {
+      "tfmg:red_concrete": "tfmg:red_concrete",
+      "tfmg:red_concrete_slab": "tfmg:red_concrete_slab"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:green_concrete",
+      "tfmg:red_concrete_slab": "tfmg:green_concrete_slab"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:blue_concrete",
+      "tfmg:red_concrete_slab": "tfmg:blue_concrete_slab"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:orange_concrete",
+      "tfmg:red_concrete_slab": "tfmg:orange_concrete_slab"
+    }
+  ]
+}

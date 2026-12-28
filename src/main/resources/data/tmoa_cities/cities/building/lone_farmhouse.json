@@ -1,0 +1,41 @@
+{
+  "parts": {
+    "base": "tmoa_cities:lone_farmhouse/base",
+    "basement": "tmoa_cities:lone_farmhouse/basement"
+  },
+  "category": "residential",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:smooth_quartz",
+    "minecraft:oak_planks",
+    "minecraft:stripped_birch_log",
+    "minecraft:stone_bricks",
+    "minecraft:birch_planks",
+    "minecraft:smooth_quartz",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "minecraft:smooth_quartz": "minecraft:birch_planks",
+      "minecraft:birch_planks": "minecraft:smooth_quartz"
+    },
+    {
+      "minecraft:oak_door": "minecraft:spruce_door",
+      "minecraft:smooth_quartz": "minecraft:red_terracotta",
+      "minecraft:deepslate_tile_stairs": "minecraft:stone_brick_stairs",
+      "minecraft:deepslate_tile_slab": "minecraft:stone_brick_slab"
+    }
+  ]
+}

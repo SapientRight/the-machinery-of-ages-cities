@@ -1,0 +1,70 @@
+{
+  "basements": 0.6,
+  "rank": 5,
+  "radius": 426,
+  "weight": 3,
+  "road_width": 15,
+  "threat": 60,
+  "abandoned": 1,
+  "ruin": 0.85,
+  "spawners": 0.3,
+  "loot": 0.12,
+  "empty_containers": 0.35,
+  "max_unevenness": 38,
+  "poorest": 0.7,
+  "richest": 1,
+  "services": [
+    "school",
+    "school",
+    "school",
+    "school",
+    "police",
+    "police",
+    "police",
+    "pharmacy",
+    "pharmacy",
+    "pharmacy",
+    "pharmacy",
+    "pharmacy",
+    {
+      "role": "hospital",
+      "until": "1.4.0"
+    },
+    {
+      "role": "mega_hospital",
+      "since": "1.4.0"
+    },
+    "hospital",
+    "fire_station",
+    "fire_station",
+    "supermarket",
+    "supermarket",
+    "supermarket",
+    "mall",
+    "gas_station",
+    "gas_station",
+    "gas_station",
+    "gas_station",
+    "gas_station",
+    "restaurant",
+    "restaurant",
+    "restaurant",
+    "restaurant",
+    "restaurant",
+    "restaurant",
+    "hardware_store",
+    "hardware_store",
+    "hardware_store",
+    "bank",
+    "bank",
+    "bank",
+    {
+      "role": "furniture_shop",
+      "since": "1.4.0"
+    },
+    {
+      "role": "courthouse",
+      "since": "1.4.0"
+    }
+  ]
+}

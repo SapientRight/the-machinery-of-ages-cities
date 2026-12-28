@@ -1,0 +1,17 @@
+{
+  "basements": 0.15,
+  "rank": 0,
+  "radius": 62,
+  "weight": 43,
+  "road_width": 5,
+  "threat": 8,
+  "abandoned": 0.68,
+  "ruin": 0.8,
+  "spawners": 0.05,
+  "loot": 0.35,
+  "empty_containers": 0.35,
+  "max_unevenness": 12,
+  "poorest": 0,
+  "richest": 0.3,
+  "services": []
+}

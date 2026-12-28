@@ -1,0 +1,72 @@
+{
+  "parts": {
+    "base": "tmoa_cities:metro_office_tower/base",
+    "floors": [
+      "tmoa_cities:metro_office_tower/floor_1",
+      "tmoa_cities:metro_office_tower/floor_2",
+      "tmoa_cities:metro_office_tower/floor_3"
+    ],
+    "roof": "tmoa_cities:metro_office_tower/roof",
+    "basement": "tmoa_cities:metro_office_tower/basement"
+  },
+  "category": "office",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 12,
+  "max": 6,
+  "min_development": 0.3,
+  "min_floors": 10,
+  "max_floors": 24,
+  "variants": [
+    {},
+    {
+      "tfmg:cyan_concrete": "tfmg:orange_concrete",
+      "tfmg:cyan_concrete_slab": "tfmg:orange_concrete_slab",
+      "tfmg:cyan_concrete_stairs": "tfmg:orange_concrete_stairs",
+      "tfmg:cyan_concrete_wall": "tfmg:orange_concrete_wall",
+      "minecraft:gray_stained_glass": "minecraft:blue_stained_glass"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:brown_concrete",
+      "tfmg:white_concrete_slab": "tfmg:brown_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:brown_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:brown_concrete_wall",
+      "tfmg:cyan_concrete": "tfmg:white_concrete",
+      "tfmg:cyan_concrete_slab": "tfmg:white_concrete_slab",
+      "tfmg:cyan_concrete_stairs": "tfmg:white_concrete_stairs",
+      "tfmg:cyan_concrete_wall": "tfmg:white_concrete_wall"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:gray_concrete",
+      "tfmg:white_concrete_slab": "tfmg:gray_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:gray_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:gray_concrete_wall",
+      "tfmg:cyan_concrete": "tfmg:red_concrete",
+      "tfmg:cyan_concrete_slab": "tfmg:red_concrete_slab",
+      "tfmg:cyan_concrete_stairs": "tfmg:red_concrete_stairs",
+      "tfmg:cyan_concrete_wall": "tfmg:red_concrete_wall",
+      "tfmg:light_gray_concrete": "tfmg:white_concrete",
+      "tfmg:light_gray_concrete_slab": "tfmg:white_concrete_slab",
+      "tfmg:light_gray_concrete_stairs": "tfmg:white_concrete_stairs",
+      "tfmg:light_gray_concrete_wall": "tfmg:white_concrete_wall"
+    },
+    {
+      "minecraft:gray_stained_glass": "minecraft:cyan_stained_glass"
+    }
+  ],
+  "rubble": [
+    "tfmg:rebar_concrete",
+    "tfmg:concrete",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "parts": {
+    "base": "tmoa_cities:lone_watchtower/base"
+  },
+  "category": "civic",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:spruce_planks",
+    "minecraft:stripped_spruce_log",
+    "minecraft:oak_planks",
+    "minecraft:spruce_log",
+    "tfmg:concrete",
+    "minecraft:spruce_planks",
+    "minecraft:stripped_spruce_log",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "minecraft:spruce_stairs": "minecraft:dark_oak_stairs",
+      "minecraft:spruce_slab": "minecraft:dark_oak_slab",
+      "minecraft:dark_oak_stairs": "minecraft:spruce_stairs",
+      "minecraft:dark_oak_slab": "minecraft:spruce_slab"
+    }
+  ]
+}

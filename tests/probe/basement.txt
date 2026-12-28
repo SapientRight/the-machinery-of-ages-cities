@@ -1,0 +1,102 @@
+# Basements: an own one, one added to a building of the mod, and those of the mod itself.
+ingame
+wait 100
+cmd gamemode creative
+cmd time set noon
+cmd gamerule doDaylightCycle false
+cmd gamerule doMobSpawning false
+cmd spreadplayers 300 300 0 40 false @s
+wait 60
+cmd setblock ~ ~-1 ~ minecraft:stone
+
+# 1. an own building with a basement; three parts: ground floor, roof, basement, from left to right
+cmd cities new cellar_house 14 12 0 5 basement
+expect cellar_house is laid out south of you in 3 part(s)
+wait 20
+cmd gamemode spectator
+cmd tp @s ~ ~14 ~-9 0 32
+wait 30
+hud off
+shot 01_site
+hud on
+cmd tp @s ~ ~-14 ~9 0 10
+cmd gamemode creative
+wait 20
+cmd cities save
+expect Saved cellar_house: 3 part(s)
+wait 20
+cmd fill ~-27 ~ ~7 ~-14 ~ ~18 minecraft:dark_oak_slab
+wait 10
+cmd cities save
+wait 40
+cmd cities problems
+wait 20
+cmd cities try cellar_house
+expect the way it looks in
+wait 60
+cmd cities site remove cellar_house
+expect Cleared away
+cmd cities site remove cellar_house confirm
+expect Cleared away
+wait 20
+
+# 2. the mod's own basements, tried one after another; each picture is taken from inside the ground
+cmd cities edit prop_car_burnt basement
+expect cannot have a basement
+cmd cities try town_school_timber
+expect the way it looks in
+wait 60
+hud off
+shot 02_school
+cmd gamemode spectator
+cmd tp @s ~ ~-3 ~12 0 10
+wait 40
+shot 03_school_below
+cmd tp @s ~ ~3 ~-12 0 10
+cmd gamemode creative
+wait 20
+hud on
+cmd cities try metro_hospital confirm
+expect the way it looks in
+wait 60
+cmd gamemode spectator
+cmd tp @s ~ ~-3 ~16 0 10
+wait 40
+hud off
+shot 04_hospital_below
+cmd tp @s ~ ~3 ~-16 0 10
+cmd gamemode creative
+hud on
+wait 20
+cmd cities site remove metro_hospital
+expect Cleared away
+
+# 3. a real city: walk into a building with a basement
+cmd cities go metro_police
+expect development
+wait 400
+hud off
+shot 05_police
+hud on
+cmd cities stats
+wait 20
+cmd cities problems
+wait 20
+cmd cities
+screen CitiesScreen
+wait 10
+texts
+click screen.tmoa_cities.button.new_building
+screen AskScreen
+wait 5
+texts
+shot 10_form
+close
+config tmoa_cities
+wait 10
+section 2
+wait 10
+texts
+shot 11_settings
+close
+quit

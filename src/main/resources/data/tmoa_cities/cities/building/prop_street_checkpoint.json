@@ -1,0 +1,19 @@
+{
+  "parts": {
+    "base": "tmoa_cities:prop_street_checkpoint/base"
+  },
+  "category": "street",
+  "loot": "police",
+  "tiers": [
+    "prop"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 4
+}

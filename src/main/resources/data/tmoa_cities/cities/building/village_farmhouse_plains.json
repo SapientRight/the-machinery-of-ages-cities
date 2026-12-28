@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_farmhouse_plains/base",
+    "basement": "tmoa_cities:village_farmhouse_plains/basement"
+  },
+  "category": "residential",
+  "weight": 8,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_plains"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "tfmg:white_concrete",
+    "minecraft:birch_planks",
+    "minecraft:stripped_spruce_wood",
+    "minecraft:oak_planks",
+    "minecraft:stone_bricks",
+    "tfmg:white_concrete",
+    "minecraft:birch_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

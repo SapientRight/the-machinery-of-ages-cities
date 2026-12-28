@@ -1,0 +1,33 @@
+{
+  "parts": {
+    "base": "tmoa_cities:prop_street_gantry/base"
+  },
+  "category": "street",
+  "loot": "residential",
+  "tiers": [
+    "prop"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 4,
+  "variants": [
+    {
+      "tfmg:green_concrete": "tfmg:green_concrete",
+      "tfmg:green_concrete_slab": "tfmg:green_concrete_slab",
+      "tfmg:green_concrete_stairs": "tfmg:green_concrete_stairs",
+      "tfmg:green_concrete_wall": "tfmg:green_concrete_wall"
+    },
+    {
+      "tfmg:green_concrete": "tfmg:blue_concrete",
+      "tfmg:green_concrete_slab": "tfmg:blue_concrete_slab",
+      "tfmg:green_concrete_stairs": "tfmg:blue_concrete_stairs",
+      "tfmg:green_concrete_wall": "tfmg:blue_concrete_wall"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_sheriff/base",
+    "basement": "tmoa_cities:town_sheriff/basement"
+  },
+  "category": "police",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_frontier"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 8,
+  "role": "police",
+  "max": 1,
+  "rubble": [
+    "minecraft:spruce_planks",
+    "minecraft:birch_planks",
+    "minecraft:stone_bricks",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:cobblestone",
+    "minecraft:spruce_planks",
+    "minecraft:birch_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "basement_chance": 0.8
+}

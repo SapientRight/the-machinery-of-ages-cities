@@ -1,0 +1,52 @@
+{
+  "parts": {
+    "base": "tmoa_cities:metro_school/base",
+    "floors": [
+      "tmoa_cities:metro_school/floor_1",
+      "tmoa_cities:metro_school/floor_2"
+    ],
+    "roof": "tmoa_cities:metro_school/roof",
+    "basement": "tmoa_cities:metro_school/basement"
+  },
+  "category": "civic",
+  "role": "school",
+  "zones": [
+    "mid",
+    "edge",
+    "core"
+  ],
+  "weight": 8,
+  "max": 4,
+  "min_floors": 1,
+  "max_floors": 2,
+  "variants": [
+    {},
+    {
+      "tfmg:orange_concrete": "tfmg:cyan_concrete",
+      "tfmg:orange_concrete_slab": "tfmg:cyan_concrete_slab",
+      "tfmg:orange_concrete_stairs": "tfmg:cyan_concrete_stairs",
+      "tfmg:orange_concrete_wall": "tfmg:cyan_concrete_wall"
+    },
+    {
+      "tfmg:orange_concrete": "tfmg:red_concrete",
+      "tfmg:orange_concrete_slab": "tfmg:red_concrete_slab",
+      "tfmg:orange_concrete_stairs": "tfmg:red_concrete_stairs",
+      "tfmg:orange_concrete_wall": "tfmg:red_concrete_wall",
+      "minecraft:bricks": "i_architecture:sandy_bricks"
+    }
+  ],
+  "rubble": [
+    "tfmg:concrete",
+    "minecraft:bricks",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ],
+  "min_development": 0,
+  "basement_chance": 0.6
+}

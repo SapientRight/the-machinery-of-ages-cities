@@ -1,0 +1,32 @@
+{
+  "parts": {
+    "base": "tmoa_cities:lone_prepper/base",
+    "basement": [
+      "tmoa_cities:lone_prepper/basement",
+      "tmoa_cities:lone_prepper/basement_2"
+    ]
+  },
+  "category": "residential",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:spruce_planks",
+    "i_architecture:ash_bricks",
+    "minecraft:stripped_spruce_log",
+    "tfmg:concrete",
+    "minecraft:bricks",
+    "minecraft:spruce_planks",
+    "i_architecture:ash_bricks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "basement_chance": 1
+}

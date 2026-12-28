@@ -1,0 +1,39 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_pharmacy/base",
+    "floors": [
+      "tmoa_cities:small_pharmacy/floor_1",
+      "tmoa_cities:small_pharmacy/floor_2"
+    ],
+    "roof": "tmoa_cities:small_pharmacy/roof",
+    "basement": "tmoa_cities:small_pharmacy/basement"
+  },
+  "category": "medical",
+  "role": "pharmacy",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 6,
+  "max": 2,
+  "min_floors": 1,
+  "max_floors": 3,
+  "rubble": [
+    "minecraft:cobblestone",
+    "tfmg:white_concrete",
+    "minecraft:birch_planks",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "small",
+    "medium"
+  ],
+  "styles": [
+    "small_aegean",
+    "small_nordic",
+    "small_rosewood",
+    "medium_eixample",
+    "medium_harbour",
+    "medium_motor"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "parts": {
+    "base": "tmoa_cities:metro_garage/base",
+    "floors": [
+      "tmoa_cities:metro_garage/floor_1",
+      "tmoa_cities:metro_garage/floor_2"
+    ],
+    "roof": "tmoa_cities:metro_garage/roof",
+    "basement": [
+      "tmoa_cities:metro_garage/basement",
+      "tmoa_cities:metro_garage/basement_2",
+      "tmoa_cities:metro_garage/basement_3"
+    ]
+  },
+  "category": "industrial",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 6,
+  "max": 5,
+  "min_floors": 1,
+  "max_floors": 5,
+  "min_development": 0,
+  "variants": [
+    {},
+    {
+      "tfmg:concrete": "tfmg:light_gray_concrete",
+      "tfmg:concrete_slab": "tfmg:light_gray_concrete_slab"
+    }
+  ],
+  "rubble": [
+    "tfmg:rebar_concrete",
+    "tfmg:concrete",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ]
+}

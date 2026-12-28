@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_cottage_cold/base",
+    "basement": "tmoa_cities:village_cottage_cold/basement"
+  },
+  "category": "residential",
+  "weight": 12,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_cold"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:spruce_planks",
+    "minecraft:cobblestone",
+    "minecraft:stripped_spruce_log",
+    "minecraft:bricks",
+    "minecraft:birch_planks",
+    "minecraft:spruce_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

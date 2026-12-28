@@ -1,0 +1,34 @@
+{
+  "parts": {
+    "base": "tmoa_cities:beach_huts/base"
+  },
+  "category": "retail",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:oak_planks",
+    "minecraft:white_concrete",
+    "minecraft:birch_planks",
+    "minecraft:stripped_oak_log",
+    "minecraft:red_wool",
+    "minecraft:oak_planks",
+    "minecraft:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {},
+    {
+      "minecraft:spruce_stairs": "minecraft:birch_stairs",
+      "minecraft:spruce_slab": "minecraft:birch_slab"
+    }
+  ]
+}

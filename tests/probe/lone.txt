@@ -1,0 +1,149 @@
+# Lone places: the ones of the mod, an own building by command and by the screen.
+ingame
+wait 100
+cmd gamemode spectator
+cmd time set noon
+cmd gamerule doDaylightCycle false
+cmd gamerule doMobSpawning false
+
+# 1. every kind of the mod, each at its real place
+cmd cities tp lone_cabin
+expect Lone place
+wait 200
+hud off
+shot 01_cabin
+hud on
+cmd cities tp lone_farm
+expect Lone place
+wait 200
+shot 02_farm
+cmd cities tp lone_trailer
+expect Lone place
+wait 200
+shot 03_trailer
+cmd cities tp lone_watchtower
+expect Lone place
+wait 200
+shot 04_watchtower
+cmd cities tp lone_shed
+expect Lone place
+wait 200
+shot 05_shed
+cmd cities tp lone_prepper
+expect Lone place
+wait 200
+shot 06_prepper
+cmd cities here
+expect lone_prepper
+# beside a road: look at both driveways and walk through the house
+cmd cities tp highway_service_area
+expect Lone place
+wait 200
+shot 06_service_area
+# Only on natural sandy beaches: the sand reaches the water, the front looks at it, no pier over land and no cliff behind, the land
+# behind the beach keeps its grass. The nearest beach biome must be a few blocks away.
+cmd cities tp beach_bar
+expect Lone place
+wait 200
+cmd locate biome #tmoa_cities:beach
+expect minecraft:beach
+shot 06_beach_bar
+cmd cities tp beach_lifeguard
+expect Lone place
+wait 200
+shot 06_beach_lifeguard
+cmd cities tp beach_huts
+expect Lone place
+wait 200
+shot 06_beach_huts
+
+# large places: walk the road to the gate, look at walls, belts and every storey
+cmd cities tp laboratory
+expect Lone place
+wait 400
+shot 06_laboratory
+cmd cities tp prison
+expect Lone place
+wait 400
+shot 06_prison
+cmd cities tp private_hospital
+expect Lone place
+wait 400
+shot 06_private_hospital
+cmd cities tp university
+expect Lone place
+wait 400
+shot 06_university
+# the airport: the drive, the halls, the ladder of the tower, a hangar, both airliners from inside, the runway
+cmd cities tp airport
+expect Lone place
+wait 600
+shot 06_airport
+cmd cities tp airliner_wreck
+wait 400
+shot 06_airport_wreck
+cmd cities tp airport_hangar
+wait 400
+shot 06_airport_hangar
+cmd cities tp lone_laboratory
+wait 200
+shot 06_laboratory_door
+
+# 2. an own building alone
+cmd gamemode creative
+cmd cities new my_hut 9 9 0
+expect my_hut is laid out
+cmd cities save
+expect Saved my_hut
+cmd cities site remove my_hut
+expect Cleared away
+cmd cities building my_hut
+expect no place yet
+cmd cities alone my_hut common forest
+expect now stands alone in the wild
+cmd cities building my_hut
+expect stands alone in the wild
+cmd cities tp my_hut
+expect my_hut
+wait 200
+shot 07_own
+
+# 3. what is refused, and the way back
+cmd cities alone my_hut common road
+expect now stands alone in the wild
+cmd cities tp my_hut
+expect my_hut
+wait 200
+shot 07_own_at_the_road
+cmd cities alone my_hut common shore
+expect now stands alone in the wild
+cmd cities tp my_hut
+expect my_hut
+wait 200
+shot 07_own_at_the_sea
+cmd cities alone my_hut often
+expect is no rarity
+cmd cities alone my_hut rare moon
+expect is no kind of country
+cmd cities alone my_hut never
+expect no longer stands alone
+cmd cities alone lone_cabin never
+expect no longer stands alone
+cmd cities restore lone_cabin
+expect is back to what it was
+cmd cities problems
+expect are in order
+
+# 4. by the screen
+cmd cities
+screen CitiesScreen
+wait 10
+select 1 my_hut
+wait 5
+click screen.tmoa_cities.button.alone
+screen AskScreen
+wait 5
+texts
+shot 08_screen
+close
+quit

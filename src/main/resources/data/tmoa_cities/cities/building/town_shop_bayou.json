@@ -1,0 +1,28 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_shop_bayou/base"
+  },
+  "category": "retail",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_bayou"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 16,
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:jungle_planks",
+    "minecraft:dark_oak_planks",
+    "minecraft:stripped_dark_oak_log",
+    "i_architecture:ceramic_floortiles",
+    "minecraft:birch_planks",
+    "minecraft:jungle_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

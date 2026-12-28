@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_blacksmith/base",
+    "basement": "tmoa_cities:town_blacksmith/basement"
+  },
+  "category": "industrial",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_frontier"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 8,
+  "max": 2,
+  "rubble": [
+    "minecraft:spruce_planks",
+    "minecraft:stone_bricks",
+    "minecraft:dark_oak_planks",
+    "minecraft:bricks",
+    "minecraft:stripped_spruce_log",
+    "minecraft:spruce_planks",
+    "minecraft:stone_bricks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

@@ -1,0 +1,101 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="tmoa_cities"
+version="1.4.0"
+displayName="The Machinery of Ages: Cities"
+description='''
+Ruined villages, towns and cities joined by roads. Type /cities in the game to put your own buildings and cities into them.
+'''
+
+[[mixins]]
+config="tmoa_cities.furniture.mixins.json"
+
+[[mixins]]
+config="tmoa_cities.mixins.json"
+
+[[dependencies.tmoa_cities]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.248,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tmoa_cities]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tmoa_cities]]
+    modId="create"
+    type="required"
+    versionRange="[6.0.6,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tmoa_cities]]
+    modId="tfmg"
+    type="required"
+    versionRange="[1.3,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tmoa_cities]]
+    modId="i_architecture"
+    type="required"
+    versionRange="[0.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tmoa_cities]]
+    modId="create_new_furnitures"
+    type="required"
+    versionRange="[2.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tmoa_cities]]
+    modId="factory_blocks"
+    type="required"
+    versionRange="[1.4,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tmoa_cities]]
+    modId="refurbished_furniture"
+    type="required"
+    versionRange="[1.0.20,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tmoa_cities]]
+    modId="triage"
+    type="optional"
+    versionRange="[2.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tmoa_cities]]
+    modId="farmersdelight"
+    type="optional"
+    versionRange="[1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tmoa_cities]]
+    modId="gtceu"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tmoa_cities]]
+    modId="sophisticatedbackpacks"
+    type="optional"
+    versionRange="[3.0,)"
+    ordering="NONE"
+    side="BOTH"

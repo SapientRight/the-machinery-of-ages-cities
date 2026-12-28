@@ -1,0 +1,46 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_aegean_cafe/base",
+    "floors": [
+      "tmoa_cities:small_aegean_cafe/floor_1",
+      "tmoa_cities:small_aegean_cafe/floor_2"
+    ],
+    "roof": "tmoa_cities:small_aegean_cafe/roof",
+    "basement": "tmoa_cities:small_aegean_cafe/basement"
+  },
+  "category": "retail",
+  "loot": "cafe",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 8,
+  "max": 3,
+  "min_floors": 1,
+  "max_floors": 2,
+  "tiers": [
+    "small"
+  ],
+  "styles": [
+    "small_aegean"
+  ],
+  "variants": [
+    {
+      "minecraft:white_concrete": "minecraft:white_concrete"
+    },
+    {
+      "tfmg:blue_concrete_slab": "tfmg:red_concrete_slab"
+    },
+    {
+      "minecraft:white_concrete": "minecraft:white_terracotta",
+      "tfmg:blue_concrete_slab": "tfmg:green_concrete_slab"
+    }
+  ],
+  "rubble": [
+    "minecraft:cobblestone",
+    "minecraft:white_concrete",
+    "minecraft:spruce_planks",
+    "minecraft:gravel"
+  ]
+}

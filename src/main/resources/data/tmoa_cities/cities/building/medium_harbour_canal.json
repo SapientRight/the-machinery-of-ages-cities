@@ -1,0 +1,54 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_harbour_canal/base",
+    "floors": [
+      "tmoa_cities:medium_harbour_canal/floor_1",
+      "tmoa_cities:medium_harbour_canal/floor_2",
+      "tmoa_cities:medium_harbour_canal/floor_3"
+    ],
+    "roof": "tmoa_cities:medium_harbour_canal/roof",
+    "basement": "tmoa_cities:medium_harbour_canal/basement"
+  },
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 8,
+  "min_floors": 2,
+  "max_floors": 5,
+  "rubble": [
+    "i_architecture:soot_bricks",
+    "tfmg:white_concrete",
+    "minecraft:cobblestone",
+    "i_architecture:iron_sheetmetal"
+  ],
+  "variants": [
+    {
+      "i_architecture:soot_bricks": "i_architecture:soot_bricks"
+    },
+    {
+      "i_architecture:soot_bricks": "i_architecture:dark_bricks",
+      "tfmg:yellow_concrete": "tfmg:white_concrete"
+    },
+    {
+      "i_architecture:soot_bricks": "tfmg:white_concrete",
+      "tfmg:yellow_concrete": "tfmg:red_concrete"
+    },
+    {
+      "i_architecture:soot_bricks": "minecraft:spruce_planks",
+      "tfmg:yellow_concrete": "tfmg:cyan_concrete"
+    },
+    {
+      "i_architecture:soot_bricks": "tfmg:light_blue_concrete",
+      "tfmg:yellow_concrete": "tfmg:orange_concrete"
+    }
+  ],
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_harbour"
+  ]
+}

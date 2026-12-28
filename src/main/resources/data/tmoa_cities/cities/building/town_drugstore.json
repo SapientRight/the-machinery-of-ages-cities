@@ -1,0 +1,31 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_drugstore/base",
+    "basement": "tmoa_cities:town_drugstore/basement"
+  },
+  "category": "medical",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_frontier"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 8,
+  "role": "pharmacy",
+  "max": 1,
+  "rubble": [
+    "minecraft:spruce_planks",
+    "create:small_calcite_bricks",
+    "minecraft:white_terracotta",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:dark_oak_planks",
+    "minecraft:spruce_planks",
+    "create:small_calcite_bricks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

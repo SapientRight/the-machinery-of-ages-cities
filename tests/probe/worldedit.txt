@@ -1,0 +1,80 @@
+# Buildings from WorldEdit files. WorldEdit itself is not installed; //set and //undo are played with /fill.
+ingame
+wait 100
+cmd gamemode creative
+cmd time set noon
+cmd gamerule doDaylightCycle false
+cmd gamerule doMobSpawning false
+cmd spreadplayers 300 300 0 40 false @s
+wait 60
+cmd setblock ~ ~-1 ~ minecraft:stone
+
+cmd cities import
+expect house2.schem
+expect worldedit/towns/house3.schem
+cmd cities import house2.schem as from_we ground 6
+expect missingmod:lamp
+cmd cities import house2.schem as from_we ground 6 without_missing
+expect from_we is laid out south of you in 4 part(s)
+expect ground floor 6-10
+expect 3 middle floors
+expect 1 blocks were left out
+wait 20
+cmd gamemode spectator
+cmd tp @s ~ ~14 ~-9 0 32
+wait 30
+hud off
+shot 01_cut
+hud on
+cmd tp @s ~ ~-14 ~9 0 10
+cmd gamemode creative
+wait 20
+
+# another front and one piece replace the untouched site
+cmd cities import house2.schem as from_we front north cut whole without_missing
+expect in 1 part(s)
+cmd cities import worldedit/towns/house3.schem as from_we ground 6 without_missing
+expect in 4 part(s)
+
+# a change made and undone from outside, then one that stays
+cmd fill ~14 ~1 ~8 ~16 ~1 ~10 minecraft:gold_block
+cmd fill ~14 ~1 ~8 ~16 ~1 ~10 minecraft:air
+cmd fill ~18 ~1 ~8 ~19 ~1 ~10 minecraft:hay_block
+wait 5
+cmd cities import house2.schem as from_we without_missing
+expect has a building site already
+cmd cities save from_we
+expect Saved from_we: 4 part(s)
+wait 40
+cmd cities problems
+wait 20
+cmd cities building from_we
+expect with a basement
+cmd cities try from_we
+expect the way it looks in
+wait 60
+hud off
+shot 02_try
+hud on
+cmd cities site remove from_we
+expect Cleared away
+cmd cities site remove from_we
+expect Cleared away
+wait 10
+cmd cities import nowhere
+expect There is no file nowhere
+cmd cities import ../../options.txt
+expect There is no file ../../options.txt
+cmd cities
+screen CitiesScreen
+wait 5
+click screen.tmoa_cities.button.import
+screen PickScreen
+select 0 house2.schem
+click gui.ok
+screen AskScreen
+wait 5
+texts
+shot 03_form
+close
+quit

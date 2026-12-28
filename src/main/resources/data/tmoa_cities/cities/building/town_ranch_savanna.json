@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_ranch_savanna/base",
+    "basement": "tmoa_cities:town_ranch_savanna/basement"
+  },
+  "category": "residential",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_savanna"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 16,
+  "rubble": [
+    "minecraft:white_terracotta",
+    "minecraft:packed_mud",
+    "minecraft:mud_bricks",
+    "i_architecture:slightly_rusted_iron_sheetmetal",
+    "minecraft:stripped_acacia_log",
+    "minecraft:white_terracotta",
+    "minecraft:packed_mud",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

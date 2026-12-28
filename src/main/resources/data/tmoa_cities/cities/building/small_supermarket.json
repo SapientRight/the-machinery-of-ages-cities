@@ -1,0 +1,44 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_supermarket/base",
+    "basement": "tmoa_cities:small_supermarket/basement"
+  },
+  "category": "retail",
+  "role": "supermarket",
+  "zones": [
+    "mid",
+    "core",
+    "edge"
+  ],
+  "weight": 5,
+  "max": 1,
+  "rubble": [
+    "tfmg:light_gray_concrete",
+    "tfmg:gray_concrete",
+    "minecraft:cobblestone",
+    "i_architecture:iron_sheetmetal"
+  ],
+  "variants": [
+    {
+      "tfmg:orange_concrete": "tfmg:orange_concrete"
+    },
+    {
+      "tfmg:orange_concrete": "tfmg:red_concrete"
+    },
+    {
+      "tfmg:orange_concrete": "tfmg:blue_concrete"
+    }
+  ],
+  "tiers": [
+    "small",
+    "medium"
+  ],
+  "styles": [
+    "small_aegean",
+    "small_nordic",
+    "small_rosewood",
+    "medium_eixample",
+    "medium_harbour",
+    "medium_motor"
+  ]
+}

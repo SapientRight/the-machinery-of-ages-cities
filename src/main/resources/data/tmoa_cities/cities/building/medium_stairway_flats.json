@@ -1,0 +1,49 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_stairway_flats/base",
+    "floors": [
+      "tmoa_cities:medium_stairway_flats/floor_1",
+      "tmoa_cities:medium_stairway_flats/floor_2",
+      "tmoa_cities:medium_stairway_flats/floor_3"
+    ],
+    "roof": "tmoa_cities:medium_stairway_flats/roof"
+  },
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "min_floors": 2,
+  "max_floors": 4,
+  "since": "1.4.0",
+  "rubble": [
+    "i_architecture:sandy_bricks",
+    "tfmg:gray_concrete",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "medium",
+    "large"
+  ],
+  "styles": [
+    "*"
+  ],
+  "weight": 9,
+  "max": 4,
+  "variants": [
+    {
+      "i_architecture:sandy_bricks": "i_architecture:sandy_bricks"
+    },
+    {
+      "i_architecture:sandy_bricks": "minecraft:bricks"
+    },
+    {
+      "i_architecture:sandy_bricks": "i_architecture:ash_bricks"
+    },
+    {
+      "i_architecture:sandy_bricks": "minecraft:white_terracotta"
+    }
+  ]
+}

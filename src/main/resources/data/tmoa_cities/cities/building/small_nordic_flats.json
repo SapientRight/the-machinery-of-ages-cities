@@ -1,0 +1,64 @@
+{
+  "parts": {
+    "base": "tmoa_cities:small_nordic_flats/base",
+    "ground_floors": [
+      "tmoa_cities:small_nordic_flats/ground_2",
+      "tmoa_cities:small_nordic_flats/ground_3",
+      "tmoa_cities:small_nordic_flats/ground_4",
+      "tmoa_cities:small_nordic_flats/ground_5"
+    ],
+    "floors": [
+      "tmoa_cities:small_nordic_flats/floor_1",
+      "tmoa_cities:small_nordic_flats/floor_2",
+      "tmoa_cities:small_nordic_flats/floor_3"
+    ],
+    "roof": "tmoa_cities:small_nordic_flats/roof",
+    "basement": "tmoa_cities:small_nordic_flats/basement"
+  },
+  "ground_floors_since": "1.4.0",
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 12,
+  "min_floors": 2,
+  "max_floors": 4,
+  "variants": [
+    {
+      "tfmg:red_concrete": "tfmg:red_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:light_blue_concrete",
+      "minecraft:red_terracotta": "tfmg:cyan_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:yellow_concrete",
+      "minecraft:red_terracotta": "minecraft:yellow_terracotta"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:green_concrete",
+      "minecraft:red_terracotta": "minecraft:green_terracotta"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:light_gray_concrete",
+      "minecraft:red_terracotta": "tfmg:gray_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:blue_concrete",
+      "minecraft:red_terracotta": "minecraft:blue_terracotta"
+    }
+  ],
+  "rubble": [
+    "minecraft:cobblestone",
+    "tfmg:red_concrete",
+    "i_architecture:roof_shingles",
+    "minecraft:spruce_planks"
+  ],
+  "tiers": [
+    "small"
+  ],
+  "styles": [
+    "small_nordic"
+  ]
+}

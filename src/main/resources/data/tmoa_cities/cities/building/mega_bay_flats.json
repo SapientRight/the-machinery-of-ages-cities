@@ -1,0 +1,102 @@
+{
+  "parts": {
+    "base": "tmoa_cities:mega_bay_flats/base",
+    "ground_floors": [
+      "tmoa_cities:mega_bay_flats/ground_2",
+      "tmoa_cities:mega_bay_flats/ground_3",
+      "tmoa_cities:mega_bay_flats/ground_4",
+      "tmoa_cities:mega_bay_flats/ground_5"
+    ],
+    "floors": [
+      "tmoa_cities:mega_bay_flats/floor_1",
+      "tmoa_cities:mega_bay_flats/floor_2",
+      "tmoa_cities:mega_bay_flats/floor_3"
+    ],
+    "roof": "tmoa_cities:mega_bay_flats/roof",
+    "basement": "tmoa_cities:mega_bay_flats/basement"
+  },
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 22,
+  "min_floors": 5,
+  "max_floors": 10,
+  "variants": [
+    {
+      "tfmg:yellow_concrete": "tfmg:yellow_concrete",
+      "tfmg:yellow_concrete_slab": "tfmg:yellow_concrete_slab",
+      "tfmg:yellow_concrete_stairs": "tfmg:yellow_concrete_stairs",
+      "tfmg:yellow_concrete_wall": "tfmg:yellow_concrete_wall",
+      "tfmg:red_concrete": "tfmg:red_concrete",
+      "tfmg:red_concrete_slab": "tfmg:red_concrete_slab",
+      "tfmg:red_concrete_stairs": "tfmg:red_concrete_stairs",
+      "tfmg:red_concrete_wall": "tfmg:red_concrete_wall"
+    },
+    {
+      "tfmg:yellow_concrete": "tfmg:light_blue_concrete",
+      "tfmg:yellow_concrete_slab": "tfmg:light_blue_concrete_slab",
+      "tfmg:yellow_concrete_stairs": "tfmg:light_blue_concrete_stairs",
+      "tfmg:yellow_concrete_wall": "tfmg:light_blue_concrete_wall",
+      "tfmg:red_concrete": "tfmg:blue_concrete",
+      "tfmg:red_concrete_slab": "tfmg:blue_concrete_slab",
+      "tfmg:red_concrete_stairs": "tfmg:blue_concrete_stairs",
+      "tfmg:red_concrete_wall": "tfmg:blue_concrete_wall"
+    },
+    {
+      "tfmg:yellow_concrete": "tfmg:pink_concrete",
+      "tfmg:yellow_concrete_slab": "tfmg:pink_concrete_slab",
+      "tfmg:yellow_concrete_stairs": "tfmg:pink_concrete_stairs",
+      "tfmg:yellow_concrete_wall": "tfmg:pink_concrete_wall",
+      "tfmg:red_concrete": "tfmg:green_concrete",
+      "tfmg:red_concrete_slab": "tfmg:green_concrete_slab",
+      "tfmg:red_concrete_stairs": "tfmg:green_concrete_stairs",
+      "tfmg:red_concrete_wall": "tfmg:green_concrete_wall"
+    },
+    {
+      "tfmg:yellow_concrete": "tfmg:white_concrete",
+      "tfmg:yellow_concrete_slab": "tfmg:white_concrete_slab",
+      "tfmg:yellow_concrete_stairs": "tfmg:white_concrete_stairs",
+      "tfmg:yellow_concrete_wall": "tfmg:white_concrete_wall",
+      "tfmg:red_concrete": "tfmg:red_concrete",
+      "tfmg:red_concrete_slab": "tfmg:red_concrete_slab",
+      "tfmg:red_concrete_stairs": "tfmg:red_concrete_stairs",
+      "tfmg:red_concrete_wall": "tfmg:red_concrete_wall"
+    },
+    {
+      "tfmg:yellow_concrete": "tfmg:orange_concrete",
+      "tfmg:yellow_concrete_slab": "tfmg:orange_concrete_slab",
+      "tfmg:yellow_concrete_stairs": "tfmg:orange_concrete_stairs",
+      "tfmg:yellow_concrete_wall": "tfmg:orange_concrete_wall",
+      "tfmg:red_concrete": "tfmg:cyan_concrete",
+      "tfmg:red_concrete_slab": "tfmg:cyan_concrete_slab",
+      "tfmg:red_concrete_stairs": "tfmg:cyan_concrete_stairs",
+      "tfmg:red_concrete_wall": "tfmg:cyan_concrete_wall"
+    },
+    {
+      "tfmg:yellow_concrete": "tfmg:lime_concrete",
+      "tfmg:yellow_concrete_slab": "tfmg:lime_concrete_slab",
+      "tfmg:yellow_concrete_stairs": "tfmg:lime_concrete_stairs",
+      "tfmg:yellow_concrete_wall": "tfmg:lime_concrete_wall",
+      "tfmg:red_concrete": "tfmg:brown_concrete",
+      "tfmg:red_concrete_slab": "tfmg:brown_concrete_slab",
+      "tfmg:red_concrete_stairs": "tfmg:brown_concrete_stairs",
+      "tfmg:red_concrete_wall": "tfmg:brown_concrete_wall"
+    }
+  ],
+  "rubble": [
+    "minecraft:bricks",
+    "tfmg:concrete",
+    "minecraft:gravel",
+    "minecraft:cobblestone"
+  ],
+  "ground_floors_since": "1.4.0",
+  "tiers": [
+    "mega"
+  ],
+  "styles": [
+    "mega_strait"
+  ],
+  "min_development": 0,
+  "category": "residential"
+}

@@ -1,0 +1,32 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_harbour_containers/base",
+    "floors": [
+      "tmoa_cities:medium_harbour_containers/floor_1",
+      "tmoa_cities:medium_harbour_containers/floor_2"
+    ],
+    "roof": "tmoa_cities:medium_harbour_containers/roof"
+  },
+  "category": "residential",
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 8,
+  "max": 5,
+  "min_floors": 1,
+  "max_floors": 3,
+  "ruin": 0.8,
+  "rubble": [
+    "tfmg:red_concrete",
+    "tfmg:blue_concrete",
+    "i_architecture:metal_plate_block",
+    "i_architecture:rusted_iron_sheetmetal"
+  ],
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_harbour"
+  ]
+}

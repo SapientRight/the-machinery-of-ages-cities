@@ -1,0 +1,54 @@
+{
+  "parts": {
+    "base": "tmoa_cities:large_lakeshore_flats/base",
+    "floors": [
+      "tmoa_cities:large_lakeshore_flats/floor_1",
+      "tmoa_cities:large_lakeshore_flats/floor_2"
+    ],
+    "roof": "tmoa_cities:large_lakeshore_flats/roof",
+    "basement": "tmoa_cities:large_lakeshore_flats/basement"
+  },
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 12,
+  "min_development": 0,
+  "min_floors": 2,
+  "max_floors": 7,
+  "variants": [
+    {},
+    {
+      "create:cut_limestone": "minecraft:bricks",
+      "create:cut_limestone_slab": "minecraft:brick_slab",
+      "minecraft:bricks": "i_architecture:ash_bricks"
+    },
+    {
+      "tfmg:blue_concrete": "tfmg:green_concrete",
+      "tfmg:blue_concrete_slab": "tfmg:green_concrete_slab",
+      "tfmg:blue_concrete_stairs": "tfmg:green_concrete_stairs",
+      "tfmg:blue_concrete_wall": "tfmg:green_concrete_wall"
+    },
+    {
+      "create:cut_limestone": "tfmg:gray_concrete",
+      "create:cut_limestone_slab": "tfmg:gray_concrete_slab",
+      "tfmg:blue_concrete": "tfmg:orange_concrete",
+      "tfmg:blue_concrete_slab": "tfmg:orange_concrete_slab",
+      "tfmg:blue_concrete_stairs": "tfmg:orange_concrete_stairs",
+      "tfmg:blue_concrete_wall": "tfmg:orange_concrete_wall"
+    }
+  ],
+  "rubble": [
+    "minecraft:bricks",
+    "create:cut_limestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "large"
+  ],
+  "styles": [
+    "large_lakeshore"
+  ]
+}

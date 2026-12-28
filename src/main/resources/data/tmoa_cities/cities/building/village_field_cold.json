@@ -1,0 +1,27 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_field_cold/base"
+  },
+  "category": "industrial",
+  "weight": 9,
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_cold"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:spruce_planks",
+    "minecraft:stripped_spruce_log",
+    "minecraft:cobblestone",
+    "minecraft:spruce_planks",
+    "minecraft:stripped_spruce_log",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

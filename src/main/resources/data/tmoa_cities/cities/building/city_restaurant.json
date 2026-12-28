@@ -1,0 +1,58 @@
+{
+  "parts": {
+    "base": "tmoa_cities:city_restaurant/base",
+    "basement": "tmoa_cities:city_restaurant/basement"
+  },
+  "category": "retail",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 1,
+  "max": 6,
+  "role": "restaurant",
+  "loot": "cafe",
+  "tiers": [
+    "small",
+    "medium",
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ],
+  "rubble": [
+    "minecraft:gray_concrete",
+    "minecraft:light_gray_concrete",
+    "minecraft:white_terracotta",
+    "minecraft:red_concrete",
+    "minecraft:bricks",
+    "minecraft:gray_concrete",
+    "minecraft:light_gray_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "variants": [
+    {
+      "tfmg:red_concrete": "tfmg:red_concrete",
+      "tfmg:red_concrete_slab": "tfmg:red_concrete_slab",
+      "minecraft:red_concrete": "minecraft:red_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:green_concrete",
+      "tfmg:red_concrete_slab": "tfmg:green_concrete_slab",
+      "minecraft:red_concrete": "minecraft:green_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:blue_concrete",
+      "tfmg:red_concrete_slab": "tfmg:blue_concrete_slab",
+      "minecraft:red_concrete": "minecraft:blue_concrete"
+    },
+    {
+      "tfmg:red_concrete": "tfmg:yellow_concrete",
+      "tfmg:red_concrete_slab": "tfmg:yellow_concrete_slab",
+      "minecraft:red_concrete": "minecraft:yellow_concrete"
+    }
+  ]
+}

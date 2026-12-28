@@ -1,0 +1,29 @@
+{
+  "size": [
+    40,
+    36
+  ],
+  "pieces": [
+    {
+      "building": "lone_farmhouse",
+      "x": 0,
+      "z": 0
+    },
+    {
+      "building": "village_barn_plains",
+      "x": 24,
+      "z": 2
+    },
+    {
+      "building": "lone_field",
+      "x": 2,
+      "z": 20
+    }
+  ],
+  "weight": 5,
+  "climates": [
+    "open",
+    "temperate",
+    "savanna"
+  ]
+}

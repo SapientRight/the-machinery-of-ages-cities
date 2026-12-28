@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_shop_timber/base",
+    "basement": "tmoa_cities:town_shop_timber/basement"
+  },
+  "category": "retail",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_timber"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 16,
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:spruce_planks",
+    "minecraft:stripped_spruce_wood",
+    "minecraft:spruce_log",
+    "minecraft:cobblestone",
+    "minecraft:birch_planks",
+    "minecraft:spruce_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

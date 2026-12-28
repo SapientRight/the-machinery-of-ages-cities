@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_sawmill_timber/base"
+  },
+  "category": "industrial",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_timber"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "weight": 10,
+  "max": 1,
+  "rubble": [
+    "minecraft:spruce_planks",
+    "minecraft:spruce_log",
+    "minecraft:cobblestone",
+    "i_architecture:rusted_iron_sheetmetal",
+    "minecraft:stripped_spruce_log",
+    "minecraft:spruce_planks",
+    "minecraft:spruce_log",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

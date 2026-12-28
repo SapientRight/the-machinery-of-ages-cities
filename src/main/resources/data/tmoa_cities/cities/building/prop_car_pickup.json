@@ -1,0 +1,57 @@
+{
+  "parts": {
+    "base": "tmoa_cities:prop_car_pickup/base"
+  },
+  "category": "car",
+  "loot": "residential",
+  "tiers": [
+    "prop"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 10,
+  "variants": [
+    {
+      "tfmg:blue_concrete": "tfmg:blue_concrete",
+      "tfmg:blue_concrete_slab": "tfmg:blue_concrete_slab",
+      "tfmg:blue_concrete_stairs": "tfmg:blue_concrete_stairs",
+      "tfmg:blue_concrete_wall": "tfmg:blue_concrete_wall"
+    },
+    {
+      "tfmg:blue_concrete": "tfmg:red_concrete",
+      "tfmg:blue_concrete_slab": "tfmg:red_concrete_slab",
+      "tfmg:blue_concrete_stairs": "tfmg:red_concrete_stairs",
+      "tfmg:blue_concrete_wall": "tfmg:red_concrete_wall"
+    },
+    {
+      "tfmg:blue_concrete": "tfmg:gray_concrete",
+      "tfmg:blue_concrete_slab": "tfmg:gray_concrete_slab",
+      "tfmg:blue_concrete_stairs": "tfmg:gray_concrete_stairs",
+      "tfmg:blue_concrete_wall": "tfmg:gray_concrete_wall"
+    },
+    {
+      "tfmg:blue_concrete": "tfmg:white_concrete",
+      "tfmg:blue_concrete_slab": "tfmg:white_concrete_slab",
+      "tfmg:blue_concrete_stairs": "tfmg:white_concrete_stairs",
+      "tfmg:blue_concrete_wall": "tfmg:white_concrete_wall"
+    },
+    {
+      "tfmg:blue_concrete": "tfmg:brown_concrete",
+      "tfmg:blue_concrete_slab": "tfmg:brown_concrete_slab",
+      "tfmg:blue_concrete_stairs": "tfmg:brown_concrete_stairs",
+      "tfmg:blue_concrete_wall": "tfmg:brown_concrete_wall"
+    },
+    {
+      "tfmg:blue_concrete": "tfmg:green_concrete",
+      "tfmg:blue_concrete_slab": "tfmg:green_concrete_slab",
+      "tfmg:blue_concrete_stairs": "tfmg:green_concrete_stairs",
+      "tfmg:blue_concrete_wall": "tfmg:green_concrete_wall"
+    }
+  ]
+}

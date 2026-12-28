@@ -1,0 +1,22 @@
+{
+  "parts": {
+    "base": "tmoa_cities:my_house/base",
+    "floors": [
+      "tmoa_cities:my_house/floor_1"
+    ],
+    "roof": "tmoa_cities:my_house/roof"
+  },
+  "category": "residential",
+  "tiers": [
+    "*"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "min_floors": 1,
+  "max_floors": 1
+}

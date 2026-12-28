@@ -1,0 +1,31 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_pharmacy_savanna/base",
+    "basement": "tmoa_cities:town_pharmacy_savanna/basement"
+  },
+  "category": "medical",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_savanna"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 8,
+  "role": "pharmacy",
+  "max": 1,
+  "rubble": [
+    "minecraft:white_terracotta",
+    "minecraft:packed_mud",
+    "minecraft:stripped_acacia_log",
+    "minecraft:mud_bricks",
+    "i_architecture:slightly_rusted_iron_sheetmetal",
+    "minecraft:white_terracotta",
+    "minecraft:packed_mud",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

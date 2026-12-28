@@ -1,0 +1,46 @@
+{
+  "parts": {
+    "base": "tmoa_cities:large_lakeshore_round/base",
+    "floors": [
+      "tmoa_cities:large_lakeshore_round/floor_1",
+      "tmoa_cities:large_lakeshore_round/floor_2",
+      "tmoa_cities:large_lakeshore_round/floor_3"
+    ],
+    "roof": "tmoa_cities:large_lakeshore_round/roof",
+    "basement": "tmoa_cities:large_lakeshore_round/basement"
+  },
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 10,
+  "max": 4,
+  "min_development": 0.35,
+  "min_floors": 12,
+  "max_floors": 28,
+  "variants": [
+    {},
+    {
+      "tfmg:white_concrete": "tfmg:light_gray_concrete",
+      "tfmg:white_concrete_slab": "tfmg:light_gray_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:light_gray_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:light_gray_concrete_wall"
+    },
+    {
+      "minecraft:light_gray_stained_glass": "minecraft:light_blue_stained_glass"
+    }
+  ],
+  "rubble": [
+    "tfmg:rebar_concrete",
+    "tfmg:concrete",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "large"
+  ],
+  "styles": [
+    "large_lakeshore"
+  ]
+}

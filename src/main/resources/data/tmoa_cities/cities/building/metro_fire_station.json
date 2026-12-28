@@ -1,0 +1,44 @@
+{
+  "parts": {
+    "base": "tmoa_cities:metro_fire_station/base",
+    "floors": [
+      "tmoa_cities:metro_fire_station/floor_1"
+    ],
+    "roof": "tmoa_cities:metro_fire_station/roof",
+    "basement": "tmoa_cities:metro_fire_station/basement"
+  },
+  "category": "civic",
+  "role": "fire_station",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 8,
+  "max": 2,
+  "min_floors": 1,
+  "max_floors": 1,
+  "variants": [
+    {},
+    {
+      "minecraft:bricks": "tfmg:light_gray_concrete"
+    },
+    {
+      "minecraft:bricks": "i_architecture:sandy_bricks"
+    }
+  ],
+  "rubble": [
+    "minecraft:bricks",
+    "tfmg:concrete",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ],
+  "min_development": 0,
+  "basement_chance": 0.5
+}

@@ -1,0 +1,53 @@
+{
+  "tiers": [
+    "town"
+  ],
+  "climates": [
+    "desert",
+    "badlands"
+  ],
+  "road": [
+    "minecraft:coarse_dirt",
+    "minecraft:packed_mud",
+    "minecraft:gravel"
+  ],
+  "walk": [
+    "minecraft:spruce_planks",
+    "minecraft:stripped_spruce_wood",
+    "minecraft:oak_planks"
+  ],
+  "curb": [
+    "minecraft:spruce_planks"
+  ],
+  "yard": [
+    "minecraft:sand",
+    "minecraft:coarse_dirt",
+    "minecraft:sandstone"
+  ],
+  "line": "minecraft:coarse_dirt",
+  "lamp_post": "minecraft:spruce_fence",
+  "lamp": "minecraft:lantern[hanging=true]",
+  "quay": [
+    "minecraft:stone_bricks",
+    "minecraft:cracked_stone_bricks",
+    "minecraft:mossy_stone_bricks"
+  ],
+  "street": 8,
+  "avenue": 17,
+  "avenue_every": 3,
+  "sidewalk": 2,
+  "gap": 0,
+  "setback": 0,
+  "blocks": [
+    44,
+    48
+  ],
+  "parks": 0.02,
+  "parking": 0.04,
+  "plazas": 0,
+  "empty": 0.02,
+  "landmarks": 0.12,
+  "cars": 0.12,
+  "trees": 0.12,
+  "lamps": 0.25
+}

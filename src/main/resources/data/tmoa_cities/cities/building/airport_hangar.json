@@ -1,0 +1,28 @@
+{
+  "parts": {
+    "base": "tmoa_cities:airport_hangar/base"
+  },
+  "category": "industrial",
+  "loot": "hangar",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "i_architecture:iron_sheetmetal",
+    "tfmg:concrete",
+    "i_architecture:rusted_metal_plate_block",
+    "minecraft:light_gray_concrete",
+    "tfmg:yellow_concrete",
+    "i_architecture:iron_sheetmetal",
+    "tfmg:concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

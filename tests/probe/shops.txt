@@ -1,0 +1,154 @@
+# Several ground floors for one building, by command and by the screen, and the loot of a single chest.
+ingame
+wait 100
+cmd gamemode creative
+cmd time set noon
+cmd gamerule doDaylightCycle false
+cmd gamerule doMobSpawning false
+cmd spreadplayers 900 900 0 40 false @s
+wait 60
+cmd setblock ~ ~-1 ~ minecraft:stone
+
+# 1. a chest and its kind; nothing in front of the player first
+look 0 -80
+cmd cities loot gym
+expect Look at a chest
+cmd setblock ~ ~1 ~2 minecraft:chest
+wait 5
+look 0 0
+cmd cities loot nonsense
+expect No loot is called "nonsense"
+cmd cities loot gym
+expect this chest will hold what belongs to: gym
+cmd data get block ~ ~1 ~2 CustomName
+expect loot: gym
+cmd setblock ~ ~1 ~2 minecraft:air
+
+# 2. an own building with two ground floors: ground floor, choice 2, floor 1, roof
+cmd cities new corner_shop 14 12 1 5 shop
+expect corner_shop is laid out south of you in 4 part(s)
+expect The last ground floor is new
+wait 20
+cmd gamemode spectator
+cmd tp @s ~ ~14 ~-9 0 32
+wait 30
+hud off
+shot 01_two_ground_floors
+hud on
+cmd tp @s ~ ~-14 ~9 0 10
+cmd gamemode creative
+wait 20
+# the second part from the left is choice 2; the roof is the last one
+cmd fill ~3 ~ ~7 ~16 ~3 ~18 minecraft:bricks hollow
+cmd setblock ~8 ~ ~12 minecraft:chest{CustomName:'"loot: nonsense"'}
+cmd fill ~-37 ~ ~7 ~-24 ~ ~18 minecraft:dark_oak_slab
+wait 10
+cmd cities save
+expect Saved corner_shop: 4 part(s)
+expect No loot is called "nonsense"
+cmd setblock ~8 ~ ~12 minecraft:air
+cmd setblock ~8 ~ ~12 minecraft:chest{CustomName:'"loot: gym"'}
+wait 5
+cmd cities save
+expect Saved corner_shop: 1 part(s)
+wait 20
+never No loot is called
+cmd cities problems
+expect are in order
+cmd cities building corner_shop
+expect 2 ground floors to choose from
+cmd cities edit corner_shop shop
+expect has a building site already
+cmd cities site remove corner_shop
+expect Cleared away
+
+# 3. a third one, fewer again, and what is refused
+cmd cities edit corner_shop shop
+expect in 5 part(s)
+cmd cities save
+expect Saved corner_shop: 5 part(s)
+cmd cities site remove corner_shop
+expect Cleared away
+cmd cities building corner_shop shops 9
+expect Give a number from 1 to 3
+cmd cities building corner_shop shops 2
+expect now has 2 ground floor(s)
+cmd cities edit prop_car_burnt shop
+expect has no ground floor
+cmd cities edit corner_shop as corner_two basement shop
+expect corner_two is laid out south of you in 6 part(s)
+cmd cities save
+expect Saved corner_two: 6 part(s)
+wait 20
+never stands on the way out
+cmd cities site remove corner_two
+expect Cleared away
+
+# 4. both shops turn up when it is tried several times
+cmd cities try corner_shop
+expect the way it looks in
+wait 40
+shot 02_try
+cmd cities try corner_shop
+expect the way it looks in
+wait 40
+shot 03_try_again
+cmd cities site remove corner_shop
+expect Cleared away
+
+# 5. a building of the mod with its shops; a change keeps the others
+cmd cities building small_aegean_flats
+expect 5 ground floors to choose from
+cmd cities edit small_aegean_flats
+expect small_aegean_flats is laid out
+wait 40
+shot 04_flats
+cmd cities save
+expect Saved small_aegean_flats
+cmd cities building small_aegean_flats
+expect 5 ground floors to choose from
+cmd cities site remove small_aegean_flats
+expect Cleared away
+cmd cities restore small_aegean_flats
+expect is back to what it was
+
+# 6. the same by the screen
+cmd cities
+screen CitiesScreen
+wait 10
+texts
+select 1 corner_shop
+wait 5
+click screen.tmoa_cities.button.building_settings
+screen AskScreen
+wait 5
+texts
+shot 05_settings
+close
+cmd cities
+screen CitiesScreen
+wait 10
+select 1 corner_shop
+wait 5
+click screen.tmoa_cities.button.extend
+screen AskScreen
+wait 5
+texts
+shot 06_extend
+close
+lang tr_tr
+cmd cities
+screen CitiesScreen
+wait 10
+texts
+shot 07_turkish
+close
+lang ru_ru
+cmd cities
+screen CitiesScreen
+wait 10
+texts
+shot 08_russian
+close
+lang en_us
+quit

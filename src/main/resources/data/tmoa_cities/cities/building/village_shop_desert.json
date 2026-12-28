@@ -1,0 +1,32 @@
+{
+  "parts": {
+    "base": "tmoa_cities:village_shop_desert/base",
+    "basement": "tmoa_cities:village_shop_desert/basement"
+  },
+  "category": "retail",
+  "weight": 6,
+  "max": 1,
+  "role": "gas_station",
+  "tiers": [
+    "village"
+  ],
+  "styles": [
+    "hamlet_desert"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "minecraft:smooth_sandstone",
+    "tfmg:white_concrete",
+    "minecraft:white_terracotta",
+    "minecraft:orange_terracotta",
+    "tfmg:orange_concrete",
+    "minecraft:smooth_sandstone",
+    "tfmg:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

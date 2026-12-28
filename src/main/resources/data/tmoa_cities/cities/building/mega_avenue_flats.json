@@ -1,0 +1,72 @@
+{
+  "parts": {
+    "base": "tmoa_cities:mega_avenue_flats/base",
+    "floors": [
+      "tmoa_cities:mega_avenue_flats/floor_1",
+      "tmoa_cities:mega_avenue_flats/floor_2"
+    ],
+    "roof": "tmoa_cities:mega_avenue_flats/roof",
+    "basement": "tmoa_cities:mega_avenue_flats/basement"
+  },
+  "zones": [
+    "mid",
+    "core"
+  ],
+  "weight": 16,
+  "min_floors": 8,
+  "max_floors": 17,
+  "variants": [
+    {},
+    {
+      "tfmg:white_concrete": "tfmg:orange_concrete",
+      "tfmg:white_concrete_slab": "tfmg:orange_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:orange_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:orange_concrete_wall",
+      "tfmg:cyan_concrete": "tfmg:green_concrete",
+      "tfmg:cyan_concrete_slab": "tfmg:green_concrete_slab",
+      "tfmg:cyan_concrete_stairs": "tfmg:green_concrete_stairs",
+      "tfmg:cyan_concrete_wall": "tfmg:green_concrete_wall"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:light_blue_concrete",
+      "tfmg:white_concrete_slab": "tfmg:light_blue_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:light_blue_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:light_blue_concrete_wall",
+      "tfmg:orange_concrete": "tfmg:red_concrete",
+      "tfmg:orange_concrete_slab": "tfmg:red_concrete_slab",
+      "tfmg:orange_concrete_stairs": "tfmg:red_concrete_stairs",
+      "tfmg:orange_concrete_wall": "tfmg:red_concrete_wall"
+    },
+    {
+      "minecraft:dark_oak_planks": "tfmg:cyan_concrete",
+      "tfmg:orange_concrete": "tfmg:yellow_concrete",
+      "tfmg:orange_concrete_slab": "tfmg:yellow_concrete_slab",
+      "tfmg:orange_concrete_stairs": "tfmg:yellow_concrete_stairs",
+      "tfmg:orange_concrete_wall": "tfmg:yellow_concrete_wall"
+    },
+    {
+      "tfmg:white_concrete": "tfmg:pink_concrete",
+      "tfmg:white_concrete_slab": "tfmg:pink_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:pink_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:pink_concrete_wall",
+      "tfmg:cyan_concrete": "tfmg:purple_concrete",
+      "tfmg:cyan_concrete_slab": "tfmg:purple_concrete_slab",
+      "tfmg:cyan_concrete_stairs": "tfmg:purple_concrete_stairs",
+      "tfmg:cyan_concrete_wall": "tfmg:purple_concrete_wall"
+    }
+  ],
+  "rubble": [
+    "minecraft:bricks",
+    "tfmg:concrete",
+    "minecraft:gravel",
+    "minecraft:cobblestone"
+  ],
+  "tiers": [
+    "mega"
+  ],
+  "styles": [
+    "mega_strait"
+  ],
+  "min_development": 0,
+  "category": "residential"
+}

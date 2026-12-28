@@ -1,0 +1,8 @@
+{
+  "order": 2,
+  "like": "town_shop_savanna",
+  "building": "my_shop",
+  "cities": [
+    "test_town"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "parts": {
+    "base": "tmoa_cities:metro_mall/base",
+    "floors": [
+      "tmoa_cities:metro_mall/floor_1",
+      "tmoa_cities:metro_mall/floor_2"
+    ],
+    "roof": "tmoa_cities:metro_mall/roof",
+    "basement": [
+      "tmoa_cities:metro_mall/basement",
+      "tmoa_cities:metro_mall/basement_2",
+      "tmoa_cities:metro_mall/basement_3"
+    ]
+  },
+  "category": "retail",
+  "role": "mall",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 8,
+  "max": 2,
+  "min_floors": 1,
+  "max_floors": 3,
+  "min_development": 0,
+  "variants": [
+    {},
+    {
+      "tfmg:magenta_concrete": "tfmg:cyan_concrete",
+      "tfmg:magenta_concrete_slab": "tfmg:cyan_concrete_slab",
+      "tfmg:magenta_concrete_stairs": "tfmg:cyan_concrete_stairs",
+      "tfmg:magenta_concrete_wall": "tfmg:cyan_concrete_wall"
+    },
+    {
+      "tfmg:magenta_concrete": "tfmg:orange_concrete",
+      "tfmg:magenta_concrete_slab": "tfmg:orange_concrete_slab",
+      "tfmg:magenta_concrete_stairs": "tfmg:orange_concrete_stairs",
+      "tfmg:magenta_concrete_wall": "tfmg:orange_concrete_wall"
+    },
+    {
+      "tfmg:magenta_concrete": "tfmg:yellow_concrete",
+      "tfmg:magenta_concrete_slab": "tfmg:yellow_concrete_slab",
+      "tfmg:magenta_concrete_stairs": "tfmg:yellow_concrete_stairs",
+      "tfmg:magenta_concrete_wall": "tfmg:yellow_concrete_wall",
+      "tfmg:white_concrete": "tfmg:gray_concrete",
+      "tfmg:white_concrete_slab": "tfmg:gray_concrete_slab",
+      "tfmg:white_concrete_stairs": "tfmg:gray_concrete_stairs",
+      "tfmg:white_concrete_wall": "tfmg:gray_concrete_wall"
+    }
+  ],
+  "rubble": [
+    "tfmg:rebar_concrete",
+    "tfmg:concrete",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "large",
+    "mega"
+  ],
+  "styles": [
+    "*"
+  ],
+  "basement_chance": 1
+}

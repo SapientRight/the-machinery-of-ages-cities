@@ -1,0 +1,28 @@
+{
+  "parts": {
+    "base": "tmoa_cities:airport_fuel/base"
+  },
+  "category": "industrial",
+  "loot": "hangar",
+  "tiers": [
+    "alone"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "rubble": [
+    "minecraft:black_concrete",
+    "tfmg:white_concrete",
+    "tfmg:concrete",
+    "tfmg:blue_concrete",
+    "minecraft:light_gray_concrete",
+    "minecraft:black_concrete",
+    "tfmg:white_concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

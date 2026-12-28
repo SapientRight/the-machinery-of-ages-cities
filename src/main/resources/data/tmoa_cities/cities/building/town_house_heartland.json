@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_house_heartland/base",
+    "basement": "tmoa_cities:town_house_heartland/basement"
+  },
+  "category": "residential",
+  "weight": 14,
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_heartland"
+  ],
+  "zones": [
+    "mid",
+    "edge"
+  ],
+  "rubble": [
+    "tfmg:white_concrete",
+    "tfmg:concrete",
+    "minecraft:bricks",
+    "minecraft:oak_planks",
+    "minecraft:birch_planks",
+    "tfmg:white_concrete",
+    "tfmg:concrete",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

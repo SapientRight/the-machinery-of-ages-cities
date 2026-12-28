@@ -1,0 +1,415 @@
+{
+  "squares": "large",
+  "slope": 11,
+  "water": 0.06,
+  "size": [
+    124,
+    108
+  ],
+  "threat": 10,
+  "ruin": 0.4,
+  "spawners": 0.7,
+  "loot": 0.25,
+  "empty_containers": 0.3,
+  "strips": [
+    {
+      "x": 58,
+      "z": -28,
+      "size": [
+        7,
+        46
+      ],
+      "blocks": [
+        "tfmg:asphalt",
+        "tfmg:asphalt",
+        "minecraft:gray_concrete"
+      ],
+      "wear": 0.02
+    },
+    {
+      "x": 61,
+      "z": -28,
+      "size": [
+        1,
+        46
+      ],
+      "blocks": "minecraft:white_concrete",
+      "every": [
+        4,
+        5
+      ],
+      "wear": 0.35
+    },
+    {
+      "x": 8,
+      "z": 16,
+      "size": [
+        108,
+        7
+      ],
+      "blocks": [
+        "tfmg:asphalt",
+        "tfmg:asphalt",
+        "minecraft:gray_concrete"
+      ],
+      "wear": 0.02
+    },
+    {
+      "x": 12,
+      "z": 10,
+      "size": [
+        29,
+        6
+      ],
+      "blocks": [
+        "tfmg:asphalt",
+        "tfmg:asphalt",
+        "minecraft:gray_concrete"
+      ],
+      "wear": 0.02
+    },
+    {
+      "x": 12,
+      "z": 10,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 16,
+      "z": 10,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 20,
+      "z": 10,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 24,
+      "z": 10,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 28,
+      "z": 10,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 32,
+      "z": 10,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 36,
+      "z": 10,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 40,
+      "z": 10,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 8,
+      "z": 50,
+      "size": [
+        108,
+        5
+      ],
+      "blocks": [
+        "minecraft:smooth_stone",
+        "minecraft:stone",
+        "minecraft:andesite"
+      ],
+      "wear": 0.05
+    },
+    {
+      "x": 59,
+      "z": 22,
+      "size": [
+        6,
+        30
+      ],
+      "blocks": [
+        "minecraft:smooth_stone",
+        "minecraft:stone",
+        "minecraft:andesite"
+      ]
+    },
+    {
+      "x": 56,
+      "z": 54,
+      "size": [
+        12,
+        34
+      ],
+      "blocks": [
+        "minecraft:smooth_stone",
+        "minecraft:stone",
+        "minecraft:andesite"
+      ],
+      "wear": 0.05
+    },
+    {
+      "x": 48,
+      "z": 88,
+      "size": [
+        28,
+        12
+      ],
+      "blocks": "minecraft:orange_terracotta",
+      "wear": 0.05
+    },
+    {
+      "x": 48,
+      "z": 88,
+      "size": [
+        28,
+        12
+      ],
+      "blocks": "minecraft:white_concrete",
+      "ring": true,
+      "wear": 0.15
+    },
+    {
+      "x": 62,
+      "z": 89,
+      "size": [
+        1,
+        10
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.15
+    },
+    {
+      "x": 48,
+      "z": 94,
+      "size": [
+        1,
+        1
+      ],
+      "blocks": "minecraft:iron_bars",
+      "y": 1,
+      "high": 3
+    },
+    {
+      "x": 75,
+      "z": 94,
+      "size": [
+        1,
+        1
+      ],
+      "blocks": "minecraft:iron_bars",
+      "y": 1,
+      "high": 3
+    },
+    {
+      "x": 14,
+      "z": 88,
+      "size": [
+        26,
+        12
+      ],
+      "blocks": "minecraft:coarse_dirt",
+      "wear": 0.3
+    },
+    {
+      "x": 84,
+      "z": 88,
+      "size": [
+        26,
+        12
+      ],
+      "blocks": "minecraft:coarse_dirt",
+      "wear": 0.3
+    },
+    {
+      "x": 6,
+      "z": 6,
+      "size": [
+        112,
+        96
+      ],
+      "blocks": [
+        "tfmg:concrete",
+        "tfmg:concrete",
+        "minecraft:light_gray_concrete"
+      ],
+      "y": 1,
+      "high": 6,
+      "ring": true
+    },
+    {
+      "x": 7,
+      "z": 6,
+      "size": [
+        110,
+        1
+      ],
+      "blocks": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=true]",
+      "y": 7,
+      "wear": 0.2
+    },
+    {
+      "x": 7,
+      "z": 101,
+      "size": [
+        110,
+        1
+      ],
+      "blocks": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=true]",
+      "y": 7,
+      "wear": 0.2
+    },
+    {
+      "x": 6,
+      "z": 7,
+      "size": [
+        1,
+        94
+      ],
+      "blocks": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]",
+      "y": 7,
+      "wear": 0.2
+    },
+    {
+      "x": 117,
+      "z": 7,
+      "size": [
+        1,
+        94
+      ],
+      "blocks": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]",
+      "y": 7,
+      "wear": 0.2
+    },
+    {
+      "x": 58,
+      "z": 6,
+      "size": [
+        7,
+        1
+      ],
+      "blocks": "minecraft:air",
+      "y": 1,
+      "high": 7
+    },
+    {
+      "x": 57,
+      "z": 6,
+      "size": [
+        1,
+        1
+      ],
+      "blocks": "tfmg:yellow_concrete",
+      "y": 1,
+      "high": 7
+    },
+    {
+      "x": 65,
+      "z": 6,
+      "size": [
+        1,
+        1
+      ],
+      "blocks": "tfmg:yellow_concrete",
+      "y": 1,
+      "high": 7
+    }
+  ],
+  "pieces": [
+    {
+      "building": "prison_main",
+      "x": 40,
+      "z": 24
+    },
+    {
+      "building": "prison_block",
+      "x": 10,
+      "z": 57
+    },
+    {
+      "building": "prison_block",
+      "x": 70,
+      "z": 57
+    },
+    {
+      "building": "guard_post",
+      "x": 70,
+      "z": 7
+    },
+    {
+      "building": "prison_tower",
+      "x": 2,
+      "z": 2,
+      "turn": 3
+    },
+    {
+      "building": "prison_tower",
+      "x": 113,
+      "z": 2,
+      "turn": 1
+    },
+    {
+      "building": "prison_tower",
+      "x": 2,
+      "z": 97,
+      "turn": 3
+    },
+    {
+      "building": "prison_tower",
+      "x": 113,
+      "z": 97,
+      "turn": 1
+    }
+  ],
+  "weight": 6,
+  "climates": [
+    "open",
+    "temperate",
+    "savanna",
+    "desert",
+    "badlands",
+    "taiga",
+    "snow"
+  ]
+}

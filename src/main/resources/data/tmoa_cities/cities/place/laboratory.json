@@ -1,0 +1,381 @@
+{
+  "squares": "large",
+  "slope": 8,
+  "size": [
+    84,
+    74
+  ],
+  "threat": 9,
+  "ruin": 0.45,
+  "spawners": 0.8,
+  "loot": 0.35,
+  "empty_containers": 0.2,
+  "strips": [
+    {
+      "x": 33,
+      "z": -26,
+      "size": [
+        7,
+        46
+      ],
+      "blocks": [
+        "tfmg:asphalt",
+        "tfmg:asphalt",
+        "minecraft:gray_concrete"
+      ],
+      "wear": 0.02
+    },
+    {
+      "x": 36,
+      "z": -26,
+      "size": [
+        1,
+        46
+      ],
+      "blocks": "minecraft:white_concrete",
+      "every": [
+        4,
+        5
+      ],
+      "wear": 0.35
+    },
+    {
+      "x": 12,
+      "z": 20,
+      "size": [
+        60,
+        8
+      ],
+      "blocks": [
+        "tfmg:asphalt",
+        "tfmg:asphalt",
+        "minecraft:gray_concrete"
+      ],
+      "wear": 0.02
+    },
+    {
+      "x": 14,
+      "z": 14,
+      "size": [
+        17,
+        6
+      ],
+      "blocks": [
+        "tfmg:asphalt",
+        "tfmg:asphalt",
+        "minecraft:gray_concrete"
+      ],
+      "wear": 0.02
+    },
+    {
+      "x": 14,
+      "z": 14,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 18,
+      "z": 14,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 22,
+      "z": 14,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 26,
+      "z": 14,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 30,
+      "z": 14,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 48,
+      "z": 14,
+      "size": [
+        21,
+        6
+      ],
+      "blocks": [
+        "tfmg:asphalt",
+        "tfmg:asphalt",
+        "minecraft:gray_concrete"
+      ],
+      "wear": 0.02
+    },
+    {
+      "x": 48,
+      "z": 14,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 52,
+      "z": 14,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 56,
+      "z": 14,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 60,
+      "z": 14,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 64,
+      "z": 14,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 68,
+      "z": 14,
+      "size": [
+        1,
+        6
+      ],
+      "blocks": "minecraft:white_concrete",
+      "wear": 0.2
+    },
+    {
+      "x": 38,
+      "z": 26,
+      "size": [
+        8,
+        6
+      ],
+      "blocks": [
+        "minecraft:smooth_stone",
+        "minecraft:stone",
+        "minecraft:andesite"
+      ]
+    },
+    {
+      "x": 14,
+      "z": 62,
+      "size": [
+        56,
+        1
+      ],
+      "blocks": [
+        "minecraft:smooth_stone",
+        "minecraft:stone",
+        "minecraft:andesite"
+      ]
+    },
+    {
+      "x": 2,
+      "z": 4,
+      "size": [
+        80,
+        1
+      ],
+      "blocks": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=true]",
+      "y": 1,
+      "high": 3,
+      "wear": 0.06
+    },
+    {
+      "x": 2,
+      "z": 71,
+      "size": [
+        80,
+        1
+      ],
+      "blocks": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=true]",
+      "y": 1,
+      "high": 3,
+      "wear": 0.06
+    },
+    {
+      "x": 2,
+      "z": 4,
+      "size": [
+        1,
+        68
+      ],
+      "blocks": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]",
+      "y": 1,
+      "high": 3,
+      "wear": 0.06
+    },
+    {
+      "x": 81,
+      "z": 4,
+      "size": [
+        1,
+        68
+      ],
+      "blocks": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]",
+      "y": 1,
+      "high": 3,
+      "wear": 0.06
+    },
+    {
+      "x": 2,
+      "z": 4,
+      "size": [
+        80,
+        1
+      ],
+      "blocks": "tfmg:concrete",
+      "y": 1,
+      "high": 4,
+      "every": [
+        1,
+        7
+      ]
+    },
+    {
+      "x": 2,
+      "z": 71,
+      "size": [
+        80,
+        1
+      ],
+      "blocks": "tfmg:concrete",
+      "y": 1,
+      "high": 4,
+      "every": [
+        1,
+        7
+      ]
+    },
+    {
+      "x": 2,
+      "z": 4,
+      "size": [
+        1,
+        68
+      ],
+      "blocks": "tfmg:concrete",
+      "y": 1,
+      "high": 4,
+      "every": [
+        1,
+        7
+      ]
+    },
+    {
+      "x": 81,
+      "z": 4,
+      "size": [
+        1,
+        68
+      ],
+      "blocks": "tfmg:concrete",
+      "y": 1,
+      "high": 4,
+      "every": [
+        1,
+        7
+      ]
+    },
+    {
+      "x": 33,
+      "z": 4,
+      "size": [
+        7,
+        1
+      ],
+      "blocks": "minecraft:air",
+      "y": 1,
+      "high": 4
+    },
+    {
+      "x": 32,
+      "z": 4,
+      "size": [
+        1,
+        1
+      ],
+      "blocks": "tfmg:yellow_concrete",
+      "y": 1,
+      "high": 4
+    },
+    {
+      "x": 40,
+      "z": 4,
+      "size": [
+        1,
+        1
+      ],
+      "blocks": "tfmg:yellow_concrete",
+      "y": 1,
+      "high": 4
+    }
+  ],
+  "pieces": [
+    {
+      "building": "lone_laboratory",
+      "x": 20,
+      "z": 30
+    },
+    {
+      "building": "guard_post",
+      "x": 22,
+      "z": 5
+    }
+  ],
+  "weight": 6,
+  "climates": [
+    "forest",
+    "temperate",
+    "taiga",
+    "snow"
+  ]
+}

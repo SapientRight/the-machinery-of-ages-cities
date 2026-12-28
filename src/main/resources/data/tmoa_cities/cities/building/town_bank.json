@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_bank/base",
+    "basement": "tmoa_cities:town_bank/basement"
+  },
+  "category": "office",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_frontier"
+  ],
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 8,
+  "max": 1,
+  "rubble": [
+    "i_architecture:muddy_bricks",
+    "minecraft:spruce_planks",
+    "minecraft:cut_sandstone",
+    "minecraft:smooth_sandstone",
+    "minecraft:birch_planks",
+    "i_architecture:muddy_bricks",
+    "minecraft:spruce_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ]
+}

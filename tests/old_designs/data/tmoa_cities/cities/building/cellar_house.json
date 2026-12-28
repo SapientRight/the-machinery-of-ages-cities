@@ -1,0 +1,19 @@
+{
+  "parts": {
+    "base": "tmoa_cities:cellar_house/base",
+    "roof": "tmoa_cities:cellar_house/roof",
+    "basement": "tmoa_cities:cellar_house/basement"
+  },
+  "category": "residential",
+  "tiers": [
+    "*"
+  ],
+  "styles": [
+    "*"
+  ],
+  "zones": [
+    "*"
+  ],
+  "weight": 0,
+  "basement_chance": 1
+}

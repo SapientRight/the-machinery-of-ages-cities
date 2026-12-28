@@ -1,0 +1,33 @@
+{
+  "parts": {
+    "base": "tmoa_cities:town_school_timber/base",
+    "basement": "tmoa_cities:town_school_timber/basement"
+  },
+  "category": "civic",
+  "tiers": [
+    "town"
+  ],
+  "styles": [
+    "town_timber"
+  ],
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 8,
+  "role": "school",
+  "max": 1,
+  "rubble": [
+    "minecraft:birch_planks",
+    "minecraft:spruce_planks",
+    "minecraft:stripped_spruce_wood",
+    "minecraft:cobblestone",
+    "minecraft:spruce_log",
+    "minecraft:birch_planks",
+    "minecraft:spruce_planks",
+    "minecraft:coarse_dirt",
+    "minecraft:cobblestone"
+  ],
+  "basement_chance": 0.6
+}

@@ -1,0 +1,28 @@
+{
+  "basements": 0.35,
+  "rank": 2,
+  "radius": 144,
+  "weight": 10,
+  "road_width": 9,
+  "threat": 26,
+  "abandoned": 1,
+  "ruin": 0.85,
+  "spawners": 0.28,
+  "loot": 0.3,
+  "empty_containers": 0.35,
+  "max_unevenness": 19,
+  "poorest": 0.1,
+  "richest": 0.65,
+  "services": [
+    "school",
+    "police",
+    "pharmacy",
+    "hospital",
+    "fire_station",
+    "supermarket",
+    "gas_station",
+    "restaurant",
+    "hardware_store",
+    "bank"
+  ]
+}

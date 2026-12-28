@@ -1,0 +1,25 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_substation/base"
+  },
+  "category": "industrial",
+  "zones": [
+    "edge"
+  ],
+  "weight": 8,
+  "max": 2,
+  "rubble": [
+    "minecraft:cobblestone",
+    "i_architecture:muddy_bricks",
+    "tfmg:concrete",
+    "i_architecture:metal_plate_block"
+  ],
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_eixample",
+    "medium_harbour",
+    "medium_motor"
+  ]
+}

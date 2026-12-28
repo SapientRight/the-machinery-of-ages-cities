@@ -1,0 +1,25 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_motor_theatre/base",
+    "basement": "tmoa_cities:medium_motor_theatre/basement"
+  },
+  "category": "civic",
+  "zones": [
+    "core",
+    "mid"
+  ],
+  "weight": 4,
+  "max": 1,
+  "rubble": [
+    "i_architecture:dark_bricks",
+    "minecraft:red_wool",
+    "tfmg:white_concrete",
+    "minecraft:cobblestone"
+  ],
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_motor"
+  ]
+}

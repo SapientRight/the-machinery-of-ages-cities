@@ -1,0 +1,64 @@
+{
+  "parts": {
+    "base": "tmoa_cities:medium_eixample_flats/base",
+    "ground_floors": [
+      "tmoa_cities:medium_eixample_flats/ground_2",
+      "tmoa_cities:medium_eixample_flats/ground_3",
+      "tmoa_cities:medium_eixample_flats/ground_4",
+      "tmoa_cities:medium_eixample_flats/ground_5"
+    ],
+    "floors": [
+      "tmoa_cities:medium_eixample_flats/floor_1",
+      "tmoa_cities:medium_eixample_flats/floor_2",
+      "tmoa_cities:medium_eixample_flats/floor_3",
+      "tmoa_cities:medium_eixample_flats/floor_4"
+    ],
+    "roof": "tmoa_cities:medium_eixample_flats/roof",
+    "basement": "tmoa_cities:medium_eixample_flats/basement"
+  },
+  "ground_floors_since": "1.4.0",
+  "category": "residential",
+  "zones": [
+    "core",
+    "mid",
+    "edge"
+  ],
+  "weight": 20,
+  "min_floors": 4,
+  "max_floors": 7,
+  "variants": [
+    {
+      "i_architecture:sandy_bricks": "i_architecture:sandy_bricks"
+    },
+    {
+      "i_architecture:sandy_bricks": "minecraft:yellow_terracotta",
+      "i_architecture:sandy_bricks_stairs": "tfmg:white_concrete_stairs"
+    },
+    {
+      "i_architecture:sandy_bricks": "tfmg:pink_concrete",
+      "i_architecture:sandy_bricks_stairs": "tfmg:pink_concrete_stairs"
+    },
+    {
+      "i_architecture:sandy_bricks": "i_architecture:ash_bricks",
+      "i_architecture:sandy_bricks_stairs": "i_architecture:ash_bricks_stairs",
+      "minecraft:spruce_trapdoor": "minecraft:dark_oak_trapdoor"
+    },
+    {
+      "i_architecture:sandy_bricks": "minecraft:white_terracotta",
+      "i_architecture:sandy_bricks_stairs": "tfmg:white_concrete_stairs",
+      "minecraft:spruce_trapdoor": "minecraft:warped_trapdoor"
+    }
+  ],
+  "rubble": [
+    "i_architecture:sandy_bricks",
+    "tfmg:white_concrete",
+    "minecraft:cobblestone",
+    "minecraft:gravel"
+  ],
+  "tiers": [
+    "medium"
+  ],
+  "styles": [
+    "medium_eixample"
+  ]
+}
