@@ -21,13 +21,13 @@ cmd cities building cellar_house
 expect with a basement
 cmd cities city show test_town
 expect my_shop
-cmd cities try my_shop
+cmd cities try my_shop confirm
 expect the way it looks in
 wait 60
 shot 01_old_shop
 cmd cities site remove my_shop
 expect Cleared away
-cmd cities edit cellar_house
+cmd cities edit cellar_house confirm
 expect in 3 part(s)
 cmd cities save
 expect Nothing was changed

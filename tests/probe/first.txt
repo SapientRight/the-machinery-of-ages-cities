@@ -43,7 +43,7 @@ cmd gamemode creative
 wait 20
 cmd cities save
 expect Saved my_house: 3 part(s)
-expect has no place in a city yet
+expect has no place yet
 cmd cities save
 expect Nothing was changed
 cmd cities new my_house 10 10 1

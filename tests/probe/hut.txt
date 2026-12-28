@@ -1,0 +1,68 @@
+# An own building alone in the wild, by command and by the screen; the last part of lone.txt without the way through all places.
+ingame
+wait 100
+cmd gamemode creative
+cmd time set noon
+cmd gamerule doDaylightCycle false
+cmd gamerule doMobSpawning false
+cmd spreadplayers 2500 2500 0 40 false @s
+wait 60
+
+# 2. an own building alone
+cmd gamemode creative
+cmd cities new my_hut 9 9 0 confirm
+expect my_hut is laid out
+cmd cities save
+expect Saved my_hut
+cmd cities site remove my_hut
+expect Cleared away
+cmd cities building my_hut
+expect no place yet
+cmd cities alone my_hut common forest
+expect now stands alone in the wild
+cmd cities building my_hut
+expect stands alone in the wild
+cmd cities tp my_hut
+expect my_hut
+wait 200
+shot 07_own
+
+# 3. what is refused, and the way back
+cmd cities alone my_hut common road
+expect now stands alone in the wild
+cmd cities tp my_hut
+expect my_hut
+wait 200
+shot 07_own_at_the_road
+cmd cities alone my_hut common shore
+expect now stands alone in the wild
+cmd cities tp my_hut
+expect my_hut
+wait 200
+shot 07_own_at_the_sea
+cmd cities alone my_hut often
+expect is no rarity
+cmd cities alone my_hut rare moon
+expect is no kind of country
+cmd cities alone my_hut never
+expect no longer stands alone
+cmd cities alone lone_cabin never
+expect no longer stands alone
+cmd cities restore lone_cabin
+expect is back to what it was
+cmd cities problems
+expect are in order
+
+# 4. by the screen
+cmd cities
+screen CitiesScreen
+wait 10
+select 1 my_hut
+wait 5
+click screen.tmoa_cities.button.alone
+screen AskScreen
+wait 5
+texts
+shot 08_screen
+close
+quit

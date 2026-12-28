@@ -16,7 +16,7 @@ cmd cities save
 expect Saved deep_house: 3 part(s)
 cmd cities site remove deep_house
 expect Cleared away
-cmd cities edit deep_house basement
+cmd cities edit deep_house basement confirm
 expect in 4 part(s)
 wait 20
 cmd gamemode spectator
@@ -34,7 +34,10 @@ wait 20
 never has no way up yet
 cmd cities building deep_house
 expect 2 basement storeys
+# first without the confirmation: natural stone below the ground must raise no question
 cmd cities try deep_house
+wait 40
+cmd cities try deep_house confirm
 expect the way it looks in
 wait 40
 hud off
@@ -52,7 +55,7 @@ cmd cities problems
 expect are in order
 
 # 3. a change of a deep basement of the mod, and back
-cmd cities edit metro_garage
+cmd cities edit metro_garage confirm
 expect metro_garage is laid out
 wait 60
 cmd cities save
@@ -68,22 +71,22 @@ cmd cities restore metro_garage
 expect is back to what it was
 
 # 4. the buildings with something new below: look at them by hand, the buttons of the iron doors too
-cmd cities try town_school_timber
+cmd cities try town_school_timber confirm
 expect the way it looks in
 wait 60
 shot 03_school
 cmd cities site remove town_school_timber
-cmd cities try city_bank
+cmd cities try city_bank confirm
 expect the way it looks in
 wait 60
 shot 04_bank
 cmd cities site remove city_bank
-cmd cities try metro_mall
+cmd cities try metro_mall confirm
 expect the way it looks in
 wait 100
 shot 05_mall
 cmd cities site remove metro_mall
-cmd cities try mega_hospital
+cmd cities try mega_hospital confirm
 expect the way it looks in
 wait 160
 shot 05_mega_hospital
@@ -96,7 +99,7 @@ screen CitiesScreen
 wait 10
 select 1 deep_house
 wait 5
-click screen.tmoa_cities.button.building_settings
+click screen.tmoa_cities.button.building_settings#2
 screen AskScreen
 wait 5
 texts

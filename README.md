@@ -10,7 +10,7 @@ Cities fills the Overworld with ruined, modern settlements: quiet hamlets, highw
 
 Buildings are not empty shells. Homes have kitchens, bathrooms, bedrooms and children's rooms. Offices, schools, police stations and hospitals are divided into real rooms. Beds are unmade, suitcases are half packed, doors are barricaded. Then time did its work: broken glass, collapsed floors, rubble, vines, moss and trees.
 
-> Version 1.4.0. **It has passed the checks without the game, but it has not been played yet.** Make a backup of your world.
+> Version 1.4.0, beta. Tested in single player, not on a dedicated server. Make a backup of your world.
 
 ![A street in a mega city](release/gallery/03_mega_street.png)
 

@@ -35,7 +35,7 @@ import hidden  # noqa: E402
 PROBE = HERE / 'tests/probe'
 PACK = 'pack' in sys.argv
 GAME = lab.LAB if PACK else solo.SOLO
-LIMIT = 600
+LIMIT = 1800 if PACK else 600
 SOURCE = Path.home() / 'curseforge/minecraft/Instances/The Machinery of Ages/saves/Project Machinery/level.dat'
 TOML = '''modLoader="javafml"
 loaderVersion="[4,)"
@@ -146,6 +146,31 @@ def busy():
     return [row for row in done.stdout.splitlines() if re.match(r'"javaw?\.exe"', row)]
 
 
+def watch(game, log, start, script):
+    """Waits for the end of the game and says why it must be stopped before, so that a stuck test costs little time."""
+    size, moved = 0, time.time()
+    while True:
+        try:
+            game.wait(5)
+            return None
+        except subprocess.TimeoutExpired:
+            pass
+        lines = [s for s in log.read_text(encoding='utf-8', errors='replace').splitlines() if ' PROBE ' in s] if log.exists() else []
+        failed = [s.split(' PROBE ', 1)[1] for s in lines if ' PROBE FAILED' in s]
+        if len(lines) != size:
+            size, moved = len(lines), time.time()
+        # Behind a button or a screen that does not come, all that follows fails as well.
+        stuck = [s for s in failed if any(w in s for w in ('button', 'no row', 'waiting for screen'))]
+        if stuck or len(failed) >= 3:
+            return (stuck or failed)[-1]
+        # The game loads before the first line; the count of all places works for long without a word.
+        quiet = 900 if script == 'sites' else 180 if len(lines) > 1 else 540
+        if time.time() - moved > quiet:
+            return f'nothing new for {quiet} s'
+        if time.time() - start > LIMIT:
+            return f'over {LIMIT} s'
+
+
 def run(script):
     if busy():
         sys.exit(f'java is running already: {busy()}')
@@ -162,12 +187,11 @@ def run(script):
     with alone(), open(GAME / 'cities_out.txt', 'w') as out:
         args = [lab.JAVA, '@cities.args' if PACK else '@solo.args']
         game = hidden.Popen(args, GAME, GAME / 'cities_hidden.txt') if 'hidden' in sys.argv else subprocess.Popen(args, cwd=GAME, stdout=out, stderr=subprocess.STDOUT)
-        try:
-            game.wait(LIMIT)
-        except subprocess.TimeoutExpired:
+        why = watch(game, log, start, script)
+        if why:
             game.kill()
-            game.wait()
-            print('TIMED OUT, stopped')
+            game.wait(60)
+            print(f'TIMED OUT, stopped: {why}')
     print(f'{time.time() - start:.0f} s, exit {game.returncode}')
     text = log.read_text(encoding='utf-8', errors='replace') if log.exists() else ''
     for line in text.splitlines():

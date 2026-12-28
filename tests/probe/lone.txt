@@ -91,7 +91,7 @@ shot 06_laboratory_door
 
 # 2. an own building alone
 cmd gamemode creative
-cmd cities new my_hut 9 9 0
+cmd cities new my_hut 9 9 0 confirm
 expect my_hut is laid out
 cmd cities save
 expect Saved my_hut

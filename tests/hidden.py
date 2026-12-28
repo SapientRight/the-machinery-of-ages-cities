@@ -14,7 +14,9 @@ from ctypes import wintypes as w
 from pathlib import Path
 
 k, u = ctypes.WinDLL('kernel32', use_last_error=True), ctypes.WinDLL('user32', use_last_error=True)
-BELOW_NORMAL, NO_WINDOW, HANDLES, ALL = 0x4000, 0x08000000, 0x100, 0x10000000
+BELOW_NORMAL, NORMAL, NO_WINDOW, HANDLES, ALL = 0x4000, 0x20, 0x08000000, 0x100, 0x10000000
+# BELOW_NORMAL while somebody plays or works at the computer, NORMAL is faster when nobody does.
+PRIORITY = NORMAL
 
 
 class Startup(ctypes.Structure):
@@ -48,7 +50,7 @@ class Popen:
             start = Startup(desktop='winsta0\\tmoa_tests', flags=HANDLES, stdout=handle, stderr=handle)
             start.cb = ctypes.sizeof(start)
             line = ctypes.create_unicode_buffer(subprocess.list2cmdline([str(a) for a in args]))
-            if not k.CreateProcessW(None, line, None, None, True, BELOW_NORMAL | NO_WINDOW, None, str(cwd), ctypes.byref(start), ctypes.byref(info)):
+            if not k.CreateProcessW(None, line, None, None, True, PRIORITY | NO_WINDOW, None, str(cwd), ctypes.byref(start), ctypes.byref(info)):
                 raise ctypes.WinError(ctypes.get_last_error())
         self.handle, self.pid = info.process, info.pid
 

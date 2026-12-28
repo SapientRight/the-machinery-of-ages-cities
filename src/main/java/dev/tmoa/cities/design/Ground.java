@@ -10,6 +10,7 @@ import net.minecraft.nbt.NbtIo;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
@@ -29,6 +30,9 @@ import java.util.UUID;
 final class Ground {
     /** Blocks are set as they are: neighbours do not react and nothing drops. */
     private static final int QUIET = Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE | Block.UPDATE_SUPPRESS_DROPS;
+
+    /** Stone and minerals of the land that no common tag names, those of other mods included. */
+    private static final TagKey<Block> NATURAL = TagKey.create(Registries.BLOCK, CitiesMod.id("natural_ground"));
 
     private Ground() {
     }
@@ -66,7 +70,7 @@ final class Ground {
         if (state.hasBlockEntity()) {
             return false;
         }
-        return state.getCollisionShape(level, pos).isEmpty() || state.is(BlockTags.OVERWORLD_CARVER_REPLACEABLES)
+        return state.getCollisionShape(level, pos).isEmpty() || state.is(BlockTags.OVERWORLD_CARVER_REPLACEABLES) || state.is(NATURAL)
                 || state.is(BlockTags.LOGS)
                 || state.is(BlockTags.LEAVES) || state.is(BlockTags.ICE) || state.is(BlockTags.SNOW) || state.is(Tags.Blocks.ORES)
                 || state.is(Blocks.CACTUS) || state.is(Blocks.BAMBOO) || state.is(Blocks.CLAY) || state.is(Blocks.LILY_PAD)

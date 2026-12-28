@@ -31,7 +31,8 @@ cmd cities save
 wait 40
 cmd cities problems
 wait 20
-cmd cities try cellar_house
+# The trial reaches below the ground, where the mod may find blocks it does not know and asks first.
+cmd cities try cellar_house confirm
 expect the way it looks in
 wait 60
 cmd cities site remove cellar_house
