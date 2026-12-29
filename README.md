@@ -1,6 +1,6 @@
 # The Machinery of Ages: Cities
 
-![A mega city](release/gallery/00_mega_skyline.png)
+![A mega city](release/gallery/MegaCity01.png)
 
 **The people are gone. Their cities are not.**
 
@@ -12,9 +12,9 @@ Buildings are not empty shells. Homes have kitchens, bathrooms, bedrooms and chi
 
 > Version 1.4.0, beta. Tested in single player, not on a dedicated server. Make a backup of your world.
 
-![A street in a mega city](release/gallery/03_mega_street.png)
+![A street in a mega city](release/gallery/MegaCity02.png)
 
-![A village](release/gallery/07_desert_village.png)
+![A village](release/gallery/inside-the-apartment.png)
 
 ## Features
 
